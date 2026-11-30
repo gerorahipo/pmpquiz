@@ -125,11 +125,12 @@ export const api = {
    * queue). `taskId` targets one ECO task (weak-area practice); `taskIds`
    * targets several at once (concept-sheet drill).
    */
-  async questionsForMode(mode: QuizMode, taskId?: string, taskIds?: string[]): Promise<Question[]> {
+  async questionsForMode(mode: QuizMode, taskId?: string, taskIds?: string[], questionIds?: string[]): Promise<Question[]> {
     if (mode === 'missed') {
       const due = await api.dueReview()
       return due.map((d) => d.question)
     }
+    if (questionIds && questionIds.length > 0) return api.getQuestions({ ids: questionIds.join(',') })
     if (taskIds && taskIds.length > 0) return api.getQuestions({ tasks: taskIds.join(','), limit: '15' })
     if (taskId) return api.getQuestions({ task: taskId, limit: '15' })
     return api.getQuestions({ mode })

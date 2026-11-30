@@ -50,6 +50,8 @@ CREATE TABLE IF NOT EXISTS question_options (
   position    TINYINT UNSIGNED NOT NULL,
   text_fr     TEXT NOT NULL,
   text_en     TEXT NOT NULL,
+  note_fr     TEXT NULL,                       -- optional: why this option is wrong
+  note_en     TEXT NULL,
   PRIMARY KEY (question_id, position),
   CONSTRAINT fk_options_question FOREIGN KEY (question_id)
     REFERENCES questions (id) ON DELETE CASCADE ON UPDATE CASCADE

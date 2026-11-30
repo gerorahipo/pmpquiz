@@ -24,10 +24,10 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       en: 'The stakeholder engagement assessment matrix shows (current → desired): finance director: resistant → neutral; operations manager: neutral → neutral; union representative: unaware → supportive; sponsor: supportive → leading. For which stakeholder does the engagement plan require NO action to change the engagement level?',
     },
     options: [
-      { fr: 'La directrice financière', en: 'The finance director' },
+      { fr: 'La directrice financière', en: 'The finance director', note: { fr: "Elle a un écart (résistante → neutre) : une action d'évolution est nécessaire.", en: "She has a gap (resistant → neutral): a change action is needed." } },
       { fr: "Le responsable des opérations", en: "The operations manager" },
-      { fr: 'Le représentant syndical', en: 'The union representative' },
-      { fr: 'Le sponsor', en: 'The sponsor' },
+      { fr: 'Le représentant syndical', en: 'The union representative', note: { fr: "Il y a un écart (non informé → favorable) : l'engagement doit évoluer.", en: "There is a gap (unaware → supportive): engagement must evolve." } },
+      { fr: 'Le sponsor', en: 'The sponsor', note: { fr: "Favorable ne suffit pas : l'objectif est « leader », donc l'écart persiste.", en: "Supportive is not enough: the target is “leading”, so the gap remains." } },
     ],
     correct: 1,
     explanation: {
@@ -45,10 +45,10 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       en: 'A residents’ group can block site access through protests (power) and demands immediate answers (urgency), but has no contractual link or recognized relationship with the project (no legitimacy). According to the salience model (power, legitimacy, urgency), how should this stakeholder be classified?',
     },
     options: [
-      { fr: 'Dominante (pouvoir + légitimité)', en: 'Dominant (power + legitimacy)' },
-      { fr: 'Dépendante (légitimité + urgence)', en: 'Dependent (legitimacy + urgency)' },
+      { fr: 'Dominante (pouvoir + légitimité)', en: 'Dominant (power + legitimacy)', note: { fr: "La dominante combine pouvoir ET légitimité ; ici la légitimité manque.", en: "Dominant combines power AND legitimacy; legitimacy is missing here." } },
+      { fr: 'Dépendante (légitimité + urgence)', en: 'Dependent (legitimacy + urgency)', note: { fr: "La dépendante a légitimité et urgence mais pas de pouvoir ; ici le pouvoir existe.", en: "Dependent has legitimacy and urgency but no power; here power exists." } },
       { fr: 'Dangereuse (pouvoir + urgence)', en: 'Dangerous (power + urgency)' },
-      { fr: 'Définitive (pouvoir + légitimité + urgence)', en: 'Definitive (power + legitimacy + urgency)' },
+      { fr: 'Définitive (pouvoir + légitimité + urgence)', en: 'Definitive (power + legitimacy + urgency)', note: { fr: "Définitive exige les trois attributs, or la légitimité est absente.", en: "Definitive requires all three attributes, and legitimacy is absent." } },
     ],
     correct: 2,
     explanation: {
@@ -67,9 +67,9 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
     },
     options: [
       { fr: "Clarifier avec le sponsor l'étendue de la délégation et la consigner dans la gouvernance", en: "Clarify the scope of the delegation with the sponsor and record it in governance" },
-      { fr: 'Exiger une validation écrite du sponsor pour chaque décision, quelle que soit son importance', en: 'Require written sponsor approval for every decision, whatever its importance' },
-      { fr: 'Soumettre chaque reprise de travail comme une demande de changement facturable au sponsor', en: 'Submit each rework as a chargeable change request to the sponsor' },
-      { fr: 'Demander au sponsor de remplacer son conseiller par un représentant plus proche de lui', en: 'Ask the sponsor to replace the advisor with a representative closer to them' },
+      { fr: 'Exiger une validation écrite du sponsor pour chaque décision, quelle que soit son importance', en: 'Require written sponsor approval for every decision, whatever its importance', note: { fr: "Un goulot d'étranglement qui ralentit le projet sans clarifier la délégation.", en: "A bottleneck that slows the project without clarifying the delegation." } },
+      { fr: 'Soumettre chaque reprise de travail comme une demande de changement facturable au sponsor', en: 'Submit each rework as a chargeable change request to the sponsor', note: { fr: "Facturer le retravail ne traite pas la cause : le flou sur les droits de décision.", en: "Charging the rework does not address the cause: unclear decision rights." } },
+      { fr: 'Demander au sponsor de remplacer son conseiller par un représentant plus proche de lui', en: 'Ask the sponsor to replace the advisor with a representative closer to them', note: { fr: "Changer de conseiller déplace le problème ; la délégation resterait floue.", en: "Replacing the advisor moves the problem; the delegation would stay unclear." } },
     ],
     correct: 0,
     explanation: {
@@ -87,10 +87,10 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       en: 'A hospital is rolling out a new patient-record system. Despite training and management support, usage stalls in surgery. The project manager learns that the ward’s lead nurse — no formal authority but highly respected by colleagues — considers the tool unsafe and says so around her. What is the BEST action?',
     },
     options: [
-      { fr: "Demander au chef de service d'imposer l'utilisation de l'outil", en: 'Ask the head of department to mandate use of the tool' },
-      { fr: "Ajouter une session de formation obligatoire pour tout le service", en: 'Add a mandatory training session for the whole ward' },
+      { fr: "Demander au chef de service d'imposer l'utilisation de l'outil", en: 'Ask the head of department to mandate use of the tool', note: { fr: "Imposer l'outil risque de renforcer la résistance sans traiter ses craintes.", en: "Mandating the tool risks strengthening resistance without addressing her fears." } },
+      { fr: "Ajouter une session de formation obligatoire pour tout le service", en: 'Add a mandatory training session for the whole ward', note: { fr: "Plus de formation ne répond pas à une objection de sécurité venant d'une influenceuse.", en: "More training does not answer a safety objection from an influencer." } },
       { fr: "La rencontrer pour comprendre ses craintes, puis l'associer aux ajustements et aux tests", en: "Meet her to understand her concerns, then involve her in adjustments and testing" },
-      { fr: "Limiter la diffusion des informations qu'elle reçoit pour réduire la propagation de son discours", en: 'Limit the information she receives to reduce the spread of her views' },
+      { fr: "Limiter la diffusion des informations qu'elle reçoit pour réduire la propagation de son discours", en: 'Limit the information she receives to reduce the spread of her views', note: { fr: "Isoler une influenceuse aggrave la défiance et le bouche-à-oreille.", en: "Isolating an influencer worsens distrust and word of mouth." } },
     ],
     correct: 2,
     explanation: {
@@ -108,10 +108,10 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       en: 'The executive committee receives the same 30-slide weekly report as the project team. Executives rarely open it and ask in meetings questions whose answers are in it. What is the project manager’s best action?',
     },
     options: [
-      { fr: 'Réduire unilatéralement le rapport à une seule diapositive de synthèse', en: 'Unilaterally cut the report down to a single summary slide' },
+      { fr: 'Réduire unilatéralement le rapport à une seule diapositive de synthèse', en: 'Unilaterally cut the report down to a single summary slide', note: { fr: "Réduire à une diapositive suppose leurs besoins sans les vérifier.", en: "Cutting to one slide assumes their needs without checking." } },
       { fr: "Définir avec les dirigeants leurs besoins (contenu, format, fréquence) et mettre à jour le plan de communication", en: "Define the executives’ needs (content, format, frequency) with them and update the communications plan" },
-      { fr: "Envoyer le rapport plus tôt afin qu'ils aient plus de temps pour le lire", en: 'Send the report earlier so they have more time to read it' },
-      { fr: 'Présenter oralement le rapport complet au début de chaque réunion', en: 'Present the full report orally at the start of each meeting' },
+      { fr: "Envoyer le rapport plus tôt afin qu'ils aient plus de temps pour le lire", en: 'Send the report earlier so they have more time to read it', note: { fr: "Un envoi plus tôt ne change rien à un contenu mal adapté.", en: "Sending earlier changes nothing about poorly suited content." } },
+      { fr: 'Présenter oralement le rapport complet au début de chaque réunion', en: 'Present the full report orally at the start of each meeting', note: { fr: "Présenter l'intégralité à l'oral reproduit le même contenu non adapté, en plus long.", en: "Presenting everything orally repeats the same unsuited content, only longer." } },
     ],
     correct: 1,
     explanation: {
@@ -129,9 +129,9 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       en: 'A project manager wants to detect EARLY a drop in engagement among key decision-makers, before it blocks the project. Which indicator is most useful?',
     },
     options: [
-      { fr: "Le nombre de livrables produits par l'équipe ce mois-ci", en: 'The number of deliverables the team produced this month' },
-      { fr: "Le nombre de courriels envoyés aux parties prenantes", en: 'The number of emails sent to stakeholders' },
-      { fr: "Le pourcentage d'avancement du planning", en: 'Schedule percent complete' },
+      { fr: "Le nombre de livrables produits par l'équipe ce mois-ci", en: 'The number of deliverables the team produced this month', note: { fr: "Mesure l'activité de l'équipe, pas l'engagement des décideurs.", en: "Measures team output, not decision-makers' engagement." } },
+      { fr: "Le nombre de courriels envoyés aux parties prenantes", en: 'The number of emails sent to stakeholders', note: { fr: "Mesure l'activité du chef de projet, pas la réaction des parties prenantes.", en: "Measures the project manager's activity, not stakeholders' response." } },
+      { fr: "Le pourcentage d'avancement du planning", en: 'Schedule percent complete', note: { fr: "Mesure l'avancement technique, indicateur tardif pour l'engagement.", en: "Measures technical progress, a lagging indicator for engagement." } },
       { fr: "Les délais de réponse aux décisions et la participation des décideurs", en: "Decision response times and decision-makers’ participation" },
     ],
     correct: 3,
@@ -150,10 +150,10 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       en: 'A regional director classified as "keep satisfied" (high power, low interest) learns that the project will cut their department’s budget by 15%. They suddenly request meetings and detailed information. What should the project manager do?',
     },
     options: [
-      { fr: 'Continuer à le tenir satisfait avec les rapports mensuels existants', en: 'Keep him satisfied with the existing monthly reports' },
+      { fr: 'Continuer à le tenir satisfait avec les rapports mensuels existants', en: 'Keep him satisfied with the existing monthly reports', note: { fr: "Ses rapports mensuels ne répondent plus à son nouvel intérêt : il est « à gérer de près ».", en: "Monthly reports no longer match his new interest: he is “manage closely”." } },
       { fr: "Le reclasser « gérer de près », revoir l'analyse et comprendre d'abord ses préoccupations", en: "Reclassify him as \"manage closely\", revisit the analysis and first understand his concerns" },
-      { fr: "Le traiter comme résistant et limiter l'information pour éviter un conflit", en: 'Treat him as resistant and limit information to avoid conflict' },
-      { fr: "Rediriger toutes ses demandes vers le sponsor pour préserver le temps de l'équipe", en: 'Redirect all his requests to the sponsor to protect the team’s time' },
+      { fr: "Le traiter comme résistant et limiter l'information pour éviter un conflit", en: 'Treat him as resistant and limit information to avoid conflict', note: { fr: "Le juger résistant avant de l'écouter est une supposition ; limiter l'information aggrave la situation.", en: "Judging him resistant before listening is an assumption; limiting information worsens things." } },
+      { fr: "Rediriger toutes ses demandes vers le sponsor pour préserver le temps de l'équipe", en: 'Redirect all his requests to the sponsor to protect the team’s time', note: { fr: "Le renvoyer vers le sponsor évite le dialogue avec une partie prenante à fort pouvoir.", en: "Redirecting him to the sponsor avoids dialogue with a high-power stakeholder." } },
     ],
     correct: 1,
     explanation: {
@@ -171,10 +171,10 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       en: 'On an agile project, the designated product owner is an analyst with no decision-making authority. Several times a business director changes mid-sprint the priorities the PO validated, creating conflict with the team. What should the project manager (or Scrum Master) do?',
     },
     options: [
-      { fr: "Demander à l'équipe d'ignorer les demandes du directeur", en: 'Tell the team to ignore the director’s requests' },
-      { fr: "Laisser le directeur prioriser directement le backlog avec l'équipe", en: 'Let the director prioritize the backlog directly with the team' },
+      { fr: "Demander à l'équipe d'ignorer les demandes du directeur", en: 'Tell the team to ignore the director’s requests', note: { fr: "Ignorer un directeur influent crée un conflit sans résoudre le problème de mandat.", en: "Ignoring an influential director creates conflict without fixing the mandate." } },
+      { fr: "Laisser le directeur prioriser directement le backlog avec l'équipe", en: 'Let the director prioritize the backlog directly with the team', note: { fr: "Cela retire au PO son rôle et noie l'équipe sous des priorités changeantes.", en: "That strips the PO of the role and swamps the team with shifting priorities." } },
       { fr: "Faire donner au PO un mandat clair par le sponsor et cadrer la contribution du directeur via le PO", en: "Have the sponsor give the PO a clear mandate and channel the director’s input through the PO" },
-      { fr: 'Ajouter un second product owner issu du métier pour partager les arbitrages', en: 'Add a second business-side product owner to share trade-offs' },
+      { fr: 'Ajouter un second product owner issu du métier pour partager les arbitrages', en: 'Add a second business-side product owner to share trade-offs', note: { fr: "Deux PO sans mandat renforcé multiplient la confusion.", en: "Two POs without a stronger mandate multiply confusion." } },
     ],
     correct: 2,
     explanation: {
@@ -192,10 +192,10 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       en: 'Supplier A asks the project manager for the prices proposed by competing supplier B to adjust their bid, claiming "everybody is informed anyway". The project manager had access to those prices during evaluation. What should they do?',
     },
     options: [
-      { fr: 'Communiquer les prix pour garantir une concurrence équitable', en: 'Share the prices to ensure fair competition' },
-      { fr: 'Communiquer seulement une fourchette approximative', en: 'Share only an approximate range' },
+      { fr: 'Communiquer les prix pour garantir une concurrence équitable', en: 'Share the prices to ensure fair competition', note: { fr: "Divulguer les prix d'un concurrent viole la confidentialité et fausse la concurrence.", en: "Disclosing a competitor's prices breaches confidentiality and distorts competition." } },
+      { fr: 'Communiquer seulement une fourchette approximative', en: 'Share only an approximate range', note: { fr: "Une fourchette reste une divulgation d'information confidentielle.", en: "A range is still a disclosure of confidential information." } },
       { fr: "Refuser de divulguer ces informations confidentielles et orienter vers la procédure d'achat", en: "Refuse to disclose the confidential information and refer to the procurement procedure" },
-      { fr: 'Ne pas répondre à la demande', en: 'Not respond to the request' },
+      { fr: 'Ne pas répondre à la demande', en: 'Not respond to the request', note: { fr: "Ne pas répondre laisse la demande en suspens ; mieux vaut un refus clair.", en: "Not answering leaves the request hanging; a clear refusal is better." } },
     ],
     correct: 2,
     explanation: {
@@ -213,10 +213,10 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       en: 'A project team of 6 (project manager included) works with the sponsor and 3 other key stakeholders. The plan adds 4 new stakeholders from another department. By how much does the number of potential communication channels increase?',
     },
     options: [
-      { fr: '4', en: '4' },
-      { fr: '40', en: '40' },
+      { fr: '4', en: '4', note: { fr: "4 est le nombre de nouvelles personnes, pas la variation du nombre de canaux.", en: "4 is the number of new people, not the change in channels." } },
+      { fr: '40', en: '40', note: { fr: "40 ne correspond à aucun calcul n(n−1)/2 de ce scénario.", en: "40 matches no n(n−1)/2 calculation in this scenario." } },
       { fr: '46', en: '46' },
-      { fr: '91', en: '91' },
+      { fr: '91', en: '91', note: { fr: "91 est le total après ajout ; on demande l'augmentation (91 − 45).", en: "91 is the total after the addition; the question asks the increase (91 − 45)." } },
     ],
     correct: 2,
     explanation: {
@@ -234,9 +234,9 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       en: 'An offshore team delivered a component that does not match expectations, although the requirement had been explained by video call and the team had answered "yes, understood". Which communication practice would best have reduced this risk?',
     },
     options: [
-      { fr: 'Multiplier les visioconférences de suivi', en: 'Hold more follow-up video calls' },
-      { fr: "Exiger un rapport quotidien de présence", en: 'Require a daily attendance report' },
-      { fr: "Envoyer l'exigence uniquement par courriel (communication push)", en: 'Send the requirement by email only (push communication)' },
+      { fr: 'Multiplier les visioconférences de suivi', en: 'Hold more follow-up video calls', note: { fr: "D'autres réunions ne prouvent pas que le message est compris.", en: "More meetings do not prove the message is understood." } },
+      { fr: "Exiger un rapport quotidien de présence", en: 'Require a daily attendance report', note: { fr: "La présence ne dit rien de la compréhension de l'exigence.", en: "Attendance says nothing about understanding the requirement." } },
+      { fr: "Envoyer l'exigence uniquement par courriel (communication push)", en: 'Send the requirement by email only (push communication)', note: { fr: "Un envoi unilatéral ne vérifie pas la réception ni la compréhension.", en: "One-way sending checks neither receipt nor understanding." } },
       { fr: "Faire reformuler l'exigence par l'équipe, puis confirmer par écrit", en: "Have the team restate the requirement, then confirm in writing" },
     ],
     correct: 3,
@@ -255,10 +255,10 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       en: 'A regulatory body requires a written, time-stamped notice for any change that may affect product compliance. Such a change has just been approved. What is the most appropriate communication method?',
     },
     options: [
-      { fr: "Un appel téléphonique au référent de l'organisme, plus rapide", en: 'A phone call to the regulator’s contact, which is faster' },
+      { fr: "Un appel téléphonique au référent de l'organisme, plus rapide", en: 'A phone call to the regulator’s contact, which is faster', note: { fr: "Un appel ne laisse pas de trace écrite horodatée comme exigé.", en: "A call leaves no time-stamped written record as required." } },
       { fr: "Une notification écrite formelle (push), avec accusé de réception conservé", en: "A formal written notice (push), with acknowledgment of receipt kept" },
-      { fr: 'La publication de la modification sur le portail du projet (pull)', en: 'Posting the change on the project portal (pull)' },
-      { fr: 'Une présentation lors de la prochaine réunion d’avancement', en: 'A presentation at the next progress meeting' },
+      { fr: 'La publication de la modification sur le portail du projet (pull)', en: 'Posting the change on the project portal (pull)', note: { fr: "Un portail (pull) ne garantit pas que l'organisme prend connaissance de l'avis.", en: "A portal (pull) does not guarantee the regulator sees the notice." } },
+      { fr: 'Une présentation lors de la prochaine réunion d’avancement', en: 'A presentation at the next progress meeting', note: { fr: "Une présentation orale n'est pas une notification écrite et horodatée.", en: "An oral presentation is not a written, time-stamped notice." } },
     ],
     correct: 1,
     explanation: {
@@ -276,9 +276,9 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       en: 'A director publicly states support for the project, but for two months has not released the experts from her department promised for testing. When the project manager asks, she replies "I’m fully with you". What is the BEST action?',
     },
     options: [
-      { fr: 'La considérer favorable et attendre que les experts soient libérés', en: 'Treat her as supportive and wait for the experts to be released' },
-      { fr: 'La reclasser comme résistante et escalader immédiatement', en: 'Reclassify her as resistant and escalate immediately' },
-      { fr: "Demander au sponsor de lui imposer la libération des experts", en: 'Ask the sponsor to force the release of the experts' },
+      { fr: 'La considérer favorable et attendre que les experts soient libérés', en: 'Treat her as supportive and wait for the experts to be released', note: { fr: "Attendre passivement laisse un écart d'engagement s'installer.", en: "Waiting passively lets an engagement gap settle in." } },
+      { fr: 'La reclasser comme résistante et escalader immédiatement', en: 'Reclassify her as resistant and escalate immediately', note: { fr: "La reclasser résistante et escalader sans dialogue risque de la braquer.", en: "Reclassifying her resistant and escalating without dialogue may antagonize her." } },
+      { fr: "Demander au sponsor de lui imposer la libération des experts", en: 'Ask the sponsor to force the release of the experts', note: { fr: "Imposer via le sponsor sans comprendre ses contraintes peut créer une opposante.", en: "Forcing it via the sponsor without understanding her constraints may create an opponent." } },
       { fr: "Clarifier ses contraintes et convenir d'actions concrètes datées, en réévaluant son engagement réel", en: "Clarify her constraints and agree dated, concrete actions, reassessing her actual engagement" },
     ],
     correct: 3,
@@ -298,9 +298,9 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
     },
     options: [
       { fr: "Escalader au sponsor via la gouvernance, avec les options, leurs impacts et l'échéance", en: "Escalate to the sponsor through governance, with options, impacts and the deadline" },
-      { fr: "Trancher en faveur de l'option la moins risquée pour tenir le planning", en: 'Decide in favor of the least risky option to keep the schedule' },
-      { fr: "Reporter la décision jusqu'à ce qu'un consensus apparaisse", en: 'Postpone the decision until a consensus emerges' },
-      { fr: 'Demander à chacun de décider pour sa partie du périmètre', en: 'Ask each to decide for their own part of the scope' },
+      { fr: "Trancher en faveur de l'option la moins risquée pour tenir le planning", en: 'Decide in favor of the least risky option to keep the schedule', note: { fr: "Trancher seul sort du rôle du chef de projet : la décision relève du comité.", en: "Deciding alone exceeds the project manager's role: the decision belongs to the committee." } },
+      { fr: "Reporter la décision jusqu'à ce qu'un consensus apparaisse", en: 'Postpone the decision until a consensus emerges', note: { fr: "Attendre un consensus met le chemin critique en danger dans trois semaines.", en: "Waiting for consensus endangers the critical path in three weeks." } },
+      { fr: 'Demander à chacun de décider pour sa partie du périmètre', en: 'Ask each to decide for their own part of the scope', note: { fr: "Scinder le périmètre fragmente le produit au lieu de trancher l'orientation.", en: "Splitting the scope fragments the product instead of settling the direction." } },
     ],
     correct: 0,
     explanation: {
@@ -318,9 +318,9 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       en: 'In sprint reviews, only power users give feedback. After go-live, the occasional users — the majority — reject the usability. Which practice should have been applied?',
     },
     options: [
-      { fr: 'Organiser davantage de revues de sprint', en: 'Hold more sprint reviews' },
-      { fr: 'Faire valider chaque incrément par le sponsor', en: 'Have each increment approved by the sponsor' },
-      { fr: 'Ajouter des sessions de formation pour les utilisateurs occasionnels', en: 'Add training sessions for occasional users' },
+      { fr: 'Organiser davantage de revues de sprint', en: 'Hold more sprint reviews', note: { fr: "Plus de revues avec les mêmes personnes reproduit le biais de représentativité.", en: "More reviews with the same people repeat the representativeness bias." } },
+      { fr: 'Faire valider chaque incrément par le sponsor', en: 'Have each increment approved by the sponsor', note: { fr: "Une validation du sponsor ne remplace pas le retour des utilisateurs réels.", en: "Sponsor approval does not replace feedback from real users." } },
+      { fr: 'Ajouter des sessions de formation pour les utilisateurs occasionnels', en: 'Add training sessions for occasional users', note: { fr: "La formation après coup ne corrige pas une ergonomie jamais testée par ces utilisateurs.", en: "After-the-fact training does not fix usability never tested by these users." } },
       { fr: "Réexaminer l'identification des parties prenantes pour inclure tous les groupes d'utilisateurs", en: "Revisit stakeholder identification to include every user group" },
     ],
     correct: 3,
@@ -339,10 +339,10 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       en: 'At the start of an energy-network project in a region the team barely knows, the project manager fears missing stakeholders. Which approach best reduces that risk?',
     },
     options: [
-      { fr: "Se baser sur l'organigramme de l'organisation cliente", en: 'Rely on the client organization’s org chart' },
-      { fr: 'Attendre que les parties prenantes se manifestent', en: 'Wait for stakeholders to come forward' },
+      { fr: "Se baser sur l'organigramme de l'organisation cliente", en: 'Rely on the client organization’s org chart', note: { fr: "L'organigramme ignore les acteurs externes de la région.", en: "The org chart ignores the region's external actors." } },
+      { fr: 'Attendre que les parties prenantes se manifestent', en: 'Wait for stakeholders to come forward', note: { fr: "Attendre revient à découvrir les parties prenantes en pleine crise.", en: "Waiting means discovering stakeholders in the middle of a crisis." } },
       { fr: "Demander aux parties prenantes connues « qui d'autre est concerné ? » et croiser avec les leçons apprises", en: "Ask known stakeholders \"who else is affected?\" and cross-check with lessons learned" },
-      { fr: 'Envoyer un questionnaire général à tous les habitants de la région', en: 'Send a general questionnaire to everyone in the region' },
+      { fr: 'Envoyer un questionnaire général à tous les habitants de la région', en: 'Send a general questionnaire to everyone in the region', note: { fr: "Un questionnaire général est coûteux et peu ciblé.", en: "A blanket questionnaire is costly and unfocused." } },
     ],
     correct: 2,
     explanation: {
@@ -360,10 +360,10 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       en: 'In a meeting with a partner from a culture that avoids saying "no" directly, a manager answers "we will try" to a request to deliver three weeks earlier. The project manager then receives signs of delay. What is the best approach?',
     },
     options: [
-      { fr: 'Interpréter la réponse comme un engagement ferme et le consigner', en: 'Interpret the answer as a firm commitment and record it' },
-      { fr: 'Exiger un engagement écrit signé sous 24 heures', en: 'Demand a signed written commitment within 24 hours' },
+      { fr: 'Interpréter la réponse comme un engagement ferme et le consigner', en: 'Interpret the answer as a firm commitment and record it', note: { fr: "Un « nous allons essayer » n'est pas un engagement ferme dans cette culture.", en: "“We will try” is not a firm commitment in this culture." } },
+      { fr: 'Exiger un engagement écrit signé sous 24 heures', en: 'Demand a signed written commitment within 24 hours', note: { fr: "Exiger une signature immédiate peut être perçu comme un affront et fermer le dialogue.", en: "Demanding an immediate signature may be seen as an affront and close dialogue." } },
       { fr: "Clarifier en privé, par des questions ouvertes, les vraies contraintes, puis confirmer par écrit", en: "Clarify privately, with open questions, the real constraints, then confirm in writing" },
-      { fr: 'Escalader au sponsor pour obtenir une décision', en: 'Escalate to the sponsor for a decision' },
+      { fr: 'Escalader au sponsor pour obtenir une décision', en: 'Escalate to the sponsor for a decision', note: { fr: "Escalader avant de comprendre les vraies contraintes précipite un conflit.", en: "Escalating before understanding the real constraints precipitates a conflict." } },
     ],
     correct: 2,
     explanation: {
@@ -381,9 +381,9 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       en: 'A supportive business manager is invited to all weekly team meetings (about 12 hours a week). He is increasingly absent and complains of lack of time, but still supports the project and approves key points. What should the project manager do?',
     },
     options: [
-      { fr: 'Exiger sa présence à toutes les réunions pour préserver son engagement', en: 'Require his attendance at all meetings to preserve engagement' },
-      { fr: 'Le retirer du registre des parties prenantes actives', en: 'Remove him from the active stakeholder register' },
-      { fr: "Le remplacer par un délégué sans pouvoir de décision", en: 'Replace him with a delegate with no decision authority' },
+      { fr: 'Exiger sa présence à toutes les réunions pour préserver son engagement', en: 'Require his attendance at all meetings to preserve engagement', note: { fr: "Forcer la présence risque d'épuiser un allié déjà favorable.", en: "Forcing attendance risks exhausting an already-supportive ally." } },
+      { fr: 'Le retirer du registre des parties prenantes actives', en: 'Remove him from the active stakeholder register', note: { fr: "Le retirer fait perdre un soutien actif et ses validations.", en: "Removing him loses an active supporter and his approvals." } },
+      { fr: "Le remplacer par un délégué sans pouvoir de décision", en: 'Replace him with a delegate with no decision authority', note: { fr: "Un délégué sans pouvoir prive le projet de ses décisions.", en: "A delegate with no authority deprives the project of his decisions." } },
       { fr: "Adapter son engagement : le solliciter aux moments décisionnels et lui envoyer une synthèse ciblée", en: "Adapt his engagement: involve him at decision points and send a targeted summary" },
     ],
     correct: 3,
@@ -403,9 +403,9 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
     },
     options: [
       { fr: "Inviter chacun à exposer sa position et organiser une séance commune pour aligner les priorités", en: "Invite each to state their position openly and hold a joint session to align priorities" },
-      { fr: 'Garder les deux confidences et suivre la priorité du plus influent', en: 'Keep both confidences and follow the more influential one’s priority' },
-      { fr: "Révéler à chacun ce que l'autre a dit afin d'accélérer la résolution", en: 'Reveal to each what the other said to speed up resolution' },
-      { fr: 'Choisir la priorité qui lui semble la meilleure sans en informer personne', en: 'Pick the priority he or she thinks best without telling anyone' },
+      { fr: 'Garder les deux confidences et suivre la priorité du plus influent', en: 'Keep both confidences and follow the more influential one’s priority', note: { fr: "Suivre le plus influent trahit l'autre et ignore l'objectif du projet.", en: "Following the more influential betrays the other and ignores the project objective." } },
+      { fr: "Révéler à chacun ce que l'autre a dit afin d'accélérer la résolution", en: 'Reveal to each what the other said to speed up resolution', note: { fr: "Révéler les confidences détruit la confiance et peut envenimer le conflit.", en: "Revealing confidences destroys trust and may inflame the conflict." } },
+      { fr: 'Choisir la priorité qui lui semble la meilleure sans en informer personne', en: 'Pick the priority he or she thinks best without telling anyone', note: { fr: "Décider seul et sans transparence court-circuite la collaboration.", en: "Deciding alone and without transparency bypasses collaboration." } },
     ],
     correct: 0,
     explanation: {
@@ -424,9 +424,9 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
     },
     options: [
       { fr: "Le registre consigne l'identification, l'évaluation (attentes, influence, intérêt) et la classification des parties prenantes", en: 'The register records stakeholder identification, assessment (expectations, influence, interest) and classification' },
-      { fr: "Le plan d'engagement est figé après l'approbation de la charte", en: 'The engagement plan is frozen after the charter is approved' },
+      { fr: "Le plan d'engagement est figé après l'approbation de la charte", en: 'The engagement plan is frozen after the charter is approved', note: { fr: "Le plan d'engagement est un document vivant, révisé au fil du projet.", en: "The engagement plan is a living document, revised throughout the project." } },
       { fr: "Le plan d'engagement décrit les stratégies et actions pour faire évoluer l'engagement actuel vers l'engagement souhaité", en: 'The engagement plan describes the strategies and actions to move current engagement toward desired engagement' },
-      { fr: 'Le registre est produit une seule fois pendant le démarrage', en: 'The register is produced once during initiation' },
+      { fr: 'Le registre est produit une seule fois pendant le démarrage', en: 'The register is produced once during initiation', note: { fr: "Le registre se met à jour tout au long du projet, pas une seule fois.", en: "The register is updated throughout the project, not just once." } },
     ],
     correct: 0,
     correctMultiple: [0, 2],
@@ -446,9 +446,9 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
     },
     options: [
       { fr: "Répondre factuellement via le porte-parole et le sponsor, et dialoguer avec l'ONG sur ses préoccupations", en: "Respond factually through the spokesperson and sponsor, and talk with the NGO about its concerns" },
-      { fr: 'Publier un démenti sur les réseaux sociaux au nom du projet', en: 'Post a rebuttal on social media on behalf of the project' },
-      { fr: 'Ne pas réagir pour ne pas amplifier la polémique', en: 'Not react so as not to amplify the controversy' },
-      { fr: "Demander au service juridique d'envoyer une mise en demeure à l'ONG", en: 'Ask the legal department to send the NGO a formal notice' },
+      { fr: 'Publier un démenti sur les réseaux sociaux au nom du projet', en: 'Post a rebuttal on social media on behalf of the project', note: { fr: "Un démenti individuel sur les réseaux contourne le porte-parole et peut amplifier la polémique.", en: "An individual rebuttal on social media bypasses the spokesperson and may amplify the controversy." } },
+      { fr: 'Ne pas réagir pour ne pas amplifier la polémique', en: 'Not react so as not to amplify the controversy', note: { fr: "Le silence laisse le récit de l'ONG s'installer.", en: "Silence lets the NGO's narrative take hold." } },
+      { fr: "Demander au service juridique d'envoyer une mise en demeure à l'ONG", en: 'Ask the legal department to send the NGO a formal notice', note: { fr: "Une mise en demeure aggrave la défiance sans traiter la préoccupation de fond.", en: "A formal notice deepens distrust without addressing the underlying concern." } },
     ],
     correct: 0,
     explanation: {
@@ -466,10 +466,10 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       en: 'A project manager invites all 60 identified stakeholders to every design workshop from the start. The workshops become unmanageable and several key stakeholders feel swamped. Which step of the engagement process was neglected?',
     },
     options: [
-      { fr: "L'identification des parties prenantes", en: 'Stakeholder identification' },
+      { fr: "L'identification des parties prenantes", en: 'Stakeholder identification', note: { fr: "L'identification est faite : 60 parties prenantes ont été recensées.", en: "Identification is done: 60 stakeholders have been listed." } },
       { fr: "L'analyse et la priorisation, pour planifier un engagement adapté (qui, quand, comment)", en: "Analysis and prioritization, to plan tailored engagement (who, when, how)" },
-      { fr: "Le suivi de l'engagement des parties prenantes", en: 'Monitoring stakeholder engagement' },
-      { fr: "La clôture des relations avec les parties prenantes", en: 'Closing out stakeholder relationships' },
+      { fr: "Le suivi de l'engagement des parties prenantes", en: 'Monitoring stakeholder engagement', note: { fr: "Le suivi vient après la planification de l'engagement, qui manque ici.", en: "Monitoring comes after engagement planning, which is missing here." } },
+      { fr: "La clôture des relations avec les parties prenantes", en: 'Closing out stakeholder relationships', note: { fr: "La clôture intervient en fin de projet, pas au démarrage des ateliers.", en: "Closure happens at project end, not when workshops begin." } },
     ],
     correct: 1,
     explanation: {
@@ -487,9 +487,9 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       en: 'In the iteration review, a director says the increment does not match what he asked for six weeks earlier. The user story approved by the product owner does match his written request at the time. What should the project manager do?',
     },
     options: [
-      { fr: 'Lui rappeler que la story validée correspond à sa demande écrite et clore le sujet', en: 'Remind him the approved story matches his written request and close the matter' },
-      { fr: "Intégrer immédiatement la modification dans l'itération en cours pour le satisfaire", en: 'Immediately add the change to the current iteration to satisfy him' },
-      { fr: "Escalader la divergence au sponsor pour obtenir son arbitrage", en: 'Escalate the divergence to the sponsor for arbitration' },
+      { fr: 'Lui rappeler que la story validée correspond à sa demande écrite et clore le sujet', en: 'Remind him the approved story matches his written request and close the matter', note: { fr: "Défendre l'ancien besoin au lieu de comprendre le besoin actuel ferme le dialogue.", en: "Defending the old need instead of understanding today's need closes the dialogue." } },
+      { fr: "Intégrer immédiatement la modification dans l'itération en cours pour le satisfaire", en: 'Immediately add the change to the current iteration to satisfy him', note: { fr: "Insérer un changement en cours d'itération court-circuite le product owner.", en: "Inserting a change mid-iteration bypasses the product owner." } },
+      { fr: "Escalader la divergence au sponsor pour obtenir son arbitrage", en: 'Escalate the divergence to the sponsor for arbitration', note: { fr: "Escalader une évolution normale du besoin est disproportionné.", en: "Escalating a normal evolution of the need is disproportionate." } },
       { fr: "Comprendre l'évolution de son besoin, puis inscrire le nouvel élément au backlog pour priorisation par le PO", en: "Understand how his need evolved, then add the new item to the backlog for the PO to prioritize" },
     ],
     correct: 3,
@@ -508,10 +508,10 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       en: 'Stakeholder analysis reveals that a strategic supplier might withdraw from the project if the budget were cut. Where and how should this finding be handled?',
     },
     options: [
-      { fr: 'Dans le journal des problèmes, avec une action immédiate de résolution', en: 'In the issue log, with an immediate resolution action' },
+      { fr: 'Dans le journal des problèmes, avec une action immédiate de résolution', en: 'In the issue log, with an immediate resolution action', note: { fr: "Le désengagement n'est pas encore survenu : ce n'est pas un problème (issue).", en: "The withdrawal has not happened yet: it is not an issue." } },
       { fr: "Dans le registre des risques, avec réponse et responsable, en lien avec le plan d'engagement", en: "In the risk register, with a response and owner, linked to the engagement plan" },
-      { fr: 'Dans le journal des modifications, comme demande de changement anticipée', en: 'In the change log, as an anticipated change request' },
-      { fr: 'Uniquement dans le plan de communication, sous forme de point de contact régulier', en: 'Only in the communications plan, as a regular touch point' },
+      { fr: 'Dans le journal des modifications, comme demande de changement anticipée', en: 'In the change log, as an anticipated change request', note: { fr: "Le journal des modifications consigne des changements demandés, pas des incertitudes.", en: "The change log records requested changes, not uncertainties." } },
+      { fr: 'Uniquement dans le plan de communication, sous forme de point de contact régulier', en: 'Only in the communications plan, as a regular touch point', note: { fr: "Le plan de communication seul ne gère pas un risque de désengagement.", en: "The communications plan alone does not manage a withdrawal risk." } },
     ],
     correct: 1,
     explanation: {

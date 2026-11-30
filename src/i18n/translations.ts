@@ -11,7 +11,7 @@ const fr = {
 
   homeTitle: 'Réussissez votre examen PMP®',
   homeSubtitle:
-    'Entraînez-vous avec des questions de type examen et révisez les concepts clés inspirés du PMBOK®. Fonctionne hors ligne, vos données restent sur votre appareil.',
+    'Entraînez-vous avec des questions de type examen et révisez les concepts clés inspirés du PMBOK®. Votre progression est enregistrée sur votre compte.',
   startQuiz: 'Lancer le quiz',
   questionCount: 'Nombre de questions',
   domainFilter: 'Domaine',
@@ -267,6 +267,13 @@ const fr = {
   errNameTooLong: 'Le nom est trop long (80 caractères maximum).',
 
   // readiness
+  whyOthersWrong: 'Pourquoi les autres réponses sont fausses',
+  confusionsTitle: 'Confusions fréquentes',
+  confusionsSubtitle: 'Les notions que l’examen adore mélanger : le contraste en un coup d’œil, puis un entraînement ciblé.',
+  confusionRule: 'À retenir :',
+  confusionPractice: 'S’entraîner ({n} questions)',
+  confusionsCardDesc: 'ROI vs VAN, réserves, crashing vs fast tracking, QA vs QC… avec des questions ciblées.',
+  openConfusions: 'Voir les confusions',
   readinessTitle: 'Niveau de préparation à l’examen',
   readinessScoreLabel: 'Score de préparation',
   readyInsufficient: 'Pas encore assez de données',
@@ -304,7 +311,7 @@ const en: typeof fr = {
 
   homeTitle: 'Pass your PMP® exam',
   homeSubtitle:
-    'Practice with exam-style questions and review key concepts inspired by the PMBOK®. Works offline, your data stays on your device.',
+    'Practice with exam-style questions and review key concepts inspired by the PMBOK®. Your progress is saved to your account.',
   startQuiz: 'Start quiz',
   questionCount: 'Number of questions',
   domainFilter: 'Domain',
@@ -560,6 +567,13 @@ const en: typeof fr = {
   errNameTooLong: 'The name is too long (80 characters maximum).',
 
   // readiness
+  whyOthersWrong: 'Why the other answers are wrong',
+  confusionsTitle: 'Frequent confusions',
+  confusionsSubtitle: 'The concepts the exam loves to mix up: the contrast at a glance, then targeted practice.',
+  confusionRule: 'Remember:',
+  confusionPractice: 'Practice ({n} questions)',
+  confusionsCardDesc: 'ROI vs NPV, reserves, crashing vs fast tracking, QA vs QC… with targeted questions.',
+  openConfusions: 'See the confusions',
   readinessTitle: 'Exam readiness',
   readinessScoreLabel: 'Readiness score',
   readyInsufficient: 'Not enough data yet',

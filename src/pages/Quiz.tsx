@@ -29,6 +29,28 @@ function toggleSelection(current: number[], i: number, max: number): number[] {
   return current
 }
 
+/** Per-option notes explaining why the wrong options are wrong (only for questions that carry them). */
+function OptionNotes({ question, correctSet }: { question: Question; correctSet: Set<number> }) {
+  const { t, L } = useI18n()
+  const items = question.options
+    .map((opt, i) => ({ opt, i }))
+    .filter(({ opt, i }) => opt.note && !correctSet.has(i))
+  if (items.length === 0) return null
+  return (
+    <div className="option-notes">
+      <p className="option-notes-title">{t('whyOthersWrong')}</p>
+      <ul>
+        {items.map(({ opt, i }) => (
+          <li key={i}>
+            <span className="option-letter">{String.fromCharCode(65 + i)}</span>
+            <span>{L(opt.note as Localized)}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )
+}
+
 export default function Quiz() {
   const { t, L } = useI18n()
   const navigate = useNavigate()
@@ -38,6 +60,8 @@ export default function Quiz() {
   const taskId = searchParams.get('task') || undefined
   const taskIdsParam = searchParams.get('tasks')
   const taskIds = taskIdsParam ? taskIdsParam.split(',').filter(Boolean) : undefined
+  const idsParam = searchParams.get('ids')
+  const questionIds = idsParam ? idsParam.split(',').filter(Boolean) : undefined
   const conceptId = searchParams.get('concept') || undefined
   const examSim = isExamMode(mode)
   const timeLimitSec = MODE_TIME_LIMIT[mode]
@@ -70,7 +94,7 @@ export default function Quiz() {
     setLoading(true)
     setError(false)
     api
-      .questionsForMode(mode, taskId, taskIds)
+      .questionsForMode(mode, taskId, taskIds, questionIds)
       .then((qs) => {
         if (cancelled) return
         const prepared = qs.map(shuffleOptions)
@@ -92,7 +116,7 @@ export default function Quiz() {
       cancelled = true
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [mode, taskId, taskIdsParam, timeLimitSec])
+  }, [mode, taskId, taskIdsParam, idsParam, timeLimitSec])
 
   // resolve the ECO task label for the focused-practice badge
   useEffect(() => {
@@ -284,7 +308,7 @@ export default function Quiz() {
     const pct = Math.round((correctCount / total) * 100)
     const message = pct >= 80 ? t('greatJob') : pct >= 60 ? t('goodJob') : t('keepGoing')
     const unanswered = total - answeredCount
-    const badgeLabel = conceptTitle ? L(conceptTitle) : taskId ? t('focusedPractice') : t(MODE_LABEL_KEYS[mode])
+    const badgeLabel = conceptTitle ? L(conceptTitle) : taskId || questionIds ? t('focusedPractice') : t(MODE_LABEL_KEYS[mode])
     return (
       <div className="page">
         <div className="card results">
@@ -378,6 +402,7 @@ export default function Quiz() {
                       <strong>{t('explanation')} : </strong>
                       {L(q.explanation)}
                     </p>
+                    <OptionNotes question={q} correctSet={correctSet} />
                   </div>
                 </details>
               )
@@ -586,6 +611,7 @@ export default function Quiz() {
               <strong>{t('explanation')} : </strong>
               {L(current.explanation)}
             </p>
+            <OptionNotes question={current} correctSet={correctSet} />
           </div>
         )}
 

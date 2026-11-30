@@ -17,6 +17,7 @@ import DomainSortGame from './pages/DomainSortGame'
 import Stats from './pages/Stats'
 import Auth from './pages/Auth'
 import Profile from './pages/Profile'
+import Confusions from './pages/Confusions'
 import Avatar from './components/Avatar'
 
 function Logo() {
@@ -113,6 +114,7 @@ export default function App() {
           <Route path="/glossary/game" element={<DomainSortGame />} />
           <Route path="/stats" element={<Stats />} />
           <Route path="/profile" element={<Profile />} />
+          <Route path="/confusions" element={<Confusions />} />
         </Routes>
       </main>
 

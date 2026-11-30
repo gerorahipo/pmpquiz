@@ -24,7 +24,7 @@ final class Questions
         $ids = array_column($rows, 'id');
         $placeholders = implode(',', array_fill(0, count($ids), '?'));
         $stmt = $pdo->prepare(
-            "SELECT question_id, position, text_fr, text_en
+            "SELECT question_id, position, text_fr, text_en, note_fr, note_en
                FROM question_options
               WHERE question_id IN ($placeholders)
               ORDER BY question_id, position"
@@ -33,10 +33,11 @@ final class Questions
 
         $optionsByQuestion = [];
         foreach ($stmt->fetchAll(PDO::FETCH_ASSOC) as $opt) {
-            $optionsByQuestion[$opt['question_id']][] = [
-                'fr' => $opt['text_fr'],
-                'en' => $opt['text_en'],
-            ];
+            $option = ['fr' => $opt['text_fr'], 'en' => $opt['text_en']];
+            if ($opt['note_fr'] !== null || $opt['note_en'] !== null) {
+                $option['note'] = ['fr' => $opt['note_fr'] ?? '', 'en' => $opt['note_en'] ?? ''];
+            }
+            $optionsByQuestion[$opt['question_id']][] = $option;
         }
 
         $out = [];

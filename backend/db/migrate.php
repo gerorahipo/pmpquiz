@@ -24,6 +24,8 @@ ensureColumn($pdo, 'users', 'display_name', 'VARCHAR(80) NULL');
 ensureColumn($pdo, 'concepts', 'traps_fr', 'MEDIUMTEXT NULL');
 ensureColumn($pdo, 'concepts', 'traps_en', 'MEDIUMTEXT NULL');
 ensureColumn($pdo, 'questions', 'correct_multiple', 'JSON NULL');
+ensureColumn($pdo, 'question_options', 'note_fr', 'TEXT NULL');
+ensureColumn($pdo, 'question_options', 'note_en', 'TEXT NULL');
 
 echo "→ Seeding content…\n";
 seedContent($pdo, __DIR__ . '/seed');
@@ -95,7 +97,7 @@ function seedContent(PDO $pdo, string $seedDir): void
          VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)'
     );
     $oStmt = $pdo->prepare(
-        'INSERT INTO question_options (question_id, position, text_fr, text_en) VALUES (?, ?, ?, ?)'
+        'INSERT INTO question_options (question_id, position, text_fr, text_en, note_fr, note_en) VALUES (?, ?, ?, ?, ?, ?)'
     );
     $optionCount = 0;
     foreach ($questions as $q) {
@@ -112,7 +114,7 @@ function seedContent(PDO $pdo, string $seedDir): void
             $q['explanation']['en'],
         ]);
         foreach ($q['options'] as $i => $opt) {
-            $oStmt->execute([$q['id'], $i, $opt['fr'], $opt['en']]);
+            $oStmt->execute([$q['id'], $i, $opt['fr'], $opt['en'], $opt['note']['fr'] ?? null, $opt['note']['en'] ?? null]);
             $optionCount++;
         }
     }

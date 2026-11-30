@@ -2,6 +2,8 @@ export type Lang = 'fr' | 'en'
 
 export type Localized = Record<Lang, string>
 
+export type QuestionOption = Localized & { note?: Localized }
+
 /** ECO exam domains (Examination Content Outline) */
 export type Domain = 'people' | 'process' | 'business'
 
@@ -12,7 +14,8 @@ export interface BaseQuestion {
   id: string
   domain: Domain
   question: Localized
-  options: Localized[]
+  /** answer options; `note` (optional) says why a WRONG option is wrong, shown after answering */
+  options: QuestionOption[]
   /** index of the correct option (single-answer questions; ignored when correctMultiple is set) */
   correct: number
   /**

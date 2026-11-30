@@ -2187,3 +2187,83 @@ select:focus-visible {
 .readiness-disclaimer {
   margin-bottom: 0;
 }
+
+/* ───────── per-option notes (why the others are wrong) ───────── */
+.option-notes {
+  margin-top: 0.9rem;
+  padding-top: 0.75rem;
+  border-top: 1px dashed var(--border);
+}
+
+.option-notes-title {
+  margin: 0 0 0.4rem;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.option-notes ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.option-notes li {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  font-size: 0.92rem;
+}
+
+/* ───────── frequent confusions ───────── */
+.confusion-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+.confusion-card {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  align-items: flex-start;
+}
+
+.confusion-card h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.confusion-items {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.confusion-item dt {
+  font-weight: 700;
+  color: var(--primary-dark);
+}
+
+.confusion-item dd {
+  margin: 0.1rem 0 0;
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+.confusion-tip {
+  margin: 0;
+  padding: 0.5rem 0.7rem;
+  border-radius: 10px;
+  background: var(--primary-soft);
+  font-size: 0.92rem;
+}
+
+.confusion-card .btn {
+  margin-top: auto;
+}

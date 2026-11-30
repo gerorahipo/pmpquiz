@@ -29,7 +29,11 @@ final class ContentController
         $difficulty = $req->query('difficulty');
         $limit = (int) ($req->query('limit') ?? '0');
 
-        if ($tasks !== null && $tasks !== '') {
+        $ids = $req->query('ids');
+
+        if ($ids !== null && $ids !== '') {
+            $rows = $this->drawByIds($pdo, array_values(array_filter(array_map('trim', explode(',', $ids)))));
+        } elseif ($tasks !== null && $tasks !== '') {
             $taskIds = array_values(array_filter(array_map('trim', explode(',', $tasks))));
             $rows = $this->drawByTasks($pdo, $taskIds, $limit > 0 ? $limit : 15);
         } elseif ($task !== null && $task !== '') {
@@ -97,6 +101,23 @@ final class ContentController
             'label' => ['fr' => $r['label_fr'], 'en' => $r['label_en']],
         ], $rows);
         Response::json($out);
+    }
+
+    /**
+     * Explicit question ids (e.g. the "frequent confusions" drills).
+     * @param string[] $ids
+     * @return array<int,array<string,mixed>>
+     */
+    private function drawByIds(PDO $pdo, array $ids): array
+    {
+        $ids = array_slice($ids, 0, 60);
+        if ($ids === []) {
+            return [];
+        }
+        $placeholders = implode(',', array_fill(0, count($ids), '?'));
+        $stmt = $pdo->prepare("SELECT * FROM questions WHERE id IN ($placeholders) ORDER BY RAND()");
+        $stmt->execute($ids);
+        return $stmt->fetchAll(PDO::FETCH_ASSOC);
     }
 
     /** @return array<int,array<string,mixed>> */
