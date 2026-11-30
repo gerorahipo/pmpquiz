@@ -37,7 +37,7 @@ final class AuthController
 
         Response::json([
             'token' => Auth::issueToken($userId, $email),
-            'user' => ['id' => $userId, 'email' => $email],
+            'user' => ['id' => $userId, 'email' => $email, 'displayName' => null],
         ], 201);
     }
 
@@ -46,7 +46,7 @@ final class AuthController
         [$email, $password] = $this->credentials($req);
 
         $pdo = Database::pdo();
-        $stmt = $pdo->prepare('SELECT id, email, password_hash FROM users WHERE email = ?');
+        $stmt = $pdo->prepare('SELECT id, email, password_hash, display_name FROM users WHERE email = ?');
         $stmt->execute([$email]);
         $user = $stmt->fetch(PDO::FETCH_ASSOC);
 
@@ -57,24 +57,20 @@ final class AuthController
         $userId = (int) $user['id'];
         Response::json([
             'token' => Auth::issueToken($userId, $user['email']),
-            'user' => ['id' => $userId, 'email' => $user['email']],
+            'user' => ['id' => $userId, 'email' => $user['email'], 'displayName' => $user['display_name']],
         ]);
     }
 
     public function me(Request $req): void
     {
         $userId = Auth::requireUserId($req);
-        $stmt = Database::pdo()->prepare('SELECT id, email, created_at FROM users WHERE id = ?');
+        $stmt = Database::pdo()->prepare('SELECT id, email, display_name, created_at FROM users WHERE id = ?');
         $stmt->execute([$userId]);
         $user = $stmt->fetch(PDO::FETCH_ASSOC);
         if (!$user) {
             Response::error('User not found', 404);
         }
-        Response::json(['user' => [
-            'id' => (int) $user['id'],
-            'email' => $user['email'],
-            'createdAt' => $user['created_at'],
-        ]]);
+        Response::json(['user' => ProfileController::userPayload($user)]);
     }
 
     /** @return array{0:string,1:string} */

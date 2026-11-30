@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 use App\Controllers\AuthController;
 use App\Controllers\ContentController;
+use App\Controllers\ProfileController;
 use App\Controllers\QuizController;
 use App\Request;
 use App\Response;
@@ -22,6 +23,7 @@ $router = new Router();
 $auth = new AuthController();
 $content = new ContentController();
 $quiz = new QuizController();
+$profile = new ProfileController();
 
 // health check
 $router->get('/api/health', static fn () => Response::json(['status' => 'ok']));
@@ -36,6 +38,14 @@ $router->get('/api/questions', [$content, 'questions']);
 $router->get('/api/concepts', [$content, 'concepts']);
 $router->get('/api/glossary', [$content, 'glossary']);
 $router->get('/api/eco-tasks', [$content, 'ecoTasks']);
+
+// ── profile (account management) ──
+$router->put('/api/profile', [$profile, 'updateName']);
+$router->put('/api/profile/email', [$profile, 'updateEmail']);
+$router->put('/api/profile/password', [$profile, 'updatePassword']);
+$router->get('/api/profile/export', [$profile, 'export']);
+$router->delete('/api/profile/progress', [$profile, 'resetProgress']);
+$router->delete('/api/profile', [$profile, 'deleteAccount']);
 
 // ── authenticated user data ──
 $router->get('/api/attempts', [$quiz, 'listAttempts']);

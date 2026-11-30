@@ -68,6 +68,8 @@ async function request<T>(path: string, opts: RequestOptions = {}): Promise<T> {
 export interface User {
   id: number
   email: string
+  displayName?: string | null
+  createdAt?: string | null
 }
 
 interface AuthResponse {
@@ -87,6 +89,19 @@ export const api = {
   login: (email: string, password: string) =>
     request<AuthResponse>('/api/auth/login', { method: 'POST', body: { email, password } }),
   me: () => request<{ user: User }>('/api/auth/me'),
+
+  // ── profile (auth required) ──
+  updateName: (displayName: string) =>
+    request<{ user: User }>('/api/profile', { method: 'PUT', body: { displayName } }),
+  updateEmail: (email: string, password: string) =>
+    request<AuthResponse>('/api/profile/email', { method: 'PUT', body: { email, password } }),
+  updatePassword: (currentPassword: string, newPassword: string) =>
+    request<{ ok: boolean }>('/api/profile/password', { method: 'PUT', body: { currentPassword, newPassword } }),
+  exportData: () => request<unknown>('/api/profile/export'),
+  resetProgress: (password: string) =>
+    request<{ ok: boolean }>('/api/profile/progress', { method: 'DELETE', body: { password } }),
+  deleteAccount: (password: string) =>
+    request<void>('/api/profile', { method: 'DELETE', body: { password } }),
 
   // ── content (public) ──
   getQuestions: (query: Record<string, string>) => request<Question[]>('/api/questions', { query }),

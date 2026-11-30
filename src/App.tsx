@@ -16,6 +16,8 @@ import StudyLevel from './pages/StudyLevel'
 import DomainSortGame from './pages/DomainSortGame'
 import Stats from './pages/Stats'
 import Auth from './pages/Auth'
+import Profile from './pages/Profile'
+import Avatar from './components/Avatar'
 
 function Logo() {
   return (
@@ -76,7 +78,10 @@ export default function App() {
           <NavLink to="/stats">{t('navStats')}</NavLink>
         </nav>
         <div className="header-account">
-          <span className="account-email" title={user.email}>{user.email}</span>
+          <NavLink to="/profile" className="account-link" title={t('navProfile')}>
+            <Avatar displayName={user.displayName} email={user.email} size="sm" />
+            <span className="account-email">{user.displayName || user.email}</span>
+          </NavLink>
           <button className="btn-logout" onClick={logout}>
             {t('logout')}
           </button>
@@ -107,6 +112,7 @@ export default function App() {
           <Route path="/glossary/all" element={<Glossary />} />
           <Route path="/glossary/game" element={<DomainSortGame />} />
           <Route path="/stats" element={<Stats />} />
+          <Route path="/profile" element={<Profile />} />
         </Routes>
       </main>
 

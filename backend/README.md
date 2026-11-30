@@ -64,6 +64,18 @@ Base : `https://pmpquiz-api.ddev.site:5174`
 | POST    | `/api/auth/login`    | `{email, password}`         | `{token, user}`             |
 | GET     | `/api/auth/me`       | *(Bearer)*                  | `{user}`                    |
 
+### Profil *(Bearer requis)*
+| Méthode | Route                    | Corps                          | Notes                                                |
+| ------- | ------------------------ | ------------------------------ | ---------------------------------------------------- |
+| PUT     | `/api/profile`           | `{displayName}`                | nom affiché (vide = effacé, 80 car. max)             |
+| PUT     | `/api/profile/email`     | `{email, password}`            | mot de passe requis ; renvoie un nouveau `token`     |
+| PUT     | `/api/profile/password`  | `{currentPassword, newPassword}` | 8 caractères min., différent de l'actuel            |
+| GET     | `/api/profile/export`    | —                              | toutes les données de l'utilisateur (JSON)           |
+| DELETE  | `/api/profile/progress`  | `{password}`                   | efface historique, révisions et statistiques         |
+| DELETE  | `/api/profile`           | `{password}`                   | supprime le compte (cascade) — 204                   |
+
+Un mot de passe incorrect renvoie **403** (pas 401, réservé à la session expirée).
+
 ### Contenu (public)
 | Méthode | Route               | Notes                                                             |
 | ------- | ------------------- | ---------------------------------------------------------------- |

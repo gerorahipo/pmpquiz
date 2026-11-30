@@ -9,6 +9,8 @@ interface AuthContextValue {
   login: (email: string, password: string) => Promise<void>
   register: (email: string, password: string) => Promise<void>
   logout: () => void
+  /** replace the cached user after a profile change (optionally with a fresh token) */
+  updateUser: (user: User, token?: string) => void
 }
 
 const AuthContext = createContext<AuthContextValue | null>(null)
@@ -47,8 +49,13 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     setUser(null)
   }, [])
 
+  const updateUser = useCallback((next: User, nextToken?: string) => {
+    if (nextToken) setToken(nextToken)
+    setUser(next)
+  }, [])
+
   return (
-    <AuthContext.Provider value={{ user, ready, login, register, logout }}>
+    <AuthContext.Provider value={{ user, ready, login, register, logout, updateUser }}>
       {children}
     </AuthContext.Provider>
   )

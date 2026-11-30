@@ -20,6 +20,7 @@ echo "→ Applying schema…\n";
 applySchema($pdo, __DIR__ . '/schema.sql');
 
 echo "→ Ensuring newer columns on existing tables…\n";
+ensureColumn($pdo, 'users', 'display_name', 'VARCHAR(80) NULL');
 ensureColumn($pdo, 'concepts', 'traps_fr', 'MEDIUMTEXT NULL');
 ensureColumn($pdo, 'concepts', 'traps_en', 'MEDIUMTEXT NULL');
 ensureColumn($pdo, 'questions', 'correct_multiple', 'JSON NULL');
