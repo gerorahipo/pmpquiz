@@ -21,10 +21,11 @@ import { TOOLS_TECHNIQUES_QUESTIONS } from './questions-tools-techniques'
 import { STAKEHOLDERS_ADVANCED_QUESTIONS } from './questions-stakeholders-advanced'
 import { SCHEDULE_ADVANCED_QUESTIONS } from './questions-schedule-advanced'
 import { COST_ADVANCED_QUESTIONS } from './questions-cost-advanced'
+import { ECO2026_COVERAGE_QUESTIONS } from './questions-eco2026-coverage'
 import { QUESTION_ECO_TASK } from './questionEcoTags'
 
 /** Bump this version whenever the question bank changes (used by the API seed). */
-export const QUESTIONS_VERSION = 19
+export const QUESTIONS_VERSION = 20
 
 /** Difficulty assignment for the original (v1) question bank. */
 const BASE_EASY_IDS = new Set([
@@ -61,6 +62,7 @@ const RAW_QUESTIONS: Question[] = [
   ...STAKEHOLDERS_ADVANCED_QUESTIONS,
   ...SCHEDULE_ADVANCED_QUESTIONS,
   ...COST_ADVANCED_QUESTIONS,
+  ...ECO2026_COVERAGE_QUESTIONS,
 ]
 
 /** Attach the ECO task tag (for fine-grained weak-area tracking) to each question. */

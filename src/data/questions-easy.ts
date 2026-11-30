@@ -47,7 +47,7 @@ export const EASY_QUESTIONS: Question[] = [
   },
   {
     id: 'ep03',
-    domain: 'people',
+    domain: 'business',
     difficulty: 'easy',
     question: {
       fr: 'Dans Scrum, qui est responsable de lever les obstacles (impediments) qui bloquent l’équipe ?',
@@ -130,7 +130,7 @@ export const EASY_QUESTIONS: Question[] = [
   },
   {
     id: 'eb01',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'easy',
     question: {
       fr: 'Qui est généralement responsable de la rédaction et de la mise à jour du business case ?',
@@ -150,7 +150,7 @@ export const EASY_QUESTIONS: Question[] = [
   },
   {
     id: 'eb02',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'easy',
     question: {
       fr: "Quelle caractéristique distingue un projet des opérations courantes ?",

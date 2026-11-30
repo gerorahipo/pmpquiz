@@ -12,7 +12,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     id: 'xe01',
     domain: 'process',
     difficulty: 'easy',
-    ecoTask: 'process-09',
+    ecoTask: 'process-01',
     question: {
       fr: "Parmi les éléments suivants, lequel est un facteur environnemental de l'entreprise (EEF) et non un actif organisationnel (OPA) ?",
       en: 'Which of the following is an Enterprise Environmental Factor (EEF) rather than an Organizational Process Asset (OPA)?',
@@ -31,9 +31,9 @@ export const EXTRA_QUESTIONS: Question[] = [
   },
   {
     id: 'xe02',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'easy',
-    ecoTask: 'process-14',
+    ecoTask: 'business-01',
     question: {
       fr: "Dans quelle configuration un PMO gère-t-il directement les projets et fournit-il les chefs de projet ?",
       en: 'In which configuration does a PMO directly manage projects and supply the project managers?',
@@ -54,7 +54,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     id: 'xe03',
     domain: 'people',
     difficulty: 'easy',
-    ecoTask: 'people-02',
+    ecoTask: 'people-03',
     question: {
       fr: "Quelles formes de pouvoir d'un chef de projet sont considérées comme les plus efficaces et durables ?",
       en: 'Which forms of a project manager’s power are considered the most effective and durable?',
@@ -73,9 +73,9 @@ export const EXTRA_QUESTIONS: Question[] = [
   },
   {
     id: 'xe04',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'easy',
-    ecoTask: 'business-02',
+    ecoTask: 'process-03',
     question: {
       fr: "Deux projets candidats : A (VAN = 250 k€ sur 3 ans) et B (VAN = 180 k€ sur 2 ans). Sur le seul critère de la VAN, lequel choisir ?",
       en: 'Two candidate projects: A (NPV = $250K over 3 years) and B (NPV = $180K over 2 years). On the NPV criterion alone, which one should be selected?',
@@ -120,9 +120,9 @@ export const EXTRA_QUESTIONS: Question[] = [
   },
   {
     id: 'xm02',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'medium',
-    ecoTask: 'process-02',
+    ecoTask: 'people-08',
     question: {
       fr: "Un incident critique vient d'être détecté et trois décideurs clés doivent aligner une décision dans l'heure. Quelle méthode de communication choisir ?",
       en: 'A critical incident has just been detected and three key decision-makers must align on a decision within the hour. Which communication method should be used?',
@@ -141,9 +141,9 @@ export const EXTRA_QUESTIONS: Question[] = [
   },
   {
     id: 'xm03',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'medium',
-    ecoTask: 'process-03',
+    ecoTask: 'business-05',
     question: {
       fr: "Votre entreprise n'a pas la capacité de répondre seule à un appel d'offres très rentable. Elle s'associe à un concurrent complémentaire pour le gagner ensemble. Quelle stratégie de réponse à une opportunité est appliquée ?",
       en: 'Your company cannot respond alone to a highly profitable tender. It teams up with a complementary competitor to win it together. Which opportunity response strategy is being applied?',
@@ -164,7 +164,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     id: 'xm04',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "Une activité a une marge totale de 5 jours et une marge libre de 0 jour. Si elle glisse de 3 jours, que se passe-t-il ?",
       en: 'An activity has 5 days of total float and 0 days of free float. If it slips by 3 days, what happens?',
@@ -188,7 +188,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     id: 'xm05',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-13',
+    ecoTask: 'process-01',
     question: {
       fr: "Une équipe livre son produit sous forme de modules complets et utilisables, ajoutés les uns aux autres au fil des livraisons, sans retravailler les modules déjà livrés. Quel type de cycle de vie décrit-on ?",
       en: 'A team delivers its product as complete, usable modules added one after another across releases, without reworking the modules already delivered. Which life cycle type is described?',
@@ -209,7 +209,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     id: 'xm06',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-08',
+    ecoTask: 'process-02',
     question: {
       fr: "Le périmètre est priorisé en MoSCoW. À mi-parcours, la capacité restante ne couvre plus tout. Que fait l'équipe en premier ?",
       en: 'Scope is prioritized with MoSCoW. Midway, remaining capacity no longer covers everything. What does the team do first?',
@@ -233,7 +233,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     id: 'xm07',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-08',
+    ecoTask: 'process-02',
     question: {
       fr: "En recette, le client signale qu'une exigence signée n'apparaît dans aucun livrable, et l'équipe découvre du travail réalisé qui ne correspond à aucune exigence. Quel outil aurait permis de détecter ces deux anomalies en continu ?",
       en: 'During acceptance, the customer reports that a signed requirement appears in no deliverable, and the team finds completed work matching no requirement. Which tool would have detected both anomalies continuously?',
@@ -254,19 +254,19 @@ export const EXTRA_QUESTIONS: Question[] = [
     id: 'xm08',
     domain: 'people',
     difficulty: 'medium',
-    ecoTask: 'people-04',
+    ecoTask: 'people-03',
     question: {
       fr: "En plein sprint, l'équipe est bloquée par une ambiguïté fonctionnelle et le Product Owner est injoignable depuis deux jours. Que faire en PREMIER ?",
       en: 'Mid-sprint, the team is blocked by a functional ambiguity and the Product Owner has been unreachable for two days. What should be done FIRST?',
     },
     options: [
       {
-        fr: "Activer le mécanisme convenu (délégué du PO) et traiter la cause de l'indisponibilité",
-        en: "Trigger the agreed mechanism (PO delegate) and address the unavailability’s cause",
+        fr: "Activer le mécanisme convenu (délégué du PO) et traiter la cause de l'absence",
+        en: "Trigger the agreed mechanism (PO delegate) and address the cause of the absence",
       },
-      { fr: "Laisser l'équipe trancher l'ambiguïté elle-même et continuer", en: 'Let the team resolve the ambiguity itself and keep going' },
-      { fr: 'Suspendre le sprint en attendant le retour du PO', en: 'Pause the sprint until the PO returns' },
-      { fr: 'Escalader immédiatement au sponsor', en: 'Escalate immediately to the sponsor' },
+      { fr: "Laisser l'équipe trancher elle-même l'ambiguïté fonctionnelle et continuer le sprint", en: "Let the team settle the functional ambiguity itself and carry on with the sprint" },
+      { fr: "Suspendre le sprint en attendant le retour du Product Owner indisponible", en: "Suspend the sprint while waiting for the unavailable Product Owner to return" },
+      { fr: "Escalader immédiatement la situation au sponsor du projet pour obtenir une réponse", en: "Immediately escalate the situation to the project sponsor to get an answer" },
     ],
     correct: 0,
     explanation: {
@@ -278,7 +278,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     id: 'xm09',
     domain: 'people',
     difficulty: 'medium',
-    ecoTask: 'people-13',
+    ecoTask: 'people-05',
     question: {
       fr: "Un directeur félicite publiquement l'équipe B parce que sa vélocité (55 pts) dépasse celle de l'équipe A (34 pts) et demande à A « de rattraper son retard ». Que faites-vous ?",
       en: 'A director publicly congratulates team B because its velocity (55 pts) exceeds team A’s (34 pts) and asks A to “catch up”. What do you do?',
@@ -288,9 +288,9 @@ export const EXTRA_QUESTIONS: Question[] = [
         fr: "Expliquer que les points sont propres à chaque équipe et proposer des mesures comparables",
         en: "Explain that points are team-specific and propose comparable measures",
       },
-      { fr: "Demander à l'équipe A d'augmenter ses estimations", en: 'Ask team A to raise its estimates' },
-      { fr: 'Mettre en place un référentiel de points commun aux deux équipes', en: 'Set up a shared point scale across both teams' },
-      { fr: 'Ne rien dire pour ne pas contredire le directeur', en: 'Say nothing to avoid contradicting the director' },
+      { fr: "Demander à l'équipe A d'augmenter ses estimations pour rattraper celle de l'équipe B", en: "Ask team A to inflate its estimates to catch up with team B" },
+      { fr: "Mettre en place un référentiel de points commun imposé aux deux équipes", en: "Set up a common points baseline imposed on both teams" },
+      { fr: "Ne rien dire pour ne pas contredire le directeur devant les équipes réunies", en: "Say nothing so as not to contradict the director in front of the gathered teams" },
     ],
     correct: 0,
     explanation: {
@@ -302,7 +302,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     id: 'xm10',
     domain: 'business',
     difficulty: 'medium',
-    ecoTask: 'business-01',
+    ecoTask: 'business-02',
     question: {
       fr: "Trois semaines avant la mise en service, une nouvelle exigence de protection des données devient applicable à votre produit. S'y conformer décale le lancement d'un mois. Le marketing refuse tout report. Que faites-vous ?",
       en: 'Three weeks before go-live, a new data-protection requirement becomes applicable to your product. Complying delays launch by a month. Marketing refuses any postponement. What do you do?',
@@ -326,9 +326,9 @@ export const EXTRA_QUESTIONS: Question[] = [
   // ─────────────────────────── HARD ───────────────────────────
   {
     id: 'xh01',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'hard',
-    ecoTask: 'process-03',
+    ecoTask: 'business-05',
     question: {
       fr: "Arbre de décision — Développer : investissement 120 k€, 60 % de chance de rapporter 300 k€, 40 % de rapporter 50 k€. Acheter : investissement 90 k€, 90 % de chance de rapporter 200 k€, 10 % de rapporter 80 k€. Quelle option la VME favorise-t-elle ?",
       en: 'Decision tree — Build: $120K investment, 60% chance of $300K return, 40% of $50K. Buy: $90K investment, 90% chance of $200K return, 10% of $80K. Which option does EMV favor?',
@@ -349,7 +349,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     id: 'xh02',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "Votre équipe gère un flux continu de demandes de maintenance imprévisibles, aux tailles très variables, sans objectif de produit itératif. Quel mode de planification est le plus adapté ?",
       en: 'Your team handles a continuous stream of unpredictable maintenance requests of highly variable size, with no iterative product goal. Which planning approach fits best?',
@@ -373,19 +373,19 @@ export const EXTRA_QUESTIONS: Question[] = [
     id: 'xh03',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-11',
+    ecoTask: 'process-05',
     question: {
       fr: "Vous devez contractualiser un développement dont le périmètre évoluera fortement (produit exploratoire), avec un fournisseur dont vous voulez encourager la collaboration plutôt que la facturation d'avenants. Quelle structure contractuelle est la plus adaptée ?",
       en: 'You must contract development work whose scope will evolve heavily (exploratory product), with a vendor you want to incentivize toward collaboration rather than change-order billing. Which contract structure fits best?',
     },
     options: [
       {
-        fr: "Un accord-cadre en régie plafonnée, financé par itération, avec sortie anticipée",
-        en: "A capped time-and-materials framework, funded per iteration, with early exit",
+        fr: "Un accord-cadre en régie plafonnée, financé par itération, avec une sortie anticipée",
+        en: "A capped time-and-materials framework, funded per iteration, with an early exit",
       },
-      { fr: 'Un prix forfaitaire ferme avec cahier des charges détaillé', en: 'A firm fixed price with a detailed specification' },
-      { fr: 'Des coûts remboursables sans plafond pour rester flexible', en: 'Uncapped cost-reimbursable to stay flexible' },
-      { fr: 'Un forfait par lot avec pénalités de retard renforcées', en: 'Fixed price per batch with reinforced delay penalties' },
+      { fr: "Un prix forfaitaire ferme avec un cahier des charges détaillé et figé dès le départ", en: "A firm fixed price with a detailed specification frozen from the start" },
+      { fr: "Des coûts remboursables sans plafond pour rester flexible face aux évolutions", en: "Cost-reimbursable with no ceiling to stay flexible as things evolve" },
+      { fr: "Un forfait par lot avec des pénalités de retard renforcées pour le fournisseur", en: "A per-package fixed fee with reinforced late penalties for the supplier" },
     ],
     correct: 0,
     explanation: {
@@ -419,9 +419,9 @@ export const EXTRA_QUESTIONS: Question[] = [
   },
   {
     id: 'xh05',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'hard',
-    ecoTask: 'process-03',
+    ecoTask: 'business-05',
     question: {
       fr: "Le plan de management des risques stipule : « tout risque dont l'impact quantifié dépasse 200 k€ est escaladé au programme ». Un risque projet vient d'être réévalué à 240 k€ d'impact, mais votre sponsor vous dit « on le garde chez nous, je le couvre ». Que faites-vous ?",
       en: 'The risk management plan states: “any risk whose quantified impact exceeds $200K is escalated to the program”. A project risk was just reassessed at $240K impact, but your sponsor says “we keep it here, I have it covered”. What do you do?',
@@ -469,7 +469,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     id: 'xh07',
     domain: 'people',
     difficulty: 'hard',
-    ecoTask: 'people-02',
+    ecoTask: 'people-03',
     question: {
       fr: "Votre équipe expérimentée, d'ordinaire autonome (style délégatif), traverse une crise de production majeure : décisions hésitantes, paralysie, sollicitations permanentes. Que faites-vous ?",
       en: 'Your experienced, normally autonomous team (delegating style) is going through a major production crisis: hesitant decisions, paralysis, constant requests for guidance. What do you do?',
@@ -491,9 +491,9 @@ export const EXTRA_QUESTIONS: Question[] = [
   },
   {
     id: 'xh08',
-    domain: 'people',
+    domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'people-08',
+    ecoTask: 'process-05',
     question: {
       fr: "En pleine négociation de renouvellement, votre fournisseur clé apprend que votre date de lancement est immuable et durcit brutalement ses conditions (+30 %). Quelle est la MEILLEURE action avant de reprendre la négociation ?",
       en: 'Mid-renewal negotiation, your key vendor learns your launch date is immovable and abruptly hardens its terms (+30%). What is the BEST move before resuming negotiation?',
@@ -515,9 +515,9 @@ export const EXTRA_QUESTIONS: Question[] = [
   },
   {
     id: 'xh09',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'business-02',
+    ecoTask: 'process-03',
     question: {
       fr: "Votre projet vise 2 M€ d'économies annuelles mesurables 12 mois après déploiement. Le sponsor veut pouvoir CORRIGER LA TRAJECTOIRE pendant le déploiement, pas seulement constater le résultat final. Quels indicateurs ajoutez-vous au tableau de bord ?",
       en: 'Your project targets $2M annual savings measurable 12 months after rollout. The sponsor wants to be able to STEER during the rollout, not just observe the final result. Which indicators do you add to the dashboard?',
@@ -541,7 +541,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     id: 'xh10',
     domain: 'business',
     difficulty: 'hard',
-    ecoTask: 'business-01',
+    ecoTask: 'business-02',
     question: {
       fr: "Une semaine avant la revue de passage de phase, un audit interne détecte une non-conformité mineure dont la correction prendra trois semaines. La cacher passerait probablement inaperçu. Que faites-vous ?",
       en: 'A week before the phase gate review, an internal audit finds a minor non-conformity whose fix will take three weeks. Concealing it would probably go unnoticed. What do you do?',

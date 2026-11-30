@@ -33,14 +33,14 @@ ok('exam has no duplicate ids', new Set(exam.map((q) => q.id)).size === exam.len
 const byIds = (await call('GET', '/api/questions?ids=xp01,xp03,xd19,nope')).json
 ok('ids filter returns existing only', byIds.length === 3)
 ok('options carry notes', byIds.some((q) => q.options.some((o) => o.note && o.note.fr && o.note.en)))
-const task = (await call('GET', '/api/questions?task=process-06&limit=60')).json
-ok('task filter (process-06) returns only that task', task.length >= 40 && task.every((q) => q.ecoTask === 'process-06'), String(task.length))
+const task = (await call('GET', '/api/questions?task=process-08&limit=60')).json
+ok('task filter (process-08) returns only that task', task.length >= 40 && task.every((q) => q.ecoTask === 'process-08'), String(task.length))
 const all = (await call('GET', '/api/questions')).json
-ok('all questions = 454', all.length === 454, String(all.length))
+ok('all questions = 500', all.length === 500, String(all.length))
 ok('every question valid (correct idx, fr/en, ≥2 options)', all.every((q) => q.options.length >= 2 && q.correct < q.options.length && q.question.fr && q.question.en && q.explanation.fr && q.explanation.en))
 ok('concepts 41', (await call('GET', '/api/concepts')).json.length === 41)
 ok('glossary 151', (await call('GET', '/api/glossary')).json.length === 151)
-ok('eco-tasks 35', (await call('GET', '/api/eco-tasks')).json.length === 35)
+ok('eco-tasks 26 (ECO 2026)', (await call('GET', '/api/eco-tasks')).json.length === 26)
 
 // auth
 const email = `apitest.${Date.now()}@example.test`

@@ -16,9 +16,9 @@ import type { Question } from '../types'
 export const COST_ADVANCED_QUESTIONS: Question[] = [
   {
     id: 'xb01',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'business-02',
+    ecoTask: 'process-03',
     question: {
       fr: "Un projet exige un investissement de 400 000 € et devrait générer 500 000 € de bénéfices totaux. Quel est son retour sur investissement (ROI) ?",
       en: 'A project requires a €400,000 investment and is expected to generate €500,000 in total benefits. What is its return on investment (ROI)?',
@@ -37,9 +37,9 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xb02',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'business-02',
+    ecoTask: 'process-03',
     question: {
       fr: "Deux projets mutuellement exclusifs ont le même ROI de 30 %, mais le projet A investit 200 000 € et le projet B 2 000 000 €. Le sponsor veut maximiser la valeur financière créée pour l'organisation. Quel indicateur est le plus pertinent pour les départager ?",
       en: 'Two mutually exclusive projects have the same ROI of 30%, but project A invests €200,000 and project B €2,000,000. The sponsor wants to maximize the financial value created for the organization. Which indicator is the most relevant to separate them?',
@@ -58,18 +58,18 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xb03',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'business-02',
+    ecoTask: 'process-03',
     question: {
       fr: "Quelle est la principale limite du délai de récupération (payback period) comme critère de sélection de projets ?",
       en: 'What is the main limitation of the payback period as a project selection criterion?',
     },
     options: [
-      { fr: "Il ne peut pas être calculé pour un projet rentable", en: 'It cannot be computed for a profitable project' },
-      { fr: "Il ignore les flux générés après la récupération de l'investissement", en: "It ignores cash flows generated after the investment is recovered" },
-      { fr: "Il exige de connaître le taux d'actualisation exact", en: 'It requires knowing the exact discount rate' },
-      { fr: "Il mesure uniquement le risque technique", en: 'It only measures technical risk' },
+      { fr: "Il ne peut pas être calculé pour un projet rentable, seulement pour un projet déficitaire", en: "It cannot be computed for a profitable project, only for a loss-making one" },
+      { fr: "Il ignore les flux générés après la récupération de l'investissement initial", en: "It ignores cash flows generated after the initial investment is recovered" },
+      { fr: "Il exige de connaître le taux d'actualisation exact avant de pouvoir être calculé", en: "It requires knowing the exact discount rate before it can be computed" },
+      { fr: "Il mesure uniquement le risque technique, sans lien avec les flux financiers", en: "It measures only technical risk, unrelated to financial flows" },
     ],
     correct: 1,
     explanation: {
@@ -79,18 +79,18 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xb04',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'business-02',
+    ecoTask: 'process-03',
     question: {
       fr: "Deux projets mutuellement exclusifs : A (TRI 18 %, VAN 1,2 M€) et B (TRI 25 %, VAN 0,4 M€). Le taux d'actualisation est de 10 % et l'organisation cherche à maximiser la valeur créée. Lequel choisir ?",
       en: 'Two mutually exclusive projects: A (IRR 18%, NPV €1.2M) and B (IRR 25%, NPV €0.4M). The discount rate is 10% and the organization wants to maximize value created. Which should be chosen?',
     },
     options: [
-      { fr: "B, car son taux de rentabilité interne est le plus élevé", en: 'B, because its internal rate of return is the highest' },
+      { fr: "B, car son taux de rentabilité interne est le plus élevé des deux projets", en: "B, because its internal rate of return is the highest of the two projects" },
       { fr: "A : sa VAN est la plus élevée et les deux dépassent le taux d'actualisation", en: "A: its NPV is the highest and both exceed the discount rate" },
-      { fr: "Aucun : un TRI supérieur à 10 % n'est pas suffisant", en: 'Neither: an IRR above 10% is not enough' },
-      { fr: "Les deux : ils sont indépendants", en: 'Both: they are independent' },
+      { fr: "Aucun des deux : un TRI supérieur à 10 % ne suffit pas pour décider", en: "Neither: an IRR above 10% is not enough to decide" },
+      { fr: "Les deux, puisque les deux projets sont indépendants l'un de l'autre", en: "Both, since the two projects are independent of each other" },
     ],
     correct: 1,
     explanation: {
@@ -100,9 +100,9 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xb05',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'business-02',
+    ecoTask: 'process-03',
     question: {
       fr: "Un projet coûte 100 000 € aujourd'hui et génère 60 000 € de bénéfices à la fin de l'année 1 puis 60 000 € à la fin de l'année 2. Taux d'actualisation : 10 %. Quelle est approximativement la VAN et quelle décision en découle ?",
       en: 'A project costs €100,000 today and generates €60,000 at the end of year 1 and €60,000 at the end of year 2. Discount rate: 10%. What is approximately the NPV and what decision follows?',
@@ -123,7 +123,7 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
     id: 'xb06',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-05',
+    ecoTask: 'process-06',
     question: {
       fr: "Une organisation souscrit un abonnement annuel à un logiciel en ligne (SaaS) pour son projet, au lieu d'acheter des serveurs et des licences. Comment ces dépenses sont-elles généralement classées ?",
       en: 'An organization takes out an annual online software (SaaS) subscription for its project rather than buying servers and licenses. How is this spending generally classified?',
@@ -144,14 +144,14 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
     id: 'xb07',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-05',
+    ecoTask: 'process-06',
     question: {
       fr: "Le chef de projet rédige le plan de management des coûts. Que doit-on principalement y définir ?",
       en: 'The project manager is writing the cost management plan. What should it mainly define?',
     },
     options: [
-      { fr: "Le coût exact de chaque activité du projet, calculé et figé dès la planification", en: "The exact cost of every project activity, calculated and frozen during planning" },
-      { fr: "Les règles d'estimation, de budgétisation, de suivi et de maîtrise des coûts (seuils, précision, formats)", en: "The rules for estimating, budgeting, monitoring and controlling costs (thresholds, accuracy, formats)" },
+      { fr: "Le coût exact de chaque activité du projet, calculé et figé dès la phase de planification", en: "The exact cost of every project activity, calculated and frozen during the planning phase" },
+      { fr: "Les règles d'estimation, de budgétisation, de suivi et de maîtrise des coûts", en: "The rules for estimating, budgeting, monitoring and controlling costs" },
       { fr: "Les bénéfices attendus du business case et la valeur que le projet doit créer", en: "The business case’s expected benefits and the value the project must create" },
       { fr: "Les coûts réels déjà engagés, mis à jour chaque semaine par le chef de projet", en: "Actual costs already incurred, updated weekly by the project manager" },
     ],
@@ -165,7 +165,7 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
     id: 'xb08',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-05',
+    ecoTask: 'process-06',
     question: {
       fr: "Les estimations des lots de travaux totalisent 900 000 €. La réserve pour aléas (risques identifiés) est de 100 000 € et la réserve de gestion (inconnus non identifiés) de 80 000 €. Quelle est la référence des coûts (cost baseline) et quel est le budget total du projet ?",
       en: 'Work-package estimates total €900,000. Contingency reserve (identified risks) is €100,000 and management reserve (unidentified unknowns) is €80,000. What are the cost baseline and the total project budget?',
@@ -186,16 +186,16 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
     id: 'xb09',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-05',
+    ecoTask: 'process-06',
     question: {
       fr: "Un risque déjà inscrit au registre des risques, avec une réponse planifiée, se matérialise et coûte 30 000 €. Un événement totalement imprévu survient en parallèle et coûte 50 000 €. Quelles réserves sont mobilisées ?",
       en: 'A risk already in the risk register, with a planned response, occurs and costs €30,000. A completely unforeseen event occurs at the same time and costs €50,000. Which reserves are used?',
     },
     options: [
       { fr: "Les deux sont couverts par la réserve de gestion, sans autre formalité", en: 'Both are covered by the management reserve with no further formality', note: { fr: "Le risque identifié relève de la réserve pour aléas, pas de la réserve de gestion.", en: "The identified risk falls under contingency, not management reserve." } },
-      { fr: "Les deux sont couverts par la réserve pour aléas", en: 'Both are covered by the contingency reserve', note: { fr: "L'événement imprévu ne se finance pas par la réserve pour aléas, réservée aux risques identifiés.", en: "The unforeseen event is not funded by contingency, which is for identified risks." } },
+      { fr: "Les deux sont couverts par la réserve pour aléas, puisqu'elle est déjà dans la baseline", en: "Both are covered by the contingency reserve, since it is already in the baseline", note: { fr: "L'événement imprévu ne se finance pas par la réserve pour aléas, réservée aux risques identifiés.", en: "The unforeseen event is not funded by contingency, which is for identified risks." } },
       { fr: "30 000 € par la réserve de gestion, 50 000 € par la réserve pour aléas", en: '€30,000 from management reserve, €50,000 from contingency', note: { fr: "C'est inversé : l'identifié va en aléas, l'imprévu en réserve de gestion.", en: "It is reversed: identified goes to contingency, unforeseen to management reserve." } },
-      { fr: "30 k€ en réserve pour aléas (risque identifié) ; 50 k€ en réserve de gestion, avec approbation", en: "€30k from contingency (identified risk); €50k from management reserve, with approval" },
+      { fr: "30 k€ en aléas (risque identifié) ; 50 k€ en réserve de gestion, avec approbation", en: "€30k from contingency (identified risk); €50k from management reserve, with approval" },
     ],
     correct: 3,
     explanation: {
@@ -207,7 +207,7 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
     id: 'xb10',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-05',
+    ecoTask: 'process-06',
     question: {
       fr: "Lors d'une étude de faisabilité, le périmètre est à peine esquissé et l'on doit estimer très tôt l'enveloppe financière. Quel type d'estimation est approprié, avec quelle fourchette d'incertitude typique ?",
       en: 'In a feasibility study, scope is barely sketched and a financial envelope must be estimated very early. Which type of estimate is appropriate, with what typical uncertainty range?',
@@ -228,7 +228,7 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
     id: 'xb11',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-05',
+    ecoTask: 'process-06',
     question: {
       fr: "Quelle affirmation décrit le mieux la relation entre définition du périmètre et précision des estimations de coût ?",
       en: 'Which statement best describes the relationship between scope definition and cost-estimate accuracy?',
@@ -249,7 +249,7 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
     id: 'xb12',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-05',
+    ecoTask: 'process-06',
     question: {
       fr: "Des données historiques fiables montrent que l'installation d'un réseau coûte en moyenne 6 500 € par poste de travail. Le projet prévoit 240 postes, soit 1,56 M€. Quelle technique d'estimation des coûts est utilisée ?",
       en: 'Reliable historical data show that installing a network costs on average €6,500 per workstation. The project covers 240 workstations, i.e., €1.56M. Which cost-estimating technique is used?',
@@ -270,7 +270,7 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
     id: 'xb13',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-05',
+    ecoTask: 'process-06',
     question: {
       fr: "L'organisation plafonne le financement du projet à 4 M€ par an. La planification montre un besoin de 5 M€ en année 2. Quelle technique est principalement utilisée pour résoudre cet écart ?",
       en: 'The organization caps project funding at €4M per year. Planning shows a €5M need in year 2. Which technique is mainly used to resolve this gap?',
@@ -312,7 +312,7 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
     id: 'xb15',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-05',
+    ecoTask: 'process-06',
     question: {
       fr: "Un an après l'approbation du budget, un nouvel auditeur interroge les hypothèses derrière une estimation de 250 000 €. Quel élément du dossier permet le mieux de justifier et de réviser cette estimation ?",
       en: 'A year after budget approval, a new auditor questions the assumptions behind a €250,000 estimate. Which element of the file best allows justifying and revising this estimate?',
@@ -333,7 +333,7 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
     id: 'xb16',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-05',
+    ecoTask: 'process-06',
     question: {
       fr: "À un instant donné : PV = 300 k€, EV = 270 k€, AC = 330 k€. Quelle conclusion est exacte ?",
       en: 'At a given point: PV = €300k, EV = €270k, AC = €330k. Which conclusion is correct?',
@@ -354,7 +354,7 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
     id: 'xb17',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-05',
+    ecoTask: 'process-06',
     question: {
       fr: "BAC = 1 200 k€, EV = 400 k€, AC = 500 k€. Les causes du dépassement sont structurelles et l'on s'attend à ce que la performance de coût actuelle se poursuive. Quelle est la prévision à l'achèvement (EAC) ?",
       en: 'BAC = €1,200k, EV = €400k, AC = €500k. The causes of the overrun are structural and current cost performance is expected to continue. What is the estimate at completion (EAC)?',
@@ -375,7 +375,7 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
     id: 'xb18',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-05',
+    ecoTask: 'process-06',
     question: {
       fr: "BAC = 1 200 k€, EV = 400 k€, AC = 500 k€. On veut tenir le budget initial (BAC). Quel est l'indice de performance à l'achèvement (TCPI) et que signifie-t-il ?",
       en: 'BAC = €1,200k, EV = €400k, AC = €500k. The goal is to stay within the original budget (BAC). What is the to-complete performance index (TCPI) and what does it mean?',
@@ -396,7 +396,7 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
     id: 'xb19',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-05',
+    ecoTask: 'process-06',
     question: {
       fr: "L'indice CPI cumulé du projet est de 0,98 et le sponsor trouve cela acceptable. Cependant, les CPI des trois dernières périodes sont de 0,89, 0,85 et 0,81. Quelle est la meilleure réponse du chef de projet ?",
       en: 'The project’s cumulative CPI is 0.98 and the sponsor finds that acceptable. However, the CPI of the last three periods is 0.89, 0.85 and 0.81. What is the best response from the project manager?',
@@ -415,16 +415,16 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xb20',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'hard',
-    ecoTask: 'process-14',
+    ecoTask: 'business-01',
     question: {
       fr: "Une prévision indique un dépassement de 8 % du budget. Pour le couvrir, un chef de projet envisage de prélever directement dans la réserve de gestion. Quelle est la bonne démarche ?",
       en: 'A forecast shows an 8% budget overrun. To cover it, a project manager considers drawing directly from the management reserve. What is the right approach?',
     },
     options: [
-      { fr: "Prélever la somme dans la réserve : il s'agit d'un budget du projet, donc à sa disposition", en: "Draw the amount from the reserve: it is project budget, so at its disposal", note: { fr: "La réserve de gestion est hors baseline : l'utiliser exige une approbation.", en: "Management reserve is outside the baseline: using it requires approval." } },
-      { fr: "Analyser les options, puis obtenir l'approbation du sponsor/de la gouvernance et mettre à jour la baseline par la maîtrise des changements", en: "Analyze options, then obtain sponsor/governance approval and update the baseline through change control" },
+      { fr: "Prélever la somme dans la réserve : c'est un budget du projet, donc à sa disposition immédiate", en: "Draw the amount from the reserve: it is project budget, hence at its immediate disposal", note: { fr: "La réserve de gestion est hors baseline : l'utiliser exige une approbation.", en: "Management reserve is outside the baseline: using it requires approval." } },
+      { fr: "Analyser les options, obtenir l'approbation de la gouvernance, puis mettre à jour la baseline", en: "Analyze the options, obtain governance approval, then update the baseline" },
       { fr: "Réduire discrètement la qualité des livrables pour compenser le dépassement prévu", en: "Quietly reduce deliverable quality to offset the forecast overrun", note: { fr: "Dégrader la qualité en silence est contraire à l'éthique et crée une dette cachée.", en: "Silently degrading quality is unethical and creates hidden debt." } },
       { fr: "Attendre la fin du projet pour régulariser le dépassement avec la direction financière", en: "Wait until project end to regularize the overrun with the finance department", note: { fr: "Attendre la clôture laisse le dépassement grossir sans traitement ni information.", en: "Waiting until closure lets the overrun grow with no handling or reporting." } },
     ],
@@ -438,7 +438,7 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
     id: 'xb21',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-05',
+    ecoTask: 'process-06',
     question: {
       fr: "Les dépenses réelles dépassent régulièrement la référence des coûts. Quel est l'objectif du processus Maîtriser les coûts dans cette situation ?",
       en: 'Actual spending regularly exceeds the cost baseline. What is the goal of the Control Costs process in this situation?',
@@ -459,7 +459,7 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
     id: 'xb22',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-05',
+    ecoTask: 'process-06',
     question: {
       fr: "Le registre des risques contient deux risques chiffrés : A (probabilité 30 %, impact 100 k€) et B (probabilité 10 %, impact 400 k€). Quelle réserve pour aléas basée sur la valeur monétaire attendue (EMV) peut-on prévoir pour ces deux risques ?",
       en: 'The risk register contains two quantified risks: A (30% probability, €100k impact) and B (10% probability, €400k impact). What contingency reserve based on expected monetary value (EMV) can be set for these two risks?',
@@ -480,14 +480,14 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
     id: 'xb23',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-05',
+    ecoTask: 'process-06',
     question: {
       fr: "En milieu de projet, la direction réduit de 15 % l'enveloppe financière restante. Quelle est la meilleure démarche du chef de projet ?",
       en: 'Midway through a project, management cuts the remaining funding envelope by 15%. What is the project manager’s best approach?',
     },
     options: [
       { fr: "Réduire de 15 % tous les lots de travaux de façon uniforme pour rester équitable", en: "Cut every work package uniformly by 15% to stay fair", note: { fr: "Une coupe uniforme détruit de la valeur : elle ne tient pas compte des priorités.", en: "A uniform cut destroys value: it ignores priorities." } },
-      { fr: "Analyser les options (périmètre, échéancier, qualité) et leurs impacts, puis les soumettre aux décideurs via la maîtrise des changements", en: "Analyze the options (scope, schedule, quality) and their impacts, then submit them to decision-makers through change control" },
+      { fr: "Analyser les options et leurs impacts, puis les soumettre aux décideurs via la maîtrise des changements", en: "Analyze the options and their impacts, then submit them to decision-makers through change control" },
       { fr: "Continuer comme prévu et attendre le dépassement avant de réagir auprès de la direction", en: "Carry on as planned and wait for the overrun before reacting with management", note: { fr: "Ignorer la contrainte mène droit au dépassement et prive les décideurs d'options.", en: "Ignoring the constraint leads straight to an overrun and deprives decision-makers of options." } },
       { fr: "Arrêter immédiatement le projet puisque l'enveloppe initiale n'est plus respectée", en: "Stop the project immediately since the initial envelope is no longer respected", note: { fr: "Arrêter le projet sans analyse est disproportionné : il existe d'autres arbitrages.", en: "Stopping the project without analysis is disproportionate: other trade-offs exist." } },
     ],
@@ -501,15 +501,15 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
     id: 'xv01',
     domain: 'people',
     difficulty: 'medium',
-    ecoTask: 'people-11',
+    ecoTask: 'people-03',
     question: {
       fr: "Une équipe répartie sur quatre fuseaux horaires tient toutes ses réunions à 8 h (heure du siège). Les collègues d'Asie participent à 22 h et se disent désavantagés ; la participation baisse, bien que les objectifs soient encore tenus. Que doit faire le chef de projet ?",
       en: 'A team spread over four time zones holds all its meetings at 8 a.m. (headquarters time). Colleagues in Asia join at 10 p.m. and feel disadvantaged; participation drops, although objectives are still met. What should the project manager do?',
     },
     options: [
-      { fr: "Maintenir l'horaire actuel : les objectifs de l'équipe sont atteints malgré tout", en: "Keep the current schedule: the team’s objectives are being met anyway" },
-      { fr: "Alterner les horaires, partager l'inconfort équitablement et privilégier l'asynchrone quand c'est possible", en: "Rotate meeting times, share the inconvenience fairly and favor asynchronous work where possible" },
-      { fr: "Demander aux équipes d'Asie de s'adapter car le client est au siège", en: 'Ask the Asian teams to adapt because the client is at headquarters' },
+      { fr: "Maintenir l'horaire actuel : les objectifs de l'équipe sont atteints malgré tout, donc tout va bien", en: "Keep the current schedule: the team’s objectives are met anyway, so all is well" },
+      { fr: "Alterner les horaires, partager l'inconfort et privilégier l'asynchrone quand c'est possible", en: "Rotate times, share the inconvenience and favor asynchronous work where possible" },
+      { fr: "Demander aux équipes d'Asie de s'adapter car le client est installé au siège", en: "Ask the Asian teams to adapt because the client is based at headquarters" },
       { fr: "Supprimer toutes les réunions communes pour ne plus pénaliser personne", en: "Eliminate all joint meetings so as not to penalize anyone" },
     ],
     correct: 1,
@@ -522,7 +522,7 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
     id: 'xv02',
     domain: 'people',
     difficulty: 'hard',
-    ecoTask: 'people-11',
+    ecoTask: 'people-03',
     question: {
       fr: "Une décision d'architecture complexe doit être prise par des experts répartis sur trois continents, avec presque aucun créneau commun. Quelle approche favorise le mieux une décision de qualité, inclusive ?",
       en: 'A complex architecture decision must be made by experts spread across three continents with almost no common slot. Which approach best fosters a high-quality, inclusive decision?',
@@ -543,7 +543,7 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
     id: 'xv03',
     domain: 'people',
     difficulty: 'medium',
-    ecoTask: 'people-12',
+    ecoTask: 'people-02',
     question: {
       fr: "Dans une équipe virtuelle, les messages urgents restent parfois sans réponse pendant deux jours, ce qui crée des malentendus. Quelle action traite le mieux la cause ?",
       en: 'In a virtual team, urgent messages sometimes go unanswered for two days, creating misunderstandings. Which action best addresses the cause?',
@@ -564,7 +564,7 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
     id: 'xv04',
     domain: 'people',
     difficulty: 'hard',
-    ecoTask: 'people-11',
+    ecoTask: 'people-03',
     question: {
       fr: "Les membres à distance d'un projet hybride se sentent peu reconnus par rapport à ceux du siège : ils reçoivent moins d'informations informelles et sont rarement cités dans les succès. Quelle est la meilleure action du chef de projet ?",
       en: 'Remote members of a hybrid project feel less recognized than headquarters staff: they receive less informal information and are rarely credited for successes. What is the project manager’s best action?',
@@ -572,7 +572,7 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
     options: [
       { fr: "Leur demander de venir plus souvent au siège pour être mieux reconnus", en: "Ask them to come to headquarters more often to be better recognized" },
       { fr: "Ne rien changer : ce ressenti est inhérent au travail à distance et inévitable", en: "Change nothing: this feeling is inherent to remote work and unavoidable" },
-      { fr: "Des échanges individuels réguliers, une information ouverte à tous et une reconnaissance visible et équitable", en: "Regular one-to-ones, information open to all and visible, fair recognition" },
+      { fr: "Des échanges réguliers, une information ouverte à tous et une reconnaissance visible et équitable", en: "Regular one-to-ones, information open to all and visible, fair recognition" },
       { fr: "Réserver les décisions importantes aux personnes présentes au siège pour aller vite", en: "Reserve important decisions for people at headquarters to move fast" },
     ],
     correct: 2,

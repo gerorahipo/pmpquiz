@@ -12,7 +12,7 @@ export const WBS_SCOPE_QUESTIONS: Question[] = [
     id: 'xw01',
     domain: 'process',
     difficulty: 'easy',
-    ecoTask: 'process-08',
+    ecoTask: 'process-02',
     question: {
       fr: "Une WBS (structure de découpage du projet) doit être organisée autour de quoi ?",
       en: 'What should a WBS (work breakdown structure) be organized around?',
@@ -33,7 +33,7 @@ export const WBS_SCOPE_QUESTIONS: Question[] = [
     id: 'xw02',
     domain: 'process',
     difficulty: 'easy',
-    ecoTask: 'process-08',
+    ecoTask: 'process-02',
     question: {
       fr: "Quelle règle s'applique aux lots de travail (work packages) d'une WBS ?",
       en: 'What rule applies to the work packages of a WBS?',
@@ -54,7 +54,7 @@ export const WBS_SCOPE_QUESTIONS: Question[] = [
     id: 'xw03',
     domain: 'process',
     difficulty: 'easy',
-    ecoTask: 'process-08',
+    ecoTask: 'process-02',
     question: {
       fr: "Que contient principalement le dictionnaire de la WBS pour un lot de travail donné ?",
       en: 'What does the WBS dictionary mainly contain for a given work package?',
@@ -75,7 +75,7 @@ export const WBS_SCOPE_QUESTIONS: Question[] = [
     id: 'xw04',
     domain: 'process',
     difficulty: 'easy',
-    ecoTask: 'process-08',
+    ecoTask: 'process-02',
     question: {
       fr: "Quel est l'objectif du processus « Valider le périmètre » ?",
       en: 'What is the objective of the “Validate Scope” process?',
@@ -98,7 +98,7 @@ export const WBS_SCOPE_QUESTIONS: Question[] = [
     id: 'xw05',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-08',
+    ecoTask: 'process-02',
     question: {
       fr: "Dans quel ordre les processus « Contrôler la qualité » et « Valider le périmètre » doivent-ils normalement se dérouler ?",
       en: 'In what order should “Control Quality” and “Validate Scope” normally occur?',
@@ -119,16 +119,16 @@ export const WBS_SCOPE_QUESTIONS: Question[] = [
     id: 'xw06',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-08',
+    ecoTask: 'process-02',
     question: {
       fr: "Un compte de contrôle regroupe plusieurs lots de travail de la WBS. À quoi sert-il principalement ?",
       en: 'A control account groups several work packages of the WBS. What is it mainly used for?',
     },
     options: [
       { fr: "Mesurer la performance coût-échéancier à un niveau intermédiaire", en: "Measure cost-schedule performance at an intermediate level" },
-      { fr: "Remplacer entièrement le dictionnaire de la WBS", en: 'Fully replacing the WBS dictionary' },
-      { fr: "Documenter uniquement les risques du projet", en: 'Documenting only the project’s risks' },
-      { fr: "Servir de registre des parties prenantes", en: 'Serving as the stakeholder register' },
+      { fr: "Remplacer entièrement le dictionnaire de la WBS pour chaque lot de travail", en: "Fully replace the WBS dictionary for each work package" },
+      { fr: "Documenter uniquement les risques du projet, lot par lot, de manière détaillée", en: "Document only the project risks, package by package, in detail" },
+      { fr: "Servir de registre des parties prenantes et de leurs niveaux d'engagement", en: "Serve as the register of stakeholders and their engagement levels" },
     ],
     correct: 0,
     explanation: {
@@ -140,7 +140,7 @@ export const WBS_SCOPE_QUESTIONS: Question[] = [
     id: 'xw07',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-08',
+    ecoTask: 'process-02',
     question: {
       fr: "Qu'est-ce que la structure de décomposition de la valeur (VBS), par rapport à une WBS classique ?",
       en: 'What is the value breakdown structure (VBS), compared to a classic WBS?',
@@ -161,9 +161,9 @@ export const WBS_SCOPE_QUESTIONS: Question[] = [
   // ─────────────────────────── HARD ───────────────────────────
   {
     id: 'xw08',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'hard',
-    ecoTask: 'process-10',
+    ecoTask: 'business-03',
     question: {
       fr: "Sur plusieurs mois, une équipe intègre régulièrement de petits ajustements demandés par des parties prenantes, sans jamais soumettre de demande de changement formelle, chaque ajustement étant jugé « d'impact individuel négligeable ». Le chef de projet constate maintenant une charge de travail en hausse et un échéancier qui dérive, sans pouvoir expliquer clairement l'écart. Quelle est la MEILLEURE action ?",
       en: 'Over several months, a team regularly integrates small stakeholder-requested tweaks without ever submitting a formal change request, each judged to have “negligible individual impact”. The PM now sees rising workload and schedule drift, without being able to clearly explain the variance. What is the BEST action?',
@@ -184,7 +184,7 @@ export const WBS_SCOPE_QUESTIONS: Question[] = [
     id: 'xw09',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-08',
+    ecoTask: 'process-02',
     question: {
       fr: "Une équipe construit une WBS où le premier niveau liste des activités (« Concevoir », « Développer », « Tester ») plutôt que des livrables. Un lot de travail « Tester » couvre à la fois les tests du module A et du module B, dont les livrables respectifs apparaissent aussi ailleurs dans la WBS sous d'autres branches. Quels DEUX problèmes cela pose-t-il ?",
       en: 'A team builds a WBS whose first level lists activities (“Design”, “Develop”, “Test”) rather than deliverables. A “Test” work package covers testing for both module A and module B, whose respective deliverables also appear elsewhere in the WBS under other branches. What TWO problems does this create?',

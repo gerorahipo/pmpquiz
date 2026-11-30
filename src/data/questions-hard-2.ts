@@ -319,7 +319,7 @@ export const HARD_QUESTIONS_2: Question[] = [
   },
   {
     id: 'hq05',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'hard',
     question: {
       fr: "Un risque a 30 % de probabilité d'un impact de −200 k€. Une mesure d'atténuation coûtant 25 k€ ramènerait la probabilité à 10 %. Faut-il la mettre en œuvre selon l'EMV ?",
@@ -365,7 +365,7 @@ export const HARD_QUESTIONS_2: Question[] = [
   },
   {
     id: 'hq07',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'hard',
     question: {
       fr: "Après avoir mis en œuvre la réponse « transférer » sur un risque majeur (sous-traitance), l'équipe identifie que le sous-traitant pourrait défaillir. Comment qualifier ce nouveau risque ?",
@@ -431,7 +431,7 @@ export const HARD_QUESTIONS_2: Question[] = [
   },
   {
     id: 'hq10',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'hard',
     question: {
       fr: "Votre projet hybride : le socle matériel suit un cycle prédictif avec CCB, l'applicatif est agile avec re-priorisation continue. Un changement touche LES DEUX volets. Comment le traiter ?",
@@ -477,7 +477,7 @@ export const HARD_QUESTIONS_2: Question[] = [
   },
   {
     id: 'hq12',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'hard',
     question: {
       fr: "À 70 % d'avancement, le client exige une fonctionnalité « incontournable » non prévue. Le contrat est au forfait. L'analyse : +8 semaines, +120 k€. Le client refuse tout avenant : « C'était implicite. » Que faites-vous ?",
@@ -566,7 +566,7 @@ export const HARD_QUESTIONS_2: Question[] = [
   },
   {
     id: 'hq16',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'hard',
     question: {
       fr: "Votre registre des risques contient 85 risques « verts » jamais revus depuis 6 mois, tandis que les 3 derniers incidents majeurs n'y figuraient pas. Quel est le problème de FOND du management des risques ?",
@@ -655,7 +655,7 @@ export const HARD_QUESTIONS_2: Question[] = [
   },
   {
     id: 'hq20',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'hard',
     question: {
       fr: "Mi-sprint, le PO veut ajouter une story urgente au sprint en cours. Le Scrum Master rappelle que l'objectif de sprint serait compromis. La story est réellement urgente (faille de sécurité). Quelle est la bonne réponse de l'équipe ?",
@@ -724,7 +724,7 @@ export const HARD_QUESTIONS_2: Question[] = [
   },
   {
     id: 'hq23',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'hard',
     question: {
       fr: "Votre burndown de sprint est parfaitement linéaire chaque sprint, du premier au dernier jour. Plutôt que de vous rassurer, cela vous alerte. Pourquoi ?",
@@ -793,7 +793,7 @@ export const HARD_QUESTIONS_2: Question[] = [
   },
   {
     id: 'hq26',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'hard',
     question: {
       fr: "Votre plan de management prévoit un seuil d'escalade : écart de coût > 10 %. Le CPI est à 0,93 depuis 3 mois (écart 7 %) mais la tendance se dégrade régulièrement de 1 point par mois. Que faites-vous ?",
@@ -885,7 +885,7 @@ export const HARD_QUESTIONS_2: Question[] = [
   },
   {
     id: 'hq30',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'hard',
     question: {
       fr: "En revue de fin de phase (gate), les critères de passage sont partiellement remplis : 2 livrables mineurs manquent, mais les attendre coûterait 6 semaines à l'équipe aval. Que recommandez-vous à la gouvernance ?",

@@ -13,7 +13,7 @@ export const COMPLIANCE_REQUIREMENTS_QUESTIONS: Question[] = [
     id: 'xr01',
     domain: 'business',
     difficulty: 'easy',
-    ecoTask: 'business-01',
+    ecoTask: 'business-02',
     question: {
       fr: "Qui est responsable de la conformité aux exigences légales et réglementaires d'un projet ?",
       en: "Who is responsible for a project's compliance with legal and regulatory requirements?",
@@ -34,7 +34,7 @@ export const COMPLIANCE_REQUIREMENTS_QUESTIONS: Question[] = [
     id: 'xr02',
     domain: 'process',
     difficulty: 'easy',
-    ecoTask: 'process-08',
+    ecoTask: 'process-02',
     question: {
       fr: "Que signifie la Définition de « Prêt » (DoR) pour une exigence ou un récit utilisateur ?",
       en: 'What does the Definition of Ready (DoR) mean for a requirement or user story?',
@@ -55,7 +55,7 @@ export const COMPLIANCE_REQUIREMENTS_QUESTIONS: Question[] = [
     id: 'xr03',
     domain: 'process',
     difficulty: 'easy',
-    ecoTask: 'process-08',
+    ecoTask: 'process-02',
     question: {
       fr: "Dans le cadre OKR (Objectifs et Résultats Clés), combien de résultats clés soutiennent typiquement un objectif ?",
       en: 'In the OKR framework (Objectives and Key Results), how many key results typically support one objective?',
@@ -76,7 +76,7 @@ export const COMPLIANCE_REQUIREMENTS_QUESTIONS: Question[] = [
     id: 'xr04',
     domain: 'business',
     difficulty: 'easy',
-    ecoTask: 'business-01',
+    ecoTask: 'business-02',
     question: {
       fr: "Selon les bonnes pratiques de gestion de la conformité, à quel moment les contrôles de conformité doivent-ils être effectués ?",
       en: 'Per compliance management best practices, when should compliance checks be performed?',
@@ -99,7 +99,7 @@ export const COMPLIANCE_REQUIREMENTS_QUESTIONS: Question[] = [
     id: 'xr05',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-08',
+    ecoTask: 'process-02',
     question: {
       fr: "À la fin d'un trimestre, une équipe constate qu'elle a atteint 100 % de tous ses résultats clés OKR. Quelle est la lecture attendue de ce résultat ?",
       en: 'At the end of a quarter, a team finds it achieved 100% of all its OKR key results. What is the expected reading of this outcome?',
@@ -120,7 +120,7 @@ export const COMPLIANCE_REQUIREMENTS_QUESTIONS: Question[] = [
     id: 'xr06',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-08',
+    ecoTask: 'process-02',
     question: {
       fr: "Un product owner doit prioriser un backlog de 40 exigences avec 15 parties prenantes ayant des avis divergents. Quelle technique de priorisation est la MIEUX adaptée à ce contexte ?",
       en: 'A product owner must prioritize a backlog of 40 requirements with 15 stakeholders holding divergent opinions. Which prioritization technique BEST fits this context?',
@@ -141,7 +141,7 @@ export const COMPLIANCE_REQUIREMENTS_QUESTIONS: Question[] = [
     id: 'xr07',
     domain: 'business',
     difficulty: 'medium',
-    ecoTask: 'business-01',
+    ecoTask: 'business-02',
     question: {
       fr: "Un fournisseur externe livre un composant non conforme à une réglementation applicable au projet. Le chef de projet estime que cela « ne relève pas du périmètre de responsabilité du projet » puisque c'est un tiers qui a livré. Cette position est-elle correcte ?",
       en: 'An external vendor delivers a component that fails to meet a regulation applicable to the project. The PM believes this “is not the project’s responsibility” since a third party delivered it. Is this position correct?',
@@ -164,7 +164,7 @@ export const COMPLIANCE_REQUIREMENTS_QUESTIONS: Question[] = [
     id: 'xr08',
     domain: 'business',
     difficulty: 'hard',
-    ecoTask: 'business-01',
+    ecoTask: 'business-02',
     question: {
       fr: "Une équipe découvre un écart de conformité réglementaire sur une fonctionnalité, deux semaines avant la clôture prévue du projet. Corriger l'écart maintenant retarderait la clôture de trois semaines. Quelle est la MEILLEURE action du chef de projet ?",
       en: 'A team discovers a regulatory compliance gap on a feature two weeks before the planned project closure. Fixing it now would delay closure by three weeks. What is the PM’s BEST action?',
@@ -185,7 +185,7 @@ export const COMPLIANCE_REQUIREMENTS_QUESTIONS: Question[] = [
     id: 'xr09',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-08',
+    ecoTask: 'process-02',
     question: {
       fr: "Une équipe commence à travailler sur un récit utilisateur dont les maquettes ne sont pas finalisées et dont les critères d'acceptation restent flous, sous prétexte que le sprint doit démarrer à date fixe. À mi-sprint, le travail doit être largement repris faute de clarté initiale. Quel principe a été violé ?",
       en: 'A team starts work on a user story whose mockups are unfinished and whose acceptance criteria remain vague, because the sprint must start on a fixed date. Mid-sprint, the work must be largely redone for lack of initial clarity. What principle was violated?',
@@ -208,7 +208,7 @@ export const COMPLIANCE_REQUIREMENTS_QUESTIONS: Question[] = [
     id: 'xr10',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-08',
+    ecoTask: 'process-02',
     question: {
       fr: "Sélectionnez les DEUX affirmations exactes sur la Définition de « Prêt » (DoR) et la Définition de « Terminé » (DoD).",
       en: 'Select the TWO accurate statements about the Definition of Ready (DoR) and the Definition of Done (DoD).',
@@ -230,7 +230,7 @@ export const COMPLIANCE_REQUIREMENTS_QUESTIONS: Question[] = [
     id: 'xr11',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-08',
+    ecoTask: 'process-02',
     question: {
       fr: "Sélectionnez les DEUX techniques de priorisation des exigences correctement associées à leur meilleur contexte d'usage.",
       en: 'Select the TWO requirement-prioritization techniques correctly matched to their best-fit use case.',

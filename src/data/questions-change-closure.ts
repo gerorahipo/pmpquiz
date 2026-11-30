@@ -12,7 +12,7 @@ export const CHANGE_CLOSURE_QUESTIONS: Question[] = [
     id: 'xk01',
     domain: 'business',
     difficulty: 'easy',
-    ecoTask: 'business-04',
+    ecoTask: 'business-07',
     question: {
       fr: "Dans le modèle de changement en 8 étapes de Kotter, quelle est la TOUTE PREMIÈRE étape ?",
       en: 'In Kotter’s 8-step change model, what is the VERY FIRST step?',
@@ -33,7 +33,7 @@ export const CHANGE_CLOSURE_QUESTIONS: Question[] = [
     id: 'xk02',
     domain: 'business',
     difficulty: 'easy',
-    ecoTask: 'business-03',
+    ecoTask: 'business-08',
     question: {
       fr: "Quel référentiel utilise les catégories Politique, Économique, Socioculturel, Technologique, Légal et Environnemental pour scanner l'environnement externe d'un projet ?",
       en: 'Which framework uses the categories Political, Economic, Sociocultural, Technological, Legal and Environmental to scan a project’s external environment?',
@@ -52,9 +52,9 @@ export const CHANGE_CLOSURE_QUESTIONS: Question[] = [
   },
   {
     id: 'xk03',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'easy',
-    ecoTask: 'business-02',
+    ecoTask: 'process-03',
     question: {
       fr: "Que désigne le terme « hypercare » à la clôture d'un projet ?",
       en: 'What does the term “hypercare” refer to at project closure?',
@@ -75,7 +75,7 @@ export const CHANGE_CLOSURE_QUESTIONS: Question[] = [
     id: 'xk04',
     domain: 'process',
     difficulty: 'easy',
-    ecoTask: 'process-13',
+    ecoTask: 'process-01',
     question: {
       fr: "Quel ensemble de pratiques vise à améliorer la collaboration entre les équipes de développement et d'exploitation pour un flux de livraison fluide ?",
       en: 'Which set of practices aims to improve collaboration between development and operations teams for a smooth delivery flow?',
@@ -98,7 +98,7 @@ export const CHANGE_CLOSURE_QUESTIONS: Question[] = [
     id: 'xk05',
     domain: 'business',
     difficulty: 'medium',
-    ecoTask: 'business-04',
+    ecoTask: 'business-07',
     question: {
       fr: "Une équipe a remporté une première victoire visible dans son initiative de changement (étape 6 du modèle de Kotter) et considère que le travail est terminé. Quelle est la MEILLEURE évaluation de cette situation ?",
       en: 'A team achieved a first visible win in its change initiative (step 6 of Kotter’s model) and considers the work done. What is the BEST assessment of this situation?',
@@ -117,9 +117,9 @@ export const CHANGE_CLOSURE_QUESTIONS: Question[] = [
   },
   {
     id: 'xk06',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'business-02',
+    ecoTask: 'process-03',
     question: {
       fr: "Six mois après la clôture d'un projet prédictif, qui est généralement responsable de vérifier que les bénéfices attendus sont effectivement réalisés ?",
       en: 'Six months after a predictive project closes, who is generally responsible for verifying that the expected benefits are actually being realized?',
@@ -140,7 +140,7 @@ export const CHANGE_CLOSURE_QUESTIONS: Question[] = [
     id: 'xk07',
     domain: 'business',
     difficulty: 'medium',
-    ecoTask: 'business-03',
+    ecoTask: 'business-08',
     question: {
       fr: "Un projet identifie que l'incertitude, la volatilité, la complexité et l'ambiguïté de son environnement rendent la planification détaillée peu fiable. Quel acronyme résume précisément cette combinaison de facteurs ?",
       en: 'A project identifies that the uncertainty, volatility, complexity and ambiguity of its environment make detailed planning unreliable. What acronym precisely summarizes this combination of factors?',
@@ -163,7 +163,7 @@ export const CHANGE_CLOSURE_QUESTIONS: Question[] = [
     id: 'xk08',
     domain: 'business',
     difficulty: 'hard',
-    ecoTask: 'business-04',
+    ecoTask: 'business-07',
     question: {
       fr: "Une organisation lance une transformation majeure en formulant immédiatement une vision détaillée et en assignant des tâches d'exécution, sans avoir préalablement établi de sentiment d'urgence ni constitué de coalition d'alliés influents. L'initiative rencontre une résistance généralisée. Selon le modèle de Kotter, quelle est la MEILLEURE explication ?",
       en: 'An organization launches a major transformation by immediately formulating a detailed vision and assigning execution tasks, without first establishing a sense of urgency or building a coalition of influential allies. The initiative meets widespread resistance. Per Kotter’s model, what is the BEST explanation?',
@@ -186,7 +186,7 @@ export const CHANGE_CLOSURE_QUESTIONS: Question[] = [
     id: 'xk09',
     domain: 'business',
     difficulty: 'medium',
-    ecoTask: 'business-04',
+    ecoTask: 'business-07',
     question: {
       fr: "Sélectionnez les DEUX affirmations exactes sur le modèle de changement en 8 étapes de Kotter.",
       en: 'Select the TWO accurate statements about Kotter’s 8-step change model.',
@@ -208,7 +208,7 @@ export const CHANGE_CLOSURE_QUESTIONS: Question[] = [
     id: 'xk10',
     domain: 'business',
     difficulty: 'hard',
-    ecoTask: 'business-03',
+    ecoTask: 'business-08',
     question: {
       fr: "Sélectionnez les DEUX affirmations exactes distinguant VUCA de PESTLE/TECOP.",
       en: 'Select the TWO accurate statements distinguishing VUCA from PESTLE/TECOP.',

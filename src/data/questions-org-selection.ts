@@ -10,9 +10,9 @@ export const ORG_SELECTION_QUESTIONS: Question[] = [
   // ─────────────────────────── EASY ───────────────────────────
   {
     id: 'xo01',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'easy',
-    ecoTask: 'process-14',
+    ecoTask: 'business-01',
     question: {
       fr: "Dans une organisation matricielle FAIBLE, qui détient généralement le plus d'autorité sur l'affectation des ressources ?",
       en: 'In a WEAK matrix organization, who generally holds the most authority over resource assignment?',
@@ -31,9 +31,9 @@ export const ORG_SELECTION_QUESTIONS: Question[] = [
   },
   {
     id: 'xo02',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'easy',
-    ecoTask: 'process-14',
+    ecoTask: 'business-06',
     question: {
       fr: "Quel type de PMO se limite à fournir des conseils, des modèles et une bibliothèque de leçons apprises, sans exiger de conformité ?",
       en: 'Which PMO type is limited to giving advice, templates and a lessons-learned library, without requiring compliance?',
@@ -52,9 +52,9 @@ export const ORG_SELECTION_QUESTIONS: Question[] = [
   },
   {
     id: 'xo03',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'easy',
-    ecoTask: 'business-02',
+    ecoTask: 'process-03',
     question: {
       fr: "Comment appelle-t-on une dépense déjà engagée et non récupérable, qui ne doit jamais influencer une décision future ?",
       en: 'What is a cost already incurred and unrecoverable, which should never influence a future decision, called?',
@@ -73,9 +73,9 @@ export const ORG_SELECTION_QUESTIONS: Question[] = [
   },
   {
     id: 'xo04',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'easy',
-    ecoTask: 'business-02',
+    ecoTask: 'process-03',
     question: {
       fr: "Que mesure le délai de récupération (payback period) d'un projet ?",
       en: "What does a project's payback period measure?",
@@ -96,18 +96,18 @@ export const ORG_SELECTION_QUESTIONS: Question[] = [
   // ─────────────────────────── MEDIUM ───────────────────────────
   {
     id: 'xo05',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'medium',
-    ecoTask: 'process-14',
+    ecoTask: 'business-01',
     question: {
       fr: "Dans une structure PAR PROJET (projectized), quel est l'inconvénient le plus souvent cité à la clôture du projet ?",
       en: 'In a PROJECTIZED structure, what drawback is most often cited at project closure?',
     },
     options: [
       { fr: "Les compétences se dispersent, faute de département fonctionnel d'accueil", en: "Skills scatter, with no functional department to return to" },
-      { fr: 'Le chef de projet perd toute autorité dès le lancement', en: 'The project manager loses all authority from kickoff' },
-      { fr: "L'équipe reste rattachée à son département d'origine", en: "The team stays attached to its home department" },
-      { fr: "Le PMO impose systématiquement sa méthodologie", en: 'The PMO always enforces its own methodology' },
+      { fr: "Le chef de projet perd toute autorité dès le lancement du projet", en: "The project manager loses all authority as soon as the project launches" },
+      { fr: "L'équipe reste rattachée à son département d'origine pendant le projet", en: "The team stays attached to its home department during the project" },
+      { fr: "Le PMO impose systématiquement sa propre méthodologie à chaque équipe projet", en: "The PMO systematically imposes its own methodology on every project team" },
     ],
     correct: 0,
     explanation: {
@@ -117,9 +117,9 @@ export const ORG_SELECTION_QUESTIONS: Question[] = [
   },
   {
     id: 'xo06',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'business-02',
+    ecoTask: 'process-03',
     question: {
       fr: "Deux projets sont comparés : P1 (VAN 800 k€, délai de récupération 4 ans) et P2 (VAN 500 k€, délai de récupération 18 mois). L'entreprise traverse une crise de trésorerie sévère. Quelle est la MEILLEURE recommandation ?",
       en: 'Two projects are compared: P1 (NPV $800K, payback 4 years) and P2 (NPV $500K, payback 18 months). The company is in a severe cash crisis. What is the BEST recommendation?',
@@ -138,9 +138,9 @@ export const ORG_SELECTION_QUESTIONS: Question[] = [
   },
   {
     id: 'xo07',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'business-02',
+    ecoTask: 'process-03',
     question: {
       fr: "Un projet est financé à 40 %. Une analyse révèle qu'il n'est plus aligné avec la stratégie de l'entreprise. Quelle est la démarche correcte ?",
       en: 'A project is 40% funded. An analysis reveals it is no longer aligned with company strategy. What is the correct course of action?',
@@ -159,9 +159,9 @@ export const ORG_SELECTION_QUESTIONS: Question[] = [
   },
   {
     id: 'xo08',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'medium',
-    ecoTask: 'process-14',
+    ecoTask: 'business-01',
     question: {
       fr: "Un chef de projet en organisation matricielle ÉQUILIBRÉE est en conflit récurrent avec un responsable fonctionnel : chacun revendique l'autorité sur la même ressource. Que traduit le mieux cette situation ?",
       en: 'A project manager in a BALANCED matrix has a recurring conflict with a functional manager: each claims authority over the same resource. What does this best illustrate?',
@@ -180,9 +180,9 @@ export const ORG_SELECTION_QUESTIONS: Question[] = [
   },
   {
     id: 'xo09',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'business-02',
+    ecoTask: 'process-03',
     question: {
       fr: "Que représente le taux de rentabilité interne (TRI) d'un projet ?",
       en: "What does a project's internal rate of return (IRR) represent?",
@@ -203,9 +203,9 @@ export const ORG_SELECTION_QUESTIONS: Question[] = [
   // ─────────────────────────── HARD ───────────────────────────
   {
     id: 'xo10',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'hard',
-    ecoTask: 'process-14',
+    ecoTask: 'business-01',
     question: {
       fr: "Un PMO de CONTRÔLE impose un gabarit de charte de projet et exige une revue de conformité à chaque jalon. Un chef de projet expérimenté juge le gabarit inadapté à son projet très incertain et veut le simplifier drastiquement. Quelle est la MEILLEURE action ?",
       en: 'A CONTROLLING PMO mandates a project charter template and requires a compliance review at each milestone. An experienced PM judges the template unfit for their highly uncertain project and wants to drastically simplify it. What is the BEST action?',
@@ -224,9 +224,9 @@ export const ORG_SELECTION_QUESTIONS: Question[] = [
   },
   {
     id: 'xo11',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'business-02',
+    ecoTask: 'process-03',
     question: {
       fr: "Un comité de sélection évalue trois projets candidats. Après avoir vu les dossiers, un membre propose de modifier la pondération des critères pour favoriser le projet de sa division. Quelle est la MEILLEURE réponse du chef de projet qui préside le comité ?",
       en: 'A selection committee evaluates three candidate projects. After seeing the proposals, a member suggests changing the criteria weighting to favor their division’s project. What is the BEST response from the PM chairing the committee?',
@@ -245,9 +245,9 @@ export const ORG_SELECTION_QUESTIONS: Question[] = [
   },
   {
     id: 'xo12',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'business-02',
+    ecoTask: 'process-03',
     question: {
       fr: "Six mois après la clôture d'un projet, le propriétaire des bénéfices désigné constate que le bénéfice attendu (réduction de 15 % des délais de traitement) n'est mesuré nulle part. Quelle est la cause racine la plus probable ?",
       en: 'Six months after a project closes, the designated benefits owner notices the expected benefit (15% reduction in processing time) is not being measured anywhere. What is the most likely root cause?',
@@ -268,9 +268,9 @@ export const ORG_SELECTION_QUESTIONS: Question[] = [
   // ─────────────────────── MULTI-RÉPONSES ───────────────────────
   {
     id: 'xo13',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'medium',
-    ecoTask: 'process-14',
+    ecoTask: 'business-01',
     question: {
       fr: "Sélectionnez les DEUX affirmations exactes concernant les structures organisationnelles matricielles.",
       en: 'Select the TWO accurate statements about matrix organizational structures.',
@@ -290,9 +290,9 @@ export const ORG_SELECTION_QUESTIONS: Question[] = [
   },
   {
     id: 'xo14',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'business-02',
+    ecoTask: 'process-03',
     question: {
       fr: "Sélectionnez les DEUX critères financiers qui intègrent DÉJÀ la valeur temps de l'argent dans leur calcul.",
       en: "Select the TWO financial criteria that ALREADY account for the time value of money in their calculation.",

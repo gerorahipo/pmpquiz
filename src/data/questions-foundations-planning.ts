@@ -13,7 +13,7 @@ export const FOUNDATIONS_PLANNING_QUESTIONS: Question[] = [
     id: 'xf01',
     domain: 'process',
     difficulty: 'easy',
-    ecoTask: 'process-13',
+    ecoTask: 'process-01',
     question: {
       fr: "Dans le modèle de complexité de Stacey, une zone où les exigences ET l'aptitude technique sont TOUTES DEUX incertaines correspond à quelle catégorie ?",
       en: 'In the Stacey complexity model, a zone where BOTH requirements and technical aptitude are uncertain corresponds to which category?',
@@ -32,9 +32,9 @@ export const FOUNDATIONS_PLANNING_QUESTIONS: Question[] = [
   },
   {
     id: 'xf02',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'easy',
-    ecoTask: 'process-14',
+    ecoTask: 'business-01',
     question: {
       fr: "Quel type de bureau de gestion de projet (PMO) coache les équipes et développe l'état d'esprit agile à l'échelle de l'organisation, sans gérer directement les ressources des projets ?",
       en: 'Which type of PMO coaches teams and develops an agile mindset across the organization, without directly managing project resources?',
@@ -55,7 +55,7 @@ export const FOUNDATIONS_PLANNING_QUESTIONS: Question[] = [
     id: 'xf03',
     domain: 'people',
     difficulty: 'easy',
-    ecoTask: 'people-06',
+    ecoTask: 'people-03',
     question: {
       fr: "Dans une matrice RACI, combien de personnes peuvent être désignées « Redevable » (Accountable) pour une même tâche ?",
       en: 'In a RACI matrix, how many people can be designated “Accountable” for the same task?',
@@ -76,7 +76,7 @@ export const FOUNDATIONS_PLANNING_QUESTIONS: Question[] = [
     id: 'xf04',
     domain: 'process',
     difficulty: 'easy',
-    ecoTask: 'process-08',
+    ecoTask: 'process-02',
     question: {
       fr: "Une exigence précise qu'un site web doit pouvoir supporter 10 000 utilisateurs simultanés sans dégradation de performance. De quel type d'exigence s'agit-il ?",
       en: 'A requirement specifies that a website must support 10,000 concurrent users without performance degradation. What type of requirement is this?',
@@ -97,9 +97,9 @@ export const FOUNDATIONS_PLANNING_QUESTIONS: Question[] = [
   // ─────────────────────────── MEDIUM ───────────────────────────
   {
     id: 'xf05',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'business-02',
+    ecoTask: 'process-03',
     question: {
       fr: "L'Opéra de Sydney a été livré avec un dépassement massif de budget et de délai (102 M AUD au lieu de 7 M AUD prévus, 14 ans au lieu de 4), mais reste une icône mondiale classée à l'UNESCO qui génère de la valeur depuis des décennies. Comment qualifier ce projet selon les deux dimensions de la réussite ?",
       en: 'The Sydney Opera House was delivered with a massive budget and schedule overrun (AUD 102M instead of a planned AUD 7M, 14 years instead of 4), yet remains a global UNESCO-listed icon generating value for decades. How should this project be characterized per the two dimensions of success?',
@@ -118,9 +118,9 @@ export const FOUNDATIONS_PLANNING_QUESTIONS: Question[] = [
   },
   {
     id: 'xf06',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'medium',
-    ecoTask: 'process-14',
+    ecoTask: 'business-01',
     question: {
       fr: "Une équipe projet identifie un léger dépassement de coût qui reste dans la tolérance budgétaire fixée par l'organisation. Que doit faire le chef de projet ?",
       en: 'A project team identifies a slight cost overrun that stays within the organization’s budget tolerance. What should the project manager do?',
@@ -141,7 +141,7 @@ export const FOUNDATIONS_PLANNING_QUESTIONS: Question[] = [
     id: 'xf07',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-13',
+    ecoTask: 'process-01',
     question: {
       fr: "Un projet a des exigences bien définies et stables, mais l'équipe doit utiliser une technologie qu'elle n'a jamais mise en œuvre auparavant. Selon le modèle de Stacey, quelle est la MEILLEURE réponse ?",
       en: 'A project has well-defined, stable requirements, but the team must use a technology it has never implemented before. Per the Stacey model, what is the BEST response?',
@@ -162,7 +162,7 @@ export const FOUNDATIONS_PLANNING_QUESTIONS: Question[] = [
     id: 'xf08',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-08',
+    ecoTask: 'process-02',
     question: {
       fr: "Un document précise que, six mois après la mise en service d'un nouveau système, les employés devront suivre une formation transitoire et que l'ancien système restera disponible en parallèle pendant deux mois. À quel type d'exigence cela correspond-il principalement ?",
       en: 'A document specifies that six months after a new system goes live, employees will need transitional training and the old system will remain available in parallel for two months. What requirement type does this mainly represent?',
@@ -183,9 +183,9 @@ export const FOUNDATIONS_PLANNING_QUESTIONS: Question[] = [
   // ─────────────────────────── HARD ───────────────────────────
   {
     id: 'xf09',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'business-02',
+    ecoTask: 'process-03',
     question: {
       fr: "Le viaduc de Montréal a été livré à temps et proche du budget prévu, mais mal aligné avec la conception du pont ; il a dû être démoli un an après sa livraison. Comment ce cas illustre-t-il l'indépendance des deux dimensions de la réussite ?",
       en: 'The Montreal viaduct was delivered on time and close to budget, but poorly aligned with the bridge’s design; it had to be demolished one year after delivery. How does this case illustrate the independence of the two success dimensions?',
@@ -204,9 +204,9 @@ export const FOUNDATIONS_PLANNING_QUESTIONS: Question[] = [
   },
   {
     id: 'xf10',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'hard',
-    ecoTask: 'process-14',
+    ecoTask: 'business-01',
     question: {
       fr: "Un chef de projet remonte systématiquement au sponsor chaque écart de coût, même minime et dans la tolérance fixée, « pour être transparent ». Une partie prenante senior s'en plaint, jugeant cela une perte de temps pour la gouvernance. Quelle est la MEILLEURE analyse ?",
       en: 'A PM systematically escalates every cost variance to the sponsor, even minor ones within the set tolerance, “to be transparent”. A senior stakeholder complains this wastes governance’s time. What is the BEST analysis?',
@@ -229,7 +229,7 @@ export const FOUNDATIONS_PLANNING_QUESTIONS: Question[] = [
     id: 'xf11',
     domain: 'people',
     difficulty: 'medium',
-    ecoTask: 'people-06',
+    ecoTask: 'people-03',
     question: {
       fr: "Sélectionnez les DEUX affirmations exactes sur les rôles d'une matrice RACI.",
       en: 'Select the TWO accurate statements about the roles in a RACI matrix.',
@@ -251,7 +251,7 @@ export const FOUNDATIONS_PLANNING_QUESTIONS: Question[] = [
     id: 'xf12',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-08',
+    ecoTask: 'process-02',
     question: {
       fr: "Sélectionnez les DEUX types d'exigences correctement associés à leur description.",
       en: 'Select the TWO requirement types correctly matched to their description.',

@@ -16,9 +16,9 @@ import type { Question } from '../types'
 export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
   {
     id: 'xp01',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'medium',
-    ecoTask: 'process-04',
+    ecoTask: 'people-04',
     question: {
       fr: "La matrice d'évaluation de l'engagement indique (actuel → souhaité) : directrice financière : résistante → neutre ; responsable des opérations : neutre → neutre ; représentant syndical : non informé → favorable ; sponsor : favorable → leader. Pour quelle partie prenante le plan d'engagement ne prévoit-il AUCUNE action d'évolution du niveau d'engagement ?",
       en: 'The stakeholder engagement assessment matrix shows (current → desired): finance director: resistant → neutral; operations manager: neutral → neutral; union representative: unaware → supportive; sponsor: supportive → leading. For which stakeholder does the engagement plan require NO action to change the engagement level?',
@@ -37,9 +37,9 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xp02',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'hard',
-    ecoTask: 'process-04',
+    ecoTask: 'people-04',
     question: {
       fr: "Un collectif de riverains peut bloquer l'accès au chantier par des actions de protestation (pouvoir) et exige des réponses immédiates (urgence), mais n'a aucun lien contractuel ni aucune relation reconnue avec le projet (pas de légitimité). Selon le modèle de saillance (pouvoir, légitimité, urgence), comment classer cette partie prenante ?",
       en: 'A residents’ group can block site access through protests (power) and demands immediate answers (urgency), but has no contractual link or recognized relationship with the project (no legitimacy). According to the salience model (power, legitimacy, urgency), how should this stakeholder be classified?',
@@ -58,9 +58,9 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xp03',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'hard',
-    ecoTask: 'process-14',
+    ecoTask: 'business-01',
     question: {
       fr: "Le sponsor a délégué à un conseiller le droit de valider les décisions courantes du projet. À trois reprises en deux mois, le sponsor a ensuite remis en cause ces validations, ce qui a obligé l'équipe à refaire du travail. Que doit faire le chef de projet ?",
       en: 'The sponsor delegated to an advisor the right to approve routine project decisions. Three times in two months, the sponsor then overturned those approvals, forcing the team to redo work. What should the project manager do?',
@@ -79,9 +79,9 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xp04',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'hard',
-    ecoTask: 'process-04',
+    ecoTask: 'people-04',
     question: {
       fr: "Un hôpital déploie un nouveau dossier patient. Malgré la formation et le soutien de la direction, l'utilisation stagne en chirurgie. Le chef de projet apprend que l'infirmière référente du service, sans position hiérarchique mais très écoutée de ses collègues, juge l'outil dangereux et le dit autour d'elle. Quelle est la MEILLEURE action ?",
       en: 'A hospital is rolling out a new patient-record system. Despite training and management support, usage stalls in surgery. The project manager learns that the ward’s lead nurse — no formal authority but highly respected by colleagues — considers the tool unsafe and says so around her. What is the BEST action?',
@@ -100,16 +100,16 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xp05',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'hard',
-    ecoTask: 'process-02',
+    ecoTask: 'people-08',
     question: {
       fr: "Le comité exécutif reçoit chaque semaine le même rapport de 30 diapositives que l'équipe projet. Les dirigeants l'ouvrent rarement et posent en réunion des questions dont les réponses y figurent. Quelle est la meilleure action du chef de projet ?",
       en: 'The executive committee receives the same 30-slide weekly report as the project team. Executives rarely open it and ask in meetings questions whose answers are in it. What is the project manager’s best action?',
     },
     options: [
       { fr: "Réduire unilatéralement le rapport à une seule diapositive de synthèse hebdomadaire", en: "Unilaterally cut the report down to a single weekly summary slide", note: { fr: "Réduire à une diapositive suppose leurs besoins sans les vérifier.", en: "Cutting to one slide assumes their needs without checking." } },
-      { fr: "Définir avec les dirigeants leurs besoins (contenu, format, fréquence) et mettre à jour le plan de communication", en: "Define the executives’ needs (content, format, frequency) with them and update the communications plan" },
+      { fr: "Définir avec les dirigeants leurs besoins (contenu, format, fréquence) et mettre à jour le plan", en: "Define the executives’ needs (content, format, frequency) with them and update the plan" },
       { fr: "Envoyer le rapport plus tôt afin qu'ils aient davantage de temps pour le lire", en: "Send the report earlier so they have more time to read it", note: { fr: "Un envoi plus tôt ne change rien à un contenu mal adapté.", en: "Sending earlier changes nothing about poorly suited content." } },
       { fr: "Présenter oralement le rapport complet au début de chaque réunion du comité", en: "Present the full report orally at the start of each committee meeting", note: { fr: "Présenter l'intégralité à l'oral reproduit le même contenu non adapté, en plus long.", en: "Presenting everything orally repeats the same unsuited content, only longer." } },
     ],
@@ -121,9 +121,9 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xp06',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'hard',
-    ecoTask: 'process-04',
+    ecoTask: 'people-04',
     question: {
       fr: "Un chef de projet veut détecter AU PLUS TÔT une baisse d'engagement chez les décideurs clés, avant qu'elle ne bloque le projet. Quel indicateur est le plus utile ?",
       en: 'A project manager wants to detect EARLY a drop in engagement among key decision-makers, before it blocks the project. Which indicator is most useful?',
@@ -142,9 +142,9 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xp07',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'hard',
-    ecoTask: 'process-04',
+    ecoTask: 'people-04',
     question: {
       fr: "Un directeur régional classé « tenir satisfait » (pouvoir élevé, intérêt faible) apprend que le projet réduira le budget de son département de 15 %. Il demande soudain des réunions et exige des informations détaillées. Que doit faire le chef de projet ?",
       en: 'A regional director classified as "keep satisfied" (high power, low interest) learns that the project will cut their department’s budget by 15%. They suddenly request meetings and detailed information. What should the project manager do?',
@@ -165,15 +165,15 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
     id: 'xp08',
     domain: 'people',
     difficulty: 'hard',
-    ecoTask: 'people-09',
+    ecoTask: 'people-05',
     question: {
       fr: "Dans un projet agile, le product owner désigné est un analyste sans pouvoir de décision. Plusieurs fois, un directeur métier modifie en cours de sprint les priorités validées par le PO, ce qui crée des conflits avec l'équipe. Que doit faire le chef de projet (ou le Scrum Master) ?",
       en: 'On an agile project, the designated product owner is an analyst with no decision-making authority. Several times a business director changes mid-sprint the priorities the PO validated, creating conflict with the team. What should the project manager (or Scrum Master) do?',
     },
     options: [
-      { fr: "Demander à l'équipe d'ignorer les demandes du directeur", en: 'Tell the team to ignore the director’s requests', note: { fr: "Ignorer un directeur influent crée un conflit sans résoudre le problème de mandat.", en: "Ignoring an influential director creates conflict without fixing the mandate." } },
+      { fr: "Demander à l'équipe d'ignorer les demandes du directeur métier jusqu'à nouvel ordre", en: "Tell the team to ignore the business director’s requests until further notice", note: { fr: "Ignorer un directeur influent crée un conflit sans résoudre le problème de mandat.", en: "Ignoring an influential director creates conflict without fixing the mandate." } },
       { fr: "Laisser le directeur prioriser directement le backlog avec l'équipe", en: 'Let the director prioritize the backlog directly with the team', note: { fr: "Cela retire au PO son rôle et noie l'équipe sous des priorités changeantes.", en: "That strips the PO of the role and swamps the team with shifting priorities." } },
-      { fr: "Faire donner au PO un mandat clair par le sponsor et cadrer la contribution du directeur via le PO", en: "Have the sponsor give the PO a clear mandate and channel the director’s input through the PO" },
+      { fr: "Faire donner au PO un mandat clair par le sponsor, avec le directeur qui passe par lui", en: "Have the sponsor give the PO a clear mandate, with the director going through them" },
       { fr: 'Ajouter un second product owner issu du métier pour partager les arbitrages', en: 'Add a second business-side product owner to share trade-offs', note: { fr: "Deux PO sans mandat renforcé multiplient la confusion.", en: "Two POs without a stronger mandate multiply confusion." } },
     ],
     correct: 2,
@@ -186,7 +186,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
     id: 'xp09',
     domain: 'business',
     difficulty: 'medium',
-    ecoTask: 'business-01',
+    ecoTask: 'business-02',
     question: {
       fr: "Un fournisseur A demande au chef de projet les prix proposés par un fournisseur concurrent B, afin d'ajuster son offre, en affirmant que « tout le monde est informé de toute façon ». Le chef de projet a eu accès à ces prix pendant l'évaluation. Que doit-il faire ?",
       en: 'Supplier A asks the project manager for the prices proposed by competing supplier B to adjust their bid, claiming "everybody is informed anyway". The project manager had access to those prices during evaluation. What should they do?',
@@ -205,9 +205,9 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xp10',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'medium',
-    ecoTask: 'process-02',
+    ecoTask: 'people-08',
     question: {
       fr: "Une équipe projet de 6 personnes (chef de projet inclus) travaille avec le sponsor et 3 autres parties prenantes clés. Le plan prévoit d'ajouter 4 nouvelles parties prenantes issues d'un autre département. De combien le nombre de canaux de communication potentiels augmente-t-il ?",
       en: 'A project team of 6 (project manager included) works with the sponsor and 3 other key stakeholders. The plan adds 4 new stakeholders from another department. By how much does the number of potential communication channels increase?',
@@ -226,9 +226,9 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xp11',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'hard',
-    ecoTask: 'process-02',
+    ecoTask: 'people-08',
     question: {
       fr: "Une équipe offshore a livré un composant qui ne correspond pas aux attentes, alors que l'exigence avait été expliquée en visioconférence et que l'équipe avait répondu « oui, c'est compris ». Quelle pratique de communication aurait le mieux réduit ce risque ?",
       en: 'An offshore team delivered a component that does not match expectations, although the requirement had been explained by video call and the team had answered "yes, understood". Which communication practice would best have reduced this risk?',
@@ -247,9 +247,9 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xp12',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'medium',
-    ecoTask: 'process-02',
+    ecoTask: 'people-08',
     question: {
       fr: "Un organisme de régulation exige une notification écrite et horodatée pour toute modification pouvant affecter la conformité du produit. Une telle modification vient d'être approuvée. Quelle est la méthode de communication la plus appropriée ?",
       en: 'A regulatory body requires a written, time-stamped notice for any change that may affect product compliance. Such a change has just been approved. What is the most appropriate communication method?',
@@ -268,9 +268,9 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xp13',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'hard',
-    ecoTask: 'process-04',
+    ecoTask: 'people-04',
     question: {
       fr: "Une directrice déclare publiquement soutenir le projet, mais depuis deux mois elle ne libère pas les experts de son service pourtant promis pour les tests. Lorsque le chef de projet l'interroge, elle répond « je suis totalement avec vous ». Quelle est la MEILLEURE action ?",
       en: 'A director publicly states support for the project, but for two months has not released the experts from her department promised for testing. When the project manager asks, she replies "I’m fully with you". What is the BEST action?',
@@ -289,9 +289,9 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xp14',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'hard',
-    ecoTask: 'process-14',
+    ecoTask: 'business-01',
     question: {
       fr: "Deux membres du comité de pilotage, tous deux décisionnaires, sont en désaccord sur l'orientation du produit. Le chef de projet a animé deux séances de travail avec des analyses d'impact, sans convergence. La décision relève du comité et conditionne le chemin critique dans trois semaines. Que doit faire le chef de projet ?",
       en: 'Two steering-committee members, both decision-makers, disagree on the product direction. The project manager has facilitated two working sessions with impact analyses, without convergence. The decision belongs to the committee and drives the critical path in three weeks. What should the project manager do?',
@@ -310,17 +310,17 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xp15',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'hard',
-    ecoTask: 'process-04',
+    ecoTask: 'people-04',
     question: {
       fr: "Lors des revues de sprint, seuls des utilisateurs avancés donnent du feedback. Après la mise en production, les utilisateurs occasionnels, majoritaires, rejettent l'ergonomie. Quelle pratique aurait dû être mise en œuvre ?",
       en: 'In sprint reviews, only power users give feedback. After go-live, the occasional users — the majority — reject the usability. Which practice should have been applied?',
     },
     options: [
-      { fr: 'Organiser davantage de revues de sprint', en: 'Hold more sprint reviews', note: { fr: "Plus de revues avec les mêmes personnes reproduit le biais de représentativité.", en: "More reviews with the same people repeat the representativeness bias." } },
-      { fr: 'Faire valider chaque incrément par le sponsor', en: 'Have each increment approved by the sponsor', note: { fr: "Une validation du sponsor ne remplace pas le retour des utilisateurs réels.", en: "Sponsor approval does not replace feedback from real users." } },
-      { fr: 'Ajouter des sessions de formation pour les utilisateurs occasionnels', en: 'Add training sessions for occasional users', note: { fr: "La formation après coup ne corrige pas une ergonomie jamais testée par ces utilisateurs.", en: "After-the-fact training does not fix usability never tested by these users." } },
+      { fr: "Organiser davantage de revues de sprint avec les mêmes utilisateurs avancés", en: "Hold more sprint reviews with the same power users", note: { fr: "Plus de revues avec les mêmes personnes reproduit le biais de représentativité.", en: "More reviews with the same people repeat the representativeness bias." } },
+      { fr: "Faire valider chaque incrément par le sponsor avant sa mise en production", en: "Have each increment approved by the sponsor before release", note: { fr: "Une validation du sponsor ne remplace pas le retour des utilisateurs réels.", en: "Sponsor approval does not replace feedback from real users." } },
+      { fr: "Ajouter des sessions de formation pour les utilisateurs occasionnels après le lancement", en: "Add training sessions for occasional users after launch", note: { fr: "La formation après coup ne corrige pas une ergonomie jamais testée par ces utilisateurs.", en: "After-the-fact training does not fix usability never tested by these users." } },
       { fr: "Réexaminer l'identification des parties prenantes pour inclure tous les groupes d'utilisateurs", en: "Revisit stakeholder identification to include every user group" },
     ],
     correct: 3,
@@ -331,9 +331,9 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xp16',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'hard',
-    ecoTask: 'process-04',
+    ecoTask: 'people-06',
     question: {
       fr: "Au lancement d'un projet de réseau d'énergie dans une région que l'équipe connaît mal, le chef de projet craint de passer à côté de parties prenantes. Quelle approche réduit le mieux ce risque ?",
       en: 'At the start of an energy-network project in a region the team barely knows, the project manager fears missing stakeholders. Which approach best reduces that risk?',
@@ -341,7 +341,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
     options: [
       { fr: "Se baser sur l'organigramme de l'organisation cliente pour établir la liste", en: "Rely on the client organization’s org chart to draw up the list", note: { fr: "L'organigramme ignore les acteurs externes de la région.", en: "The org chart ignores the region's external actors." } },
       { fr: "Attendre que les parties prenantes se manifestent d'elles-mêmes au fil du projet", en: "Wait for stakeholders to come forward on their own as the project proceeds", note: { fr: "Attendre revient à découvrir les parties prenantes en pleine crise.", en: "Waiting means discovering stakeholders in the middle of a crisis." } },
-      { fr: "Demander aux parties prenantes connues « qui d'autre est concerné ? » et croiser avec les leçons apprises", en: "Ask known stakeholders \"who else is affected?\" and cross-check with lessons learned" },
+      { fr: "Demander aux parties prenantes connues « qui d'autre est concerné ? » et croiser avec l'historique", en: "Ask known stakeholders “who else is affected?” and cross-check with history" },
       { fr: "Envoyer un questionnaire général à tous les habitants de la région concernée", en: "Send a general questionnaire to every resident of the region concerned", note: { fr: "Un questionnaire général est coûteux et peu ciblé.", en: "A blanket questionnaire is costly and unfocused." } },
     ],
     correct: 2,
@@ -352,18 +352,18 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xp17',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'hard',
-    ecoTask: 'process-02',
+    ecoTask: 'people-08',
     question: {
       fr: "Lors d'une réunion avec un partenaire issu d'une culture où l'on évite de dire « non » directement, un responsable répond « nous allons essayer » à une demande de livraison avancée de trois semaines. Le chef de projet reçoit ensuite des signaux de retard. Quelle est la meilleure approche ?",
       en: 'In a meeting with a partner from a culture that avoids saying "no" directly, a manager answers "we will try" to a request to deliver three weeks earlier. The project manager then receives signs of delay. What is the best approach?',
     },
     options: [
-      { fr: 'Interpréter la réponse comme un engagement ferme et le consigner', en: 'Interpret the answer as a firm commitment and record it', note: { fr: "Un « nous allons essayer » n'est pas un engagement ferme dans cette culture.", en: "“We will try” is not a firm commitment in this culture." } },
-      { fr: 'Exiger un engagement écrit signé sous 24 heures', en: 'Demand a signed written commitment within 24 hours', note: { fr: "Exiger une signature immédiate peut être perçu comme un affront et fermer le dialogue.", en: "Demanding an immediate signature may be seen as an affront and close dialogue." } },
+      { fr: "Interpréter la réponse comme un engagement ferme de livraison et le consigner tel quel", en: "Interpret the answer as a firm delivery commitment and record it as is", note: { fr: "Un « nous allons essayer » n'est pas un engagement ferme dans cette culture.", en: "“We will try” is not a firm commitment in this culture." } },
+      { fr: "Exiger sur-le-champ un engagement écrit et signé sous 24 heures par le responsable", en: "Demand on the spot a written, signed commitment within 24 hours from the manager", note: { fr: "Exiger une signature immédiate peut être perçu comme un affront et fermer le dialogue.", en: "Demanding an immediate signature may be seen as an affront and close dialogue." } },
       { fr: "Clarifier en privé, par des questions ouvertes, les vraies contraintes, puis confirmer par écrit", en: "Clarify privately, with open questions, the real constraints, then confirm in writing" },
-      { fr: 'Escalader au sponsor pour obtenir une décision', en: 'Escalate to the sponsor for a decision', note: { fr: "Escalader avant de comprendre les vraies contraintes précipite un conflit.", en: "Escalating before understanding the real constraints precipitates a conflict." } },
+      { fr: "Escalader immédiatement au sponsor pour obtenir une décision sur la date demandée", en: "Immediately escalate to the sponsor to get a decision on the requested date", note: { fr: "Escalader avant de comprendre les vraies contraintes précipite un conflit.", en: "Escalating before understanding the real constraints precipitates a conflict." } },
     ],
     correct: 2,
     explanation: {
@@ -373,18 +373,18 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xp18',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'hard',
-    ecoTask: 'process-04',
+    ecoTask: 'people-04',
     question: {
       fr: "Un responsable métier favorable est invité à toutes les réunions hebdomadaires de l'équipe (environ 12 h par semaine). Il s'absente de plus en plus et se plaint de manquer de temps, mais continue de soutenir le projet et valide les points clés. Que doit faire le chef de projet ?",
       en: 'A supportive business manager is invited to all weekly team meetings (about 12 hours a week). He is increasingly absent and complains of lack of time, but still supports the project and approves key points. What should the project manager do?',
     },
     options: [
-      { fr: 'Exiger sa présence à toutes les réunions pour préserver son engagement', en: 'Require his attendance at all meetings to preserve engagement', note: { fr: "Forcer la présence risque d'épuiser un allié déjà favorable.", en: "Forcing attendance risks exhausting an already-supportive ally." } },
-      { fr: 'Le retirer du registre des parties prenantes actives', en: 'Remove him from the active stakeholder register', note: { fr: "Le retirer fait perdre un soutien actif et ses validations.", en: "Removing him loses an active supporter and his approvals." } },
-      { fr: "Le remplacer par un délégué sans pouvoir de décision", en: 'Replace him with a delegate with no decision authority', note: { fr: "Un délégué sans pouvoir prive le projet de ses décisions.", en: "A delegate with no authority deprives the project of his decisions." } },
-      { fr: "Adapter son engagement : le solliciter aux moments décisionnels et lui envoyer une synthèse ciblée", en: "Adapt his engagement: involve him at decision points and send a targeted summary" },
+      { fr: "Exiger sa présence à toutes les réunions pour préserver son engagement envers le projet", en: "Require his attendance at all meetings to preserve his engagement with the project", note: { fr: "Forcer la présence risque d'épuiser un allié déjà favorable.", en: "Forcing attendance risks exhausting an already-supportive ally." } },
+      { fr: "Le retirer du registre des parties prenantes actives puisqu'il n'est plus assidu", en: "Remove him from the active stakeholder register since he is no longer assiduous", note: { fr: "Le retirer fait perdre un soutien actif et ses validations.", en: "Removing him loses an active supporter and his approvals." } },
+      { fr: "Le remplacer par un délégué sans pouvoir de décision pour alléger son agenda", en: "Replace him with a delegate with no decision authority to lighten his schedule", note: { fr: "Un délégué sans pouvoir prive le projet de ses décisions.", en: "A delegate with no authority deprives the project of his decisions." } },
+      { fr: "Adapter son engagement : le solliciter aux moments décisionnels, avec une synthèse ciblée", en: "Adapt his engagement: involve him at decision points, with a targeted summary" },
     ],
     correct: 3,
     explanation: {
@@ -396,14 +396,14 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
     id: 'xp19',
     domain: 'people',
     difficulty: 'hard',
-    ecoTask: 'people-09',
+    ecoTask: 'people-05',
     question: {
       fr: "Deux directeurs confient chacun, en privé, au chef de projet une priorité contradictoire pour la prochaine version et lui demandent de ne rien dire à l'autre. Que doit faire le chef de projet ?",
       en: 'Two directors each privately tell the project manager a conflicting priority for the next release and ask them to say nothing to the other. What should the project manager do?',
     },
     options: [
-      { fr: "Inviter chacun à exposer sa position et organiser une séance commune pour aligner les priorités", en: "Invite each to state their position openly and hold a joint session to align priorities" },
-      { fr: 'Garder les deux confidences et suivre la priorité du plus influent', en: 'Keep both confidences and follow the more influential one’s priority', note: { fr: "Suivre le plus influent trahit l'autre et ignore l'objectif du projet.", en: "Following the more influential betrays the other and ignores the project objective." } },
+      { fr: "Inviter chacun à exposer sa position et organiser une séance commune d'alignement", en: "Invite each to state their position and hold a joint alignment session" },
+      { fr: "Garder les deux confidences et suivre la priorité du directeur le plus influent", en: "Keep both confidences and follow the priority of the more influential director", note: { fr: "Suivre le plus influent trahit l'autre et ignore l'objectif du projet.", en: "Following the more influential betrays the other and ignores the project objective." } },
       { fr: "Révéler à chacun ce que l'autre a dit afin d'accélérer la résolution", en: 'Reveal to each what the other said to speed up resolution', note: { fr: "Révéler les confidences détruit la confiance et peut envenimer le conflit.", en: "Revealing confidences destroys trust and may inflame the conflict." } },
       { fr: 'Choisir la priorité qui lui semble la meilleure sans en informer personne', en: 'Pick the priority he or she thinks best without telling anyone', note: { fr: "Décider seul et sans transparence court-circuite la collaboration.", en: "Deciding alone and without transparency bypasses collaboration." } },
     ],
@@ -415,9 +415,9 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xp20',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'medium',
-    ecoTask: 'process-04',
+    ecoTask: 'people-06',
     question: {
       fr: "Sélectionnez les DEUX affirmations exactes concernant le registre des parties prenantes et le plan d'engagement des parties prenantes.",
       en: 'Select the TWO accurate statements about the stakeholder register and the stakeholder engagement plan.',
@@ -437,9 +437,9 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xp21',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'hard',
-    ecoTask: 'process-02',
+    ecoTask: 'people-08',
     question: {
       fr: "Une ONG environnementale critique publiquement le projet dans les médias avec des chiffres partiellement inexacts. Le chef de projet doit réagir. Quelle est la MEILLEURE approche ?",
       en: 'An environmental NGO publicly criticizes the project in the media using partly inaccurate figures. The project manager must react. What is the BEST approach?',
@@ -458,9 +458,9 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xp22',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'medium',
-    ecoTask: 'process-04',
+    ecoTask: 'people-04',
     question: {
       fr: "Un chef de projet invite d'emblée les 60 parties prenantes recensées à tous les ateliers de conception. Les ateliers deviennent ingérables et plusieurs parties prenantes clés se sentent noyées. Quelle étape du processus d'engagement a été négligée ?",
       en: 'A project manager invites all 60 identified stakeholders to every design workshop from the start. The workshops become unmanageable and several key stakeholders feel swamped. Which step of the engagement process was neglected?',
@@ -479,9 +479,9 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xp23',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'hard',
-    ecoTask: 'process-04',
+    ecoTask: 'people-05',
     question: {
       fr: "Lors de la revue de fin d'itération, un directeur déclare que l'incrément ne correspond pas à ce qu'il avait demandé six semaines plus tôt. La user story validée par le product owner correspond pourtant bien à sa demande écrite d'alors. Que doit faire le chef de projet ?",
       en: 'In the iteration review, a director says the increment does not match what he asked for six weeks earlier. The user story approved by the product owner does match his written request at the time. What should the project manager do?',
@@ -490,7 +490,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       { fr: 'Lui rappeler que la story validée correspond à sa demande écrite et clore le sujet', en: 'Remind him the approved story matches his written request and close the matter', note: { fr: "Défendre l'ancien besoin au lieu de comprendre le besoin actuel ferme le dialogue.", en: "Defending the old need instead of understanding today's need closes the dialogue." } },
       { fr: "Intégrer immédiatement la modification dans l'itération en cours pour le satisfaire", en: 'Immediately add the change to the current iteration to satisfy him', note: { fr: "Insérer un changement en cours d'itération court-circuite le product owner.", en: "Inserting a change mid-iteration bypasses the product owner." } },
       { fr: "Escalader la divergence au sponsor pour obtenir son arbitrage", en: 'Escalate the divergence to the sponsor for arbitration', note: { fr: "Escalader une évolution normale du besoin est disproportionné.", en: "Escalating a normal evolution of the need is disproportionate." } },
-      { fr: "Comprendre l'évolution de son besoin, puis inscrire le nouvel élément au backlog pour priorisation par le PO", en: "Understand how his need evolved, then add the new item to the backlog for the PO to prioritize" },
+      { fr: "Comprendre l'évolution de son besoin, puis l'inscrire au backlog pour priorisation par le PO", en: "Understand how his need evolved, then add it to the backlog for the PO to prioritize" },
     ],
     correct: 3,
     explanation: {
@@ -500,9 +500,9 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xp24',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'medium',
-    ecoTask: 'process-03',
+    ecoTask: 'business-05',
     question: {
       fr: "L'analyse des parties prenantes révèle qu'un fournisseur stratégique pourrait se désengager du projet si le budget était réduit. Où et comment ce constat doit-il être traité ?",
       en: 'Stakeholder analysis reveals that a strategic supplier might withdraw from the project if the budget were cut. Where and how should this finding be handled?',

@@ -13,7 +13,7 @@ export const CONFLICT_RISK_ISSUES_QUESTIONS: Question[] = [
     id: 'xc13',
     domain: 'people',
     difficulty: 'easy',
-    ecoTask: 'people-01',
+    ecoTask: 'people-02',
     question: {
       fr: "Selon les niveaux de conflit de Leas, à quel niveau un conflit devient-il une « situation inextricable », presque impossible à résoudre ?",
       en: 'Per the Leas conflict levels, at which level does a conflict become an “intractable situation”, almost impossible to resolve?',
@@ -32,18 +32,18 @@ export const CONFLICT_RISK_ISSUES_QUESTIONS: Question[] = [
   },
   {
     id: 'xc14',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'easy',
-    ecoTask: 'process-03',
+    ecoTask: 'business-05',
     question: {
       fr: "Quelle est la différence essentielle entre un risque et un point à traiter (issue) ?",
       en: 'What is the essential difference between a risk and an issue?',
     },
     options: [
       { fr: "Un risque est futur et peut être positif ; un point à traiter est présent et négatif", en: "A risk is future and may be positive; an issue is present and negative" },
-      { fr: 'Les deux termes sont strictement synonymes', en: 'The two terms are strictly synonymous' },
-      { fr: 'Un point à traiter est toujours plus grave qu’un risque', en: 'An issue is always more serious than a risk' },
-      { fr: 'Un risque se consigne dans le journal des points à traiter', en: 'A risk is logged in the issue log' },
+      { fr: "Les deux termes sont strictement synonymes et s'utilisent indifféremment dans un projet", en: "The two terms are strictly synonymous and used interchangeably in a project" },
+      { fr: "Un point à traiter est toujours plus grave qu'un risque, quel que soit son impact", en: "An issue is always more serious than a risk, whatever its impact" },
+      { fr: "Un risque se consigne dans le journal des points à traiter, et non au registre des risques", en: "A risk is logged in the issue log, not in the risk register" },
     ],
     correct: 0,
     explanation: {
@@ -55,7 +55,7 @@ export const CONFLICT_RISK_ISSUES_QUESTIONS: Question[] = [
     id: 'xc15',
     domain: 'people',
     difficulty: 'easy',
-    ecoTask: 'people-14',
+    ecoTask: 'people-03',
     question: {
       fr: "Quelle est la différence entre une récompense et une reconnaissance ?",
       en: 'What is the difference between a reward and recognition?',
@@ -76,7 +76,7 @@ export const CONFLICT_RISK_ISSUES_QUESTIONS: Question[] = [
     id: 'xc16',
     domain: 'people',
     difficulty: 'easy',
-    ecoTask: 'people-04',
+    ecoTask: 'people-03',
     question: {
       fr: "Une équipe doit choisir entre plus de deux options. Une décision est prise en faveur du plus grand sous-groupe, même s'il ne s'agit pas d'une majorité de plus de 50 %. De quelle méthode de vote s'agit-il ?",
       en: 'A team must choose among more than two options. A decision is made in favor of the largest subgroup, even though it is not a majority above 50%. What voting method is this?',
@@ -99,7 +99,7 @@ export const CONFLICT_RISK_ISSUES_QUESTIONS: Question[] = [
     id: 'xc17',
     domain: 'people',
     difficulty: 'medium',
-    ecoTask: 'people-01',
+    ecoTask: 'people-02',
     question: {
       fr: "Deux membres d'équipe ont un désaccord technique ordinaire (niveau 1-2 sur l'échelle de Leas). Quelle est la MEILLEURE approche du chef de projet ?",
       en: 'Two team members have an ordinary technical disagreement (level 1-2 on the Leas scale). What is the PM’s BEST approach?',
@@ -118,9 +118,9 @@ export const CONFLICT_RISK_ISSUES_QUESTIONS: Question[] = [
   },
   {
     id: 'xc18',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'medium',
-    ecoTask: 'process-03',
+    ecoTask: 'business-05',
     question: {
       fr: "Une analyse de sensibilité est réalisée sur un projet et restituée sous forme de diagramme en tornade. Comment interpréter ce diagramme ?",
       en: 'A sensitivity analysis is performed on a project and rendered as a tornado diagram. How should this diagram be interpreted?',
@@ -141,7 +141,7 @@ export const CONFLICT_RISK_ISSUES_QUESTIONS: Question[] = [
     id: 'xc19',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "Une activité a une estimation optimiste de 3 semaines, une estimation la plus probable de 5 semaines et une estimation pessimiste de 10 semaines. Quelle est l'estimation par la MOYENNE TRIANGULAIRE (non pondérée) ?",
       en: 'An activity has an optimistic estimate of 3 weeks, a most-likely estimate of 5 weeks, and a pessimistic estimate of 10 weeks. What is the estimate using the (unweighted) TRIANGULAR average?',
@@ -162,7 +162,7 @@ export const CONFLICT_RISK_ISSUES_QUESTIONS: Question[] = [
     id: 'xc20',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-11',
+    ecoTask: 'process-05',
     question: {
       fr: "Un client modifie une exigence contractuelle par une série d'actions informelles (instructions verbales, e-mails), sans jamais signer d'avenant formel. Comment qualifie-t-on ce type de modification contractuelle ?",
       en: 'A customer alters a contractual requirement through a series of informal actions (verbal instructions, emails), without ever signing a formal amendment. What type of contract modification is this?',
@@ -183,9 +183,9 @@ export const CONFLICT_RISK_ISSUES_QUESTIONS: Question[] = [
   // ─────────────────────────── HARD ───────────────────────────
   {
     id: 'xc21',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'hard',
-    ecoTask: 'process-03',
+    ecoTask: 'business-05',
     question: {
       fr: "Une équipe veut identifier, avant même de construire sa matrice probabilité-impact, TOUS les modes de défaillance possibles d'un composant critique, leur effet et leur criticité. Quelle technique est la PLUS appropriée ?",
       en: 'A team wants to identify, even before building its probability-impact matrix, EVERY possible failure mode of a critical component, its effect and its criticality. Which technique is MOST appropriate?',
@@ -206,7 +206,7 @@ export const CONFLICT_RISK_ISSUES_QUESTIONS: Question[] = [
     id: 'xc22',
     domain: 'people',
     difficulty: 'hard',
-    ecoTask: 'people-01',
+    ecoTask: 'people-02',
     question: {
       fr: "Un conflit entre deux membres d'équipe a atteint le point où l'un d'eux refuse catégoriquement de continuer à travailler avec l'autre et demande un transfert immédiat (niveau 4 « lutte/fuite » sur l'échelle de Leas). L'équipe avait géré des désaccords similaires par simple facilitation informelle auparavant. Quelle est la MEILLEURE action ?",
       en: 'A conflict between two team members has reached the point where one categorically refuses to keep working with the other and requests an immediate transfer (level 4 “fight/flight” on the Leas scale). The team had previously handled similar disagreements through simple informal facilitation. What is the BEST action?',
@@ -227,9 +227,9 @@ export const CONFLICT_RISK_ISSUES_QUESTIONS: Question[] = [
   // ─────────────────────── MULTI-RÉPONSES ───────────────────────
   {
     id: 'xc23',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'medium',
-    ecoTask: 'process-03',
+    ecoTask: 'business-05',
     question: {
       fr: "Sélectionnez les DEUX affirmations exactes sur la distinction entre risque et point à traiter.",
       en: 'Select the TWO accurate statements about the distinction between a risk and an issue.',
@@ -249,9 +249,9 @@ export const CONFLICT_RISK_ISSUES_QUESTIONS: Question[] = [
   },
   {
     id: 'xc24',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'hard',
-    ecoTask: 'process-03',
+    ecoTask: 'business-05',
     question: {
       fr: "Sélectionnez les DEUX outils d'analyse quantitative des risques correctement associés à leur usage.",
       en: 'Select the TWO quantitative risk analysis tools correctly matched to their use.',

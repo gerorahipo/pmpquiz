@@ -82,7 +82,7 @@ Un mot de passe incorrect renvoie **403** (pas 401, réservé à la session expi
 | GET     | `/api/questions`    | `?mode=easy\|medium\|expert\|exam`, `?task=<id>`, `?difficulty=`, `?limit=` |
 | GET     | `/api/concepts`     | fiches de révision                                               |
 | GET     | `/api/glossary`     | termes & formules                                                |
-| GET     | `/api/eco-tasks`    | 35 tâches de l'ECO                                               |
+| GET     | `/api/eco-tasks`    | 26 tâches de l'ECO 2026 (8 + 10 + 8)                          |
 
 ### Données utilisateur *(Bearer requis)*
 | Méthode | Route              | Corps / Notes                                            |

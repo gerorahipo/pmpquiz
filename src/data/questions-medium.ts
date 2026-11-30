@@ -74,7 +74,7 @@ export const MEDIUM_QUESTIONS: Question[] = [
   },
   {
     id: 'mp04',
-    domain: 'people',
+    domain: 'process',
     difficulty: 'medium',
     question: {
       fr: "Un fournisseur clé ne répond plus aux courriels de l'équipe depuis une semaine, mettant en péril un jalon. Quelle est la meilleure première action ?",
@@ -143,7 +143,7 @@ export const MEDIUM_QUESTIONS: Question[] = [
   },
   {
     id: 'mp07',
-    domain: 'people',
+    domain: 'business',
     difficulty: 'medium',
     question: {
       fr: "En daily, un développeur signale le même blocage pour la troisième fois. Le Scrum Master n'a rien fait. En tant que chef de projet dans un contexte hybride, que faites-vous ?",
@@ -283,7 +283,7 @@ export const MEDIUM_QUESTIONS: Question[] = [
   // ─────────────── PROCESS (mq01–mq14) ───────────────
   {
     id: 'mq01',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'medium',
     question: {
       fr: "Pendant l'exécution, l'équipe découvre qu'une activité oubliée est nécessaire pour livrer le périmètre approuvé. Que faire ?",
@@ -326,7 +326,7 @@ export const MEDIUM_QUESTIONS: Question[] = [
   },
   {
     id: 'mq03',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'medium',
     question: {
       fr: "Le client demande d'ajouter « une petite fonctionnalité » directement à un développeur, qui l'implémente. Le chef de projet le découvre. De quoi s'agit-il ?",
@@ -366,7 +366,7 @@ export const MEDIUM_QUESTIONS: Question[] = [
   },
   {
     id: 'mq05',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'medium',
     question: {
       fr: "L'équipe passe de 5 à 8 membres. Combien de canaux de communication supplémentaires cela crée-t-il ?",
@@ -386,7 +386,7 @@ export const MEDIUM_QUESTIONS: Question[] = [
   },
   {
     id: 'mq06',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'medium',
     question: {
       fr: "Un risque au registre vient de se matérialiser. Le plan de réponse prévu ne fonctionne pas. Que faire ?",
@@ -498,7 +498,7 @@ export const MEDIUM_QUESTIONS: Question[] = [
   },
   {
     id: 'mq11',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'medium',
     question: {
       fr: "L'équipe hésite entre deux options techniques. L'option A : gain espéré 60 k€ avec 40 % de probabilité. L'option B : gain espéré 30 k€ avec 90 % de probabilité. Quelle option la valeur monétaire attendue (EMV) favorise-t-elle ?",
@@ -518,7 +518,7 @@ export const MEDIUM_QUESTIONS: Question[] = [
   },
   {
     id: 'mq12',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'medium',
     question: {
       fr: "À mi-projet, le client souhaite voir l'avancement réel plutôt que des rapports. L'approche est hybride. Quelle est la meilleure réponse ?",
@@ -597,12 +597,12 @@ export const MEDIUM_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: "Expliquer les risques, exiger une autorisation écrite",
-        en: "Explain the risks, require written authorization",
+        fr: "Expliquer les risques et exiger une autorisation écrite avant de démarrer",
+        en: "Explain the risks and require a written authorization before starting",
       },
-      { fr: 'Refuser catégoriquement toute activité', en: 'Categorically refuse any activity' },
-      { fr: 'Démarrer sans rien dire', en: 'Start without saying anything' },
-      { fr: 'Faire signer la charte par l’équipe', en: 'Have the team sign the charter' },
+      { fr: "Refuser catégoriquement toute activité tant que la charte n'est pas signée", en: "Flatly refuse any activity until the charter is signed" },
+      { fr: "Démarrer sans rien dire, en espérant que la charte soit signée à temps", en: "Start without saying anything, hoping the charter gets signed in time" },
+      { fr: "Faire signer la charte par l'équipe à la place du sponsor pour gagner du temps", en: "Have the team sign the charter in the sponsor’s place to save time" },
     ],
     correct: 0,
     explanation: {

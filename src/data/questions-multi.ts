@@ -10,9 +10,9 @@ export const MULTI_QUESTIONS: Question[] = [
   // ─────────────────────────── EASY ───────────────────────────
   {
     id: 'xs01',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'easy',
-    ecoTask: 'process-03',
+    ecoTask: 'business-05',
     question: {
       fr: "Sélectionnez les DEUX stratégies de réponse appropriées face à une MENACE (risque négatif).",
       en: 'Select the TWO response strategies appropriate for a THREAT (negative risk).',
@@ -35,7 +35,7 @@ export const MULTI_QUESTIONS: Question[] = [
     id: 'xs02',
     domain: 'people',
     difficulty: 'easy',
-    ecoTask: 'people-01',
+    ecoTask: 'people-02',
     question: {
       fr: "Selon les techniques classiques de résolution de conflit, lesquelles DEUX sont considérées comme les MOINS efficaces à long terme ?",
       en: 'Among the classic conflict-resolution techniques, which TWO are considered LEAST effective long-term?',
@@ -57,7 +57,7 @@ export const MULTI_QUESTIONS: Question[] = [
     id: 'xs03',
     domain: 'process',
     difficulty: 'easy',
-    ecoTask: 'process-11',
+    ecoTask: 'process-05',
     question: {
       fr: "Parmi les éléments suivants, lesquels DEUX sont des types de contrat à COÛTS REMBOURSABLES ?",
       en: 'Among the following, which TWO are COST-REIMBURSABLE contract types?',
@@ -79,7 +79,7 @@ export const MULTI_QUESTIONS: Question[] = [
     id: 'xs04',
     domain: 'people',
     difficulty: 'easy',
-    ecoTask: 'people-06',
+    ecoTask: 'people-03',
     question: {
       fr: "Selon le modèle de Tuckman, lesquelles TROIS sont des étapes du développement d'une équipe ?",
       en: "According to Tuckman's model, which THREE are stages of team development?",
@@ -104,7 +104,7 @@ export const MULTI_QUESTIONS: Question[] = [
     id: 'xs05',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-13',
+    ecoTask: 'process-01',
     question: {
       fr: "Lesquels DEUX de ces facteurs favorisent le choix d'une approche AGILE plutôt que prédictive ?",
       en: 'Which TWO of these factors favor an AGILE approach over predictive?',
@@ -149,7 +149,7 @@ export const MULTI_QUESTIONS: Question[] = [
     id: 'xs07',
     domain: 'people',
     difficulty: 'medium',
-    ecoTask: 'people-14',
+    ecoTask: 'people-03',
     question: {
       fr: "Selon la théorie bifactorielle de Herzberg, lesquels DEUX sont des facteurs de MOTIVATION (et non d'hygiène) ?",
       en: "Per Herzberg's two-factor theory, which TWO are MOTIVATORS (not hygiene factors)?",
@@ -171,7 +171,7 @@ export const MULTI_QUESTIONS: Question[] = [
     id: 'xs08',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "Lesquels DEUX énoncés sur la marge (float) sont CORRECTS ?",
       en: 'Which TWO statements about float are CORRECT?',
@@ -191,9 +191,9 @@ export const MULTI_QUESTIONS: Question[] = [
   },
   {
     id: 'xs09',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'business-02',
+    ecoTask: 'process-03',
     question: {
       fr: "Lesquels TROIS sont des exemples d'indicateurs AVANCÉS (leading), utiles pour piloter pendant le déploiement plutôt que constater après coup ?",
       en: 'Which THREE are examples of LEADING indicators, useful to steer during rollout rather than observe after the fact?',
@@ -215,7 +215,7 @@ export const MULTI_QUESTIONS: Question[] = [
     id: 'xs10',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-08',
+    ecoTask: 'process-02',
     question: {
       fr: "Dans la priorisation MoSCoW, lesquels DEUX énoncés sont EXACTS ?",
       en: 'In MoSCoW prioritization, which TWO statements are CORRECT?',
@@ -237,9 +237,9 @@ export const MULTI_QUESTIONS: Question[] = [
   // ─────────────────────────── HARD ───────────────────────────
   {
     id: 'xs11',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'hard',
-    ecoTask: 'process-03',
+    ecoTask: 'business-05',
     question: {
       fr: "Un risque identifié a été transféré via une assurance. Lesquels DEUX énoncés décrivent correctement la situation résultante ?",
       en: 'An identified risk was transferred via insurance. Which TWO statements correctly describe the resulting situation?',
@@ -261,7 +261,7 @@ export const MULTI_QUESTIONS: Question[] = [
     id: 'xs12',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-05',
+    ecoTask: 'process-06',
     question: {
       fr: "BAC = 500 k€, EV = 200 k€, AC = 260 k€, PV = 250 k€. Lesquels TROIS énoncés sont corrects ?",
       en: 'BAC = $500K, EV = $200K, AC = $260K, PV = $250K. Which THREE statements are correct?',
@@ -284,7 +284,7 @@ export const MULTI_QUESTIONS: Question[] = [
     id: 'xs13',
     domain: 'people',
     difficulty: 'hard',
-    ecoTask: 'people-02',
+    ecoTask: 'people-03',
     question: {
       fr: "Lesquelles DEUX affirmations sur le leadership situationnel (Hersey-Blanchard) sont EXACTES ?",
       en: 'Which TWO statements about situational leadership (Hersey-Blanchard) are CORRECT?',
@@ -304,9 +304,9 @@ export const MULTI_QUESTIONS: Question[] = [
   },
   {
     id: 'xs14',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'hard',
-    ecoTask: 'process-10',
+    ecoTask: 'business-03',
     question: {
       fr: "Lesquelles TROIS de ces demandes doivent passer par le processus formel de maîtrise des changements (approche prédictive) ?",
       en: 'Which THREE of these requests must go through formal change control (predictive approach)?',
@@ -329,7 +329,7 @@ export const MULTI_QUESTIONS: Question[] = [
     id: 'xs15',
     domain: 'business',
     difficulty: 'hard',
-    ecoTask: 'business-01',
+    ecoTask: 'business-02',
     question: {
       fr: "Lesquels DEUX comportements relèvent d'une violation du code de déontologie et de conduite professionnelle du PMI® ?",
       en: 'Which TWO behaviors constitute a violation of the PMI® Code of Ethics and Professional Conduct?',
@@ -373,7 +373,7 @@ export const MULTI_QUESTIONS: Question[] = [
     id: 'xs17',
     domain: 'people',
     difficulty: 'hard',
-    ecoTask: 'people-08',
+    ecoTask: 'people-05',
     question: {
       fr: "En négociation, lesquelles TROIS pratiques relèvent d'une approche fondée sur des critères OBJECTIFS (negotiation raisonnée) plutôt que sur le rapport de force ?",
       en: 'In negotiation, which THREE practices reflect a principled (objective-criteria) approach rather than a power-based one?',
@@ -395,7 +395,7 @@ export const MULTI_QUESTIONS: Question[] = [
     id: 'xs18',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-17',
+    ecoTask: 'process-10',
     question: {
       fr: "Pour la clôture d'un projet arrêté PRÉMATURÉMENT (décision stratégique), lesquelles TROIS actions restent requises ?",
       en: 'For the closure of a project terminated PREMATURELY (strategic decision), which THREE actions are still required?',

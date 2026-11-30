@@ -10,9 +10,9 @@ export const GOVERNANCE_QUESTIONS: Question[] = [
   // ─────────────────────────── EASY ───────────────────────────
   {
     id: 'xg01',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'easy',
-    ecoTask: 'process-14',
+    ecoTask: 'business-01',
     question: {
       fr: "Dans un environnement agile, la gouvernance est décrite comme « légère et auto-gouvernée ». Que signifie ce terme ?",
       en: 'In an agile environment, governance is described as “lightweight and self-governed”. What does that mean?',
@@ -31,9 +31,9 @@ export const GOVERNANCE_QUESTIONS: Question[] = [
   },
   {
     id: 'xg02',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'easy',
-    ecoTask: 'process-14',
+    ecoTask: 'business-01',
     question: {
       fr: "Lequel des indicateurs suivants est un indicateur de GOUVERNANCE pertinent (axé résultats/valeur), plutôt qu'un indicateur d'intrant ?",
       en: 'Which of the following is a relevant GOVERNANCE indicator (outcome/value-focused), rather than an input indicator?',
@@ -52,9 +52,9 @@ export const GOVERNANCE_QUESTIONS: Question[] = [
   },
   {
     id: 'xg03',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'easy',
-    ecoTask: 'process-14',
+    ecoTask: 'business-01',
     question: {
       fr: "Un projet atteint son objectif de valeur trois mois avant sa date de fin planifiée et est clos par anticipation. De quel scénario de gouvernance s'agit-il ?",
       en: 'A project reaches its value goal three months before its planned end date and is closed early. Which governance scenario is this?',
@@ -73,18 +73,18 @@ export const GOVERNANCE_QUESTIONS: Question[] = [
   },
   {
     id: 'xg04',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'easy',
-    ecoTask: 'process-14',
+    ecoTask: 'business-01',
     question: {
       fr: "Quelle est la différence entre une connaissance EXPLICITE et une connaissance TACITE ?",
       en: 'What is the difference between EXPLICIT and TACIT knowledge?',
     },
     options: [
-      { fr: "L'explicite est documentée ; la tacite vient de l'expérience, difficile à transférer", en: "Explicit is documented; tacit comes from experience and is hard to transfer" },
-      { fr: 'Les deux termes désignent la même chose', en: 'Both terms describe the same thing' },
-      { fr: "L'explicite est toujours plus précieuse que la tacite", en: 'Explicit knowledge is always more valuable than tacit knowledge' },
-      { fr: 'La tacite se transfère automatiquement à la clôture du projet', en: 'Tacit knowledge automatically transfers at project closure' },
+      { fr: "L'explicite est documentée ; la tacite vient de l'expérience et se transfère difficilement", en: "Explicit is documented; tacit comes from experience and is hard to transfer" },
+      { fr: "Les deux termes désignent exactement la même chose, sous deux noms différents", en: "The two terms mean exactly the same thing, under two different names" },
+      { fr: "L'explicite est toujours plus précieuse que la tacite pour un projet", en: "Explicit is always more valuable than tacit for a project" },
+      { fr: "La tacite se transfère automatiquement à la clôture du projet sans effort particulier", en: "Tacit is transferred automatically at project closure with no particular effort" },
     ],
     correct: 0,
     explanation: {
@@ -96,9 +96,9 @@ export const GOVERNANCE_QUESTIONS: Question[] = [
   // ─────────────────────────── MEDIUM ───────────────────────────
   {
     id: 'xg05',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'medium',
-    ecoTask: 'process-14',
+    ecoTask: 'business-01',
     question: {
       fr: "Un projet perd son sponsor initial et, après un changement réglementaire majeur, son business case n'est plus soutenable. Quelle est la MEILLEURE action de gouvernance ?",
       en: 'A project loses its original sponsor and, after a major regulatory change, its business case is no longer sustainable. What is the BEST governance action?',
@@ -117,9 +117,9 @@ export const GOVERNANCE_QUESTIONS: Question[] = [
   },
   {
     id: 'xg06',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'medium',
-    ecoTask: 'process-14',
+    ecoTask: 'business-01',
     question: {
       fr: "Quels sont les trois éléments sur lesquels repose une gouvernance efficace, selon le cadre du domaine de performance Gouvernance ?",
       en: 'What are the three elements effective governance rests on, per the Governance performance domain framework?',
@@ -138,9 +138,9 @@ export const GOVERNANCE_QUESTIONS: Question[] = [
   },
   {
     id: 'xg07',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'medium',
-    ecoTask: 'process-14',
+    ecoTask: 'business-01',
     question: {
       fr: "Une experte détentrice d'une connaissance clé, jamais documentée, s'apprête à quitter le projet dans deux semaines. Quelle est la MEILLEURE action de gouvernance des connaissances ?",
       en: 'An expert holding key, never-documented knowledge is about to leave the project in two weeks. What is the BEST knowledge-governance action?',
@@ -161,7 +161,7 @@ export const GOVERNANCE_QUESTIONS: Question[] = [
     id: 'xg08',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-11',
+    ecoTask: 'process-05',
     question: {
       fr: "Une organisation dispose déjà d'une expertise interne forte sur un composant stratégique nécessitant une innovation significative. Quelle option l'analyse « faire ou acheter » favorise-t-elle, et pourquoi ?",
       en: 'An organization already has strong internal expertise on a strategic component requiring significant innovation. Which option does the “make-or-buy” analysis favor, and why?',
@@ -182,9 +182,9 @@ export const GOVERNANCE_QUESTIONS: Question[] = [
   // ─────────────────────────── HARD ───────────────────────────
   {
     id: 'xg09',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'hard',
-    ecoTask: 'process-14',
+    ecoTask: 'business-01',
     question: {
       fr: "Un projet hybride identifie une opportunité business majeure qui augmenterait significativement la valeur du produit, mais elle n'est pas alignée avec le business case initial, exige une re-priorisation importante du backlog, et son analyse complète prendrait plusieurs semaines. Le sponsor exige une décision rapide. Quelle est la MEILLEURE action ?",
       en: 'A hybrid project identifies a major business opportunity that would significantly increase product value, but it is misaligned with the initial business case, requires major backlog re-prioritization, and a full analysis would take several weeks. The sponsor demands a fast decision. What is the BEST action?',
@@ -203,9 +203,9 @@ export const GOVERNANCE_QUESTIONS: Question[] = [
   },
   {
     id: 'xg10',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'hard',
-    ecoTask: 'process-14',
+    ecoTask: 'business-01',
     question: {
       fr: "Un programme prédictif applique une gouvernance très formelle (validation de chaque jalon par un comité), tandis qu'une équipe agile du même portefeuille est totalement auto-gouvernée. Un dirigeant s'en étonne et demande d'uniformiser le niveau de gouvernance entre les deux. Quelle est la MEILLEURE réponse ?",
       en: 'A predictive program applies very formal governance (every milestone validated by a committee), while an agile team in the same portfolio is fully self-governed. An executive is surprised and asks to standardize the governance level across both. What is the BEST response?',
@@ -226,9 +226,9 @@ export const GOVERNANCE_QUESTIONS: Question[] = [
   // ─────────────────────── MULTI-RÉPONSES ───────────────────────
   {
     id: 'xg11',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'medium',
-    ecoTask: 'process-14',
+    ecoTask: 'business-01',
     question: {
       fr: "Sélectionnez les DEUX scénarios qui déclenchent typiquement une revue institutionnelle de gouvernance.",
       en: 'Select the TWO scenarios that typically trigger an institutional governance review.',
@@ -248,9 +248,9 @@ export const GOVERNANCE_QUESTIONS: Question[] = [
   },
   {
     id: 'xg12',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'hard',
-    ecoTask: 'process-14',
+    ecoTask: 'business-01',
     question: {
       fr: "Sélectionnez les DEUX affirmations exactes sur l'adaptation de la gouvernance selon l'approche du projet.",
       en: 'Select the TWO accurate statements about tailoring governance to the project approach.',

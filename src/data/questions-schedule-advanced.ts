@@ -19,7 +19,7 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
     id: 'xd01',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "Une équipe construit un site d'e-learning. Le WBS est approuvé, mais la liste détaillée des activités n'est pas terminée et aucune séquence n'est définie. Plusieurs responsables commencent déjà à estimer les durées « pour gagner du temps ». Que doit faire le chef de projet ?",
       en: 'A team is building an e-learning site. The WBS is approved, but the detailed activity list is not finished and no sequence is defined. Several leads are already estimating durations "to save time". What should the project manager do?',
@@ -40,7 +40,7 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
     id: 'xd02',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "Dans un projet d'intégration, plusieurs activités dépendent des spécifications d'un partenaire, qui ne seront disponibles que dans trois mois. Le chef de projet doit pourtant finaliser un échéancier approuvable. Quelle est la meilleure approche ?",
       en: 'On an integration project, several activities depend on a partner’s specifications, which will not be available for three months. The project manager must still produce a schedule that can be approved. What is the best approach?',
@@ -49,7 +49,7 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
       { fr: "Suspendre toute la planification jusqu'à la réception des spécifications du partenaire", en: "Suspend all planning until the partner’s specifications are received" },
       { fr: "Estimer les activités concernées avec les durées les plus pessimistes possibles", en: "Estimate the affected activities with the most pessimistic durations possible" },
       { fr: "Retirer ces activités de l'échéancier jusqu'à leur clarification complète", en: "Remove those activities from the schedule until fully clarified" },
-      { fr: "Détailler le proche et connu, planifier le lointain en macro et le détailler plus tard (planification progressive)", en: "Detail the near and known, plan the distant at a high level and detail it later (rolling wave)" },
+      { fr: "Détailler le proche et connu, planifier le lointain en macro et le détailler plus tard", en: "Detail the near and known, plan the distant at a high level and detail it later" },
     ],
     correct: 3,
     explanation: {
@@ -61,7 +61,7 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
     id: 'xd03',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "Lors de la construction d'un entrepôt frigorifique, la mise en service d'un équipement ne peut avoir lieu qu'après l'obtention d'un permis délivré par une autorité locale, sur laquelle l'équipe n'a aucun contrôle. Comment cette dépendance se qualifie-t-elle ?",
       en: 'On a cold-storage warehouse build, commissioning a piece of equipment can only occur after a permit is issued by a local authority the team does not control. How is this dependency classified?',
@@ -82,7 +82,7 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
     id: 'xd04',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "Sur un chantier, les plans d'exécution peuvent commencer dès que le relevé topographique a démarré depuis deux jours, sans attendre qu'il soit terminé. Quelle représentation correspond le mieux ?",
       en: 'On a construction project, working drawings can begin once the land survey has been under way for two days, without waiting for it to finish. Which representation fits best?',
@@ -103,7 +103,7 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
     id: 'xd05',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "Sur un chantier, les murs ne peuvent être montés qu'après la prise complète du béton des fondations. De quel type de dépendance s'agit-il ?",
       en: 'On a construction site, walls can only be raised after the foundation concrete has fully cured. What type of dependency is this?',
@@ -124,7 +124,7 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
     id: 'xd06',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "Une équipe logicielle décide de toujours développer l'interface avant l'API « parce que c'est son habitude », alors qu'aucune contrainte technique ne l'impose. Le sponsor demande de raccourcir l'échéancier. Que peut en conclure le chef de projet ?",
       en: 'A software team always builds the UI before the API "because that is their habit", although no technical constraint requires it. The sponsor asks to shorten the schedule. What can the project manager conclude?',
@@ -145,7 +145,7 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
     id: 'xd07',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "La rédaction de la documentation utilisateur peut démarrer dès que le développement est en cours, mais elle ne peut pas se terminer avant la fin des tests. Quelle relation logique exprime cette contrainte de fin ?",
       en: 'User documentation can start while development is under way, but it cannot be completed before testing finishes. Which logical relationship expresses this finishing constraint?',
@@ -166,7 +166,7 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
     id: 'xd08',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "Lors d'une migration de serveurs, l'ancien système ne peut être arrêté qu'une fois le nouveau système démarré (aucune interruption de service n'est tolérée). Quelle relation logique modélise cette contrainte ?",
       en: 'During a server migration, the old system can only be shut down once the new system has started (no service interruption is tolerated). Which logical relationship models this constraint?',
@@ -187,7 +187,7 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
     id: 'xd09',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "Dans un chantier de rénovation, la peinture peut commencer deux jours avant la fin complète de l'enduit. Quelle technique d'échéancier représente cette situation ?",
       en: 'On a renovation job, painting may start two days before plastering is fully finished. Which scheduling technique represents this?',
@@ -208,7 +208,7 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
     id: 'xd10',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "Un chef de projet doit donner une première durée pour une activité de migration de messagerie. Il dispose d'une activité très proche, réalisée l'an dernier avec des données fiables (9 jours). Peu de détails sont connus pour la nouvelle activité. Quelle technique est la plus adaptée ?",
       en: 'A project manager must give a first duration for a mailbox-migration activity. A very similar activity was done last year with reliable data (9 days). Little detail is known about the new one. Which technique fits best?',
@@ -229,7 +229,7 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
     id: 'xd11',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "Les données historiques montrent qu'une équipe pose en moyenne 45 m² de revêtement de sol par jour. Le projet prévoit 900 m². Quelle technique et quelle durée en résultent ?",
       en: 'Historical data show a crew lays 45 m² of flooring per day on average. The project requires 900 m². Which technique and duration result?',
@@ -250,7 +250,7 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
     id: 'xd12',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "Une activité a une durée optimiste de 6 jours, la plus probable de 9 jours et pessimiste de 18 jours. Quelle est l'estimation PERT (distribution bêta) ?",
       en: 'An activity has an optimistic duration of 6 days, a most likely duration of 9 days and a pessimistic duration of 18 days. What is the PERT (beta distribution) estimate?',
@@ -271,7 +271,7 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
     id: 'xd13',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "Cinq experts donnent des durées très divergentes (4 à 16 jours) pour la même activité. L'architecte principal, très respecté, impose systématiquement son avis en réunion. Le chef de projet veut un consensus fiable en réduisant cette influence. Quelle technique choisir ?",
       en: 'Five experts give widely different durations (4 to 16 days) for the same activity. The lead architect, highly respected, systematically imposes their view in meetings. The project manager wants a reliable consensus while reducing that influence. Which technique should be used?',
@@ -292,7 +292,7 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
     id: 'xd14',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "Un client exige un échéancier contractuel très précis. Le WBS est complet jusqu'aux lots de travaux, les ressources et quantités sont connues. Quelle technique donnera en général l'estimation de durée la plus fiable (au prix d'un effort plus important) ?",
       en: 'A client requires a highly accurate contractual schedule. The WBS is complete down to work packages, and resources and quantities are known. Which technique will generally give the most reliable duration estimate (at higher effort)?',
@@ -313,7 +313,7 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
     id: 'xd15',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "Une activité A a les dates suivantes : début au plus tôt = jour 5, fin au plus tôt = jour 12, début au plus tard = jour 9, fin au plus tard = jour 16. Elle prend finalement 6 jours de retard sur sa propre durée. Quel est l'effet sur la date de fin du projet (A étant sur son seul chemin) ?",
       en: 'Activity A has: early start = day 5, early finish = day 12, late start = day 9, late finish = day 16. It then overruns by 6 days. What is the effect on the project end date (A being on its own path)?',
@@ -334,7 +334,7 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
     id: 'xd16',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "Le sponsor demande de gagner 2 jours. Options de compression (par jour gagné) : activité A (critique) 3 000 € ; activité B (critique) 2 000 € ; activité C (critique) 5 000 € ; activité D (NON critique) 1 000 €. Quelle activité le chef de projet doit-il comprimer en premier (ajout de ressources) ?",
       en: 'The sponsor asks to save 2 days. Crashing options (cost per day saved): activity A (critical) €3,000; B (critical) €2,000; C (critical) €5,000; D (NOT critical) €1,000. Which activity should the project manager crash first (adding resources)?',
@@ -355,16 +355,16 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
     id: 'xd17',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "Quelle est la principale contrepartie de la compression par chevauchement (fast tracking), par rapport à la compression par ajout de ressources (crashing) ?",
       en: 'What is the main trade-off of fast tracking compared with crashing?',
     },
     options: [
-      { fr: "Elle augmente presque toujours les coûts de main-d'œuvre", en: 'It almost always increases labor costs' },
-      { fr: "Elle augmente surtout le risque de reprise de travail, sans coût direct obligatoire", en: "It mainly raises the rework risk, without necessarily adding direct cost" },
-      { fr: "Elle ne fonctionne que sur les activités non critiques", en: 'It only works on non-critical activities' },
-      { fr: "Elle supprime des activités du périmètre", en: 'It removes activities from the scope' },
+      { fr: "Elle augmente presque toujours les coûts de main-d'œuvre, puisqu'il faut plus de personnel", en: "It almost always increases labor costs, since more staff is needed" },
+      { fr: "Elle augmente surtout le risque de reprise de travail, sans coût direct obligatoire", en: "It mainly raises rework risk, without necessarily adding direct cost" },
+      { fr: "Elle ne fonctionne que sur les activités non critiques de l'échéancier", en: "It only works on the schedule’s non-critical activities" },
+      { fr: "Elle supprime des activités du périmètre pour gagner du temps sur le projet", en: "It removes activities from scope to save time on the project" },
     ],
     correct: 1,
     explanation: {
@@ -376,7 +376,7 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
     id: 'xd18',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "Un ingénieur est affecté à deux activités parallèles pendant deux semaines (surallocation). Ces activités ont chacune de la marge, et la date de fin du projet ne doit pas changer. Quelle technique de gestion des ressources convient le mieux ?",
       en: 'An engineer is assigned to two parallel activities for two weeks (over-allocation). Each activity has float, and the project end date must not change. Which resource-management technique fits best?',
@@ -397,14 +397,14 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
     id: 'xd19',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "À mi-parcours d'un projet, l'indice SPI est de 1,06. Pourtant, une activité du chemin critique a déjà cinq jours de retard ; l'avance globale provient de lots non critiques terminés plus tôt que prévu. Le sponsor dit : « le SPI est supérieur à 1, tout va bien ». Quelle est la meilleure réponse ?",
       en: 'Midway through a project, SPI is 1.06. Yet a critical-path activity is already five days late; the overall lead comes from non-critical packages finished early. The sponsor says "SPI is above 1, all is well". What is the best response?',
     },
     options: [
       { fr: "Confirmer : un SPI supérieur à 1 indique que le projet tiendra sa date de fin", en: "Confirm: an SPI above 1 indicates the project will meet its end date", note: { fr: "Le SPI agrège le travail réalisé : un retard critique peut être masqué par des gains non critiques.", en: "SPI aggregates work done: a critical delay can be masked by non-critical gains." } },
-      { fr: "Expliquer que le SPI ignore le chemin critique et analyser l'échéancier pour mesurer l'impact réel sur la date de fin", en: "Explain that SPI ignores the critical path and analyze the schedule to measure the real impact on the end date" },
+      { fr: "Expliquer que le SPI ignore le chemin critique et analyser l'échéancier pour mesurer l'impact", en: "Explain that SPI ignores the critical path and analyze the schedule to measure the impact" },
       { fr: "Rebaseliner immédiatement l'échéancier pour intégrer l'avance globale constatée", en: "Immediately rebaseline the schedule to include the overall lead observed", note: { fr: "Rebaseliner pour intégrer une avance globale masque le retard critique et fausse la mesure.", en: "Rebaselining to include an overall lead hides the critical delay and distorts measurement." } },
       { fr: "Ajouter des ressources sur tous les lots non critiques afin d'accroître l'avance", en: "Add resources to all non-critical packages to widen the lead", note: { fr: "Accélérer des lots non critiques ne change pas la date de fin, déterminée par le chemin critique.", en: "Speeding up non-critical packages does not change the end date, set by the critical path." } },
     ],
@@ -418,7 +418,7 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
     id: 'xd20',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "Un fournisseur annonce un retard de deux jours sur une activité qui possède un seul jour de marge totale et dont un autre chemin est déjà très proche du chemin critique. Le chef de projet doit d'abord :",
       en: 'A supplier announces a two-day delay on an activity that has only one day of total float, and another path is already very close to critical. The project manager should first:',
@@ -437,9 +437,9 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xd21',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'hard',
-    ecoTask: 'process-10',
+    ecoTask: 'business-03',
     question: {
       fr: "Après trois semaines de retard, un chef de projet voudrait « mettre à jour discrètement » la référence de base de l'échéancier pour que le projet apparaisse de nouveau à l'heure. Quelle est la bonne démarche ?",
       en: 'After a three-week slip, a project manager would like to "quietly update" the schedule baseline so the project looks on time again. What is the right approach?',
@@ -460,7 +460,7 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
     id: 'xd22',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "Le comité de direction demande : « quelle est la probabilité de livrer avant le 15 décembre ? ». Les durées de l'échéancier sont incertaines et plusieurs chemins sont proches. Quelle technique répond le mieux à cette question ?",
       en: 'The executive board asks, "what is the probability of delivering before December 15?" Schedule durations are uncertain and several paths are close. Which technique best answers this?',
@@ -481,7 +481,7 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
     id: 'xd23',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "Selon la méthode de la chaîne critique (critical chain), quel est le rôle d'un tampon d'alimentation (feeding buffer) ?",
       en: 'According to the critical chain method, what is the role of a feeding buffer?',
@@ -502,7 +502,7 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
     id: 'xd24',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "Le sponsor veut gagner dix jours. L'analyse a déjà été faite : la compression par ajout de ressources coûterait 18 000 € avec un risque faible ; le chevauchement des tests serait gratuit mais présente 60 % de probabilité de reprise coûteuse. Le budget approuvé n'inclut pas ces 18 000 €. Quelle est la meilleure suite ?",
       en: 'The sponsor wants to save ten days. The analysis is done: crashing would cost €18,000 with low risk; overlapping the tests would be free but carries a 60% probability of costly rework. The approved budget does not include the €18,000. What is the best next step?',
@@ -523,16 +523,16 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
     id: 'xd25',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "Un projet d'importation dépend du dédouanement d'un équipement critique, attendu dans cinq semaines. L'administration vient d'annoncer un allongement des délais de traitement pour des dossiers similaires. L'échéancier actuel montre un SPI de 1,00 et aucun retard. Le sponsor juge qu'il n'y a rien à faire. Quelle est la meilleure action ?",
       en: 'An import project depends on customs clearance of critical equipment, expected in five weeks. The administration has just announced longer processing times for similar files. The current schedule shows an SPI of 1.00 and no delays. The sponsor sees nothing to do. What is the best action?',
     },
     options: [
-      { fr: "Suivre la position du sponsor : aucun retard n'est constaté", en: 'Follow the sponsor’s position: no delay is observed', note: { fr: "Le SPI mesure le passé : une dépendance externe qui se dégrade est un risque futur.", en: "SPI measures the past: a deteriorating external dependency is a future risk." } },
-      { fr: "Réévaluer l'exposition de cette dépendance externe, simuler les scénarios d'impact et préparer des réponses", en: "Reassess the exposure of this external dependency, model impact scenarios and prepare responses" },
-      { fr: "Repousser immédiatement la date de fin d'un mois dans la référence de base", en: 'Immediately push the baseline end date back one month', note: { fr: "Repousser la date sans quantifier l'exposition est disproportionné et non documenté.", en: "Pushing the date without quantifying exposure is disproportionate and undocumented." } },
-      { fr: "Ajouter une réserve pour aléas à toutes les activités du projet", en: 'Add contingency to every activity in the project', note: { fr: "Une réserve sur toutes les activités n'est pas ciblée sur le risque réel de dédouanement.", en: "A reserve on every activity is not targeted at the real customs-clearance risk." } },
+      { fr: "Suivre la position du sponsor : aucun retard n'est constaté pour l'instant dans le projet", en: "Follow the sponsor’s position: no delay has been observed so far in the project", note: { fr: "Le SPI mesure le passé : une dépendance externe qui se dégrade est un risque futur.", en: "SPI measures the past: a deteriorating external dependency is a future risk." } },
+      { fr: "Réévaluer l'exposition de la dépendance externe et simuler les scénarios d'impact", en: "Reassess the external dependency’s exposure and model the impact scenarios" },
+      { fr: "Repousser immédiatement la date de fin d'un mois dans la référence de base de l'échéancier", en: "Immediately push the end date back one month in the schedule baseline", note: { fr: "Repousser la date sans quantifier l'exposition est disproportionné et non documenté.", en: "Pushing the date without quantifying exposure is disproportionate and undocumented." } },
+      { fr: "Ajouter une réserve pour aléas à toutes les activités du projet par précaution", en: "Add a contingency reserve to every project activity as a precaution", note: { fr: "Une réserve sur toutes les activités n'est pas ciblée sur le risque réel de dédouanement.", en: "A reserve on every activity is not targeted at the real customs-clearance risk." } },
     ],
     correct: 1,
     explanation: {
@@ -544,7 +544,7 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
     id: 'xd26',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "Toutes les activités du chemin critique sont terminées. Une activité non critique, mais obligatoire pour une exigence réglementaire de mise en service, a 5 jours de marge, alors que son fournisseur annonce 7 jours de retard. Le sponsor déclare : « le chemin critique est terminé, nous sommes protégés ». Quelle est la meilleure réponse ?",
       en: 'All critical-path activities are complete. A non-critical activity, mandatory for a regulatory go-live requirement, has 5 days of float, while its supplier announces a 7-day delay. The sponsor says, "the critical path is done, we are safe." What is the best response?',
@@ -565,7 +565,7 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
     id: 'xd27',
     domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "Les indicateurs sont verts (SPI 0,97, aucun retard critique), mais deux experts travaillent à plus de 130 % de leur capacité depuis plusieurs mois pour tenir les dates, et une phase d'intégration complexe démarre dans quatre semaines. Le sponsor est satisfait. Quelle est la meilleure action ?",
       en: 'Indicators are green (SPI 0.97, no critical delay), but two experts have been working at over 130% of capacity for months to hold the dates, and a complex integration phase starts in four weeks. The sponsor is satisfied. What is the best action?',
@@ -586,7 +586,7 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
     id: 'xd28',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "Dans la planification de l'échéancier, l'équipe ajoute une durée supplémentaire de 10 jours à des activités pour couvrir des risques déjà identifiés. Comment cette durée est-elle traitée ?",
       en: 'In schedule planning, the team adds 10 extra days to activities to cover risks already identified. How is this extra duration treated?',

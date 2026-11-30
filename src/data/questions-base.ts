@@ -336,7 +336,7 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
   // ─────────────────────────── PROCESS ───────────────────────────
   {
     id: 'q01',
-    domain: 'process',
+    domain: 'business',
     question: {
       fr: "Une partie prenante demande un changement de périmètre en cours de projet (approche prédictive). Que doit faire le chef de projet EN PREMIER ?",
       en: 'A stakeholder requests a scope change mid-project (predictive approach). What should the project manager do FIRST?',
@@ -418,7 +418,7 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
   },
   {
     id: 'q05',
-    domain: 'process',
+    domain: 'business',
     question: {
       fr: "Un risque identifié aurait un impact majeur. L'équipe décide de souscrire une assurance pour couvrir cet impact. Quelle stratégie de réponse au risque est utilisée ?",
       en: 'An identified risk would have a major impact. The team decides to buy insurance to cover it. Which risk response strategy is being used?',
@@ -456,7 +456,7 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
   },
   {
     id: 'q07',
-    domain: 'process',
+    domain: 'people',
     question: {
       fr: "À la fin d'une itération, l'équipe présente l'incrément aux parties prenantes pour recueillir leurs retours. Comment s'appelle cet événement ?",
       en: 'At the end of an iteration, the team presents the increment to stakeholders to gather feedback. What is this event called?',
@@ -475,7 +475,7 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
   },
   {
     id: 'q08',
-    domain: 'process',
+    domain: 'business',
     question: {
       fr: "Quel document autorise formellement l'existence du projet et donne au chef de projet l'autorité d'utiliser les ressources de l'organisation ?",
       en: 'Which document formally authorizes the project and gives the project manager authority to use organizational resources?',
@@ -690,7 +690,7 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
   },
   {
     id: 'b02',
-    domain: 'business',
+    domain: 'process',
     question: {
       fr: "Qu'est-ce que la valeur métier (business value) d'un projet ?",
       en: 'What is the business value of a project?',
@@ -712,7 +712,7 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
   },
   {
     id: 'b03',
-    domain: 'business',
+    domain: 'process',
     question: {
       fr: "Le business case du projet n'est plus valide suite à un changement de stratégie de l'entreprise. Que doit faire le chef de projet ?",
       en: 'The project’s business case is no longer valid after a company strategy change. What should the project manager do?',
@@ -734,7 +734,7 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
   },
   {
     id: 'b04',
-    domain: 'business',
+    domain: 'process',
     question: {
       fr: "Quel document décrit COMMENT et QUAND les bénéfices du projet seront obtenus et mesurés ?",
       en: 'Which document describes HOW and WHEN the project’s benefits will be realized and measured?',

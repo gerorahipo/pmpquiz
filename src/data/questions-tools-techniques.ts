@@ -14,7 +14,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
     id: 'xt01',
     domain: 'process',
     difficulty: 'easy',
-    ecoTask: 'process-09',
+    ecoTask: 'process-01',
     question: {
       fr: "Quel objectif de projet respecte le mieux les critères SMART ?",
       en: 'Which project objective best meets the SMART criteria?',
@@ -33,9 +33,9 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
   },
   {
     id: 'xt02',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'easy',
-    ecoTask: 'process-14',
+    ecoTask: 'business-01',
     question: {
       fr: "Une organisation impose un point de décision (porte de phase) à la fin de chaque phase de ses projets. Quel est l'objectif principal de ce point de décision ?",
       en: 'An organization imposes a decision gate (phase gate) at the end of each project phase. What is the main purpose of this gate?',
@@ -56,7 +56,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
     id: 'xt03',
     domain: 'business',
     difficulty: 'medium',
-    ecoTask: 'business-01',
+    ecoTask: 'business-02',
     question: {
       fr: "Un nouveau règlement national sur la protection des données s'applique à un projet en cours et impose des contrôles supplémentaires. Comment le chef de projet doit-il classer cette exigence ?",
       en: 'A new national data-protection regulation applies to an ongoing project and requires extra controls. How should the project manager classify this requirement?',
@@ -75,9 +75,9 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
   },
   {
     id: 'xt04',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'medium',
-    ecoTask: 'process-16',
+    ecoTask: 'people-07',
     question: {
       fr: "Le bureau projets d'une entreprise tient un référentiel de gabarits de planification, de procédures standard, de leçons apprises et de données de projets passés. Comment le chef de projet doit-il considérer ces éléments ?",
       en: 'A company’s project office maintains a repository of planning templates, standard procedures, lessons learned and past project data. How should the project manager treat these items?',
@@ -96,9 +96,9 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
   },
   {
     id: 'xt05',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'easy',
-    ecoTask: 'process-14',
+    ecoTask: 'business-01',
     question: {
       fr: "Une entreprise veut renforcer sa capacité d'exécution des projets : elle crée une entité chargée de définir les méthodes, fournir des modèles, diffuser les bonnes pratiques et accompagner les chefs de projet. Quelle structure répond le mieux à ce besoin ?",
       en: 'A company wants to strengthen its project delivery capability. It creates a unit to define methods, supply templates, share good practices and coach project managers. Which structure fits best?',
@@ -119,7 +119,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
     id: 'xt06',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-13',
+    ecoTask: 'process-01',
     question: {
       fr: "Dans la démarche d'adaptation (tailoring) d'un projet, quelle est la toute première étape ?",
       en: 'In the project tailoring process, what is the very first step?',
@@ -138,9 +138,9 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
   },
   {
     id: 'xt07',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'easy',
-    ecoTask: 'business-02',
+    ecoTask: 'process-03',
     question: {
       fr: "L'analyse bénéfices/coûts d'un projet donne un ratio (BCR) de 0,8. Que signifie ce résultat ?",
       en: 'A project’s benefit-cost analysis gives a ratio (BCR) of 0.8. What does this mean?',
@@ -161,7 +161,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
     id: 'xt08',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-05',
+    ecoTask: 'process-06',
     question: {
       fr: "Un chef de projet prépare l'estimation d'un projet très proche d'un projet livré il y a deux ans. Il veut consulter les durées, coûts et performances réels de ce projet. Quelle source d'information est la plus appropriée ?",
       en: 'A project manager is preparing the estimate for a project very similar to one delivered two years ago. They want the actual durations, costs and performance of that project. Which information source is the most appropriate?',
@@ -182,7 +182,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
     id: 'xt09',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-05',
+    ecoTask: 'process-06',
     question: {
       fr: "Une organisation développe un produit sur une technologie qu'elle n'a jamais utilisée. Il n'existe aucune donnée historique pertinente et l'équipe a peu d'expérience. Le chef de projet doit produire une estimation préliminaire pour une décision d'investissement. Quelle source apportera le plus de valeur ?",
       en: 'An organization is developing a product on a technology it has never used. No relevant historical data exists and the team has little experience. The project manager must produce a preliminary estimate for an investment decision. Which source will add the most value?',
@@ -203,7 +203,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
     id: 'xt10',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-05',
+    ecoTask: 'process-06',
     question: {
       fr: "Le sponsor veut une estimation de coût préliminaire avant la fin de la journée. Un projet quasi identique a été réalisé l'an dernier et ses coûts réels sont disponibles. Quelle technique est la plus appropriée ?",
       en: 'The sponsor wants a preliminary cost estimate by end of day. An almost identical project was done last year and its actual costs are available. Which technique is the most appropriate?',
@@ -224,7 +224,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
     id: 'xt11',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "Une équipe agile doit estimer l'effort de plusieurs fonctionnalités pour le prochain sprint. Les niveaux d'expérience sont très différents et le Scrum Master veut une estimation collaborative sans qu'une personne influence les autres. Quelle technique utiliser ?",
       en: 'An agile team must estimate effort for several features for the next sprint. Experience levels vary widely and the Scrum Master wants a collaborative estimate where no one person sways the others. Which technique should be used?',
@@ -245,7 +245,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
     id: 'xt12',
     domain: 'business',
     difficulty: 'medium',
-    ecoTask: 'business-03',
+    ecoTask: 'business-08',
     question: {
       fr: "Avant d'approuver l'entrée sur un nouveau marché étranger, le sponsor veut comprendre à la fois les forces et faiblesses internes de l'organisation et les facteurs externes qui pourraient influencer le succès. Quelle technique utiliser ?",
       en: 'Before approving entry into a new foreign market, the sponsor wants to understand both the organization’s internal strengths and weaknesses and the external factors that could affect success. Which technique should be used?',
@@ -266,7 +266,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
     id: 'xt13',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-08',
+    ecoTask: 'process-02',
     question: {
       fr: "Lors d'un atelier, l'équipe génère plus de 150 idées sur les causes possibles de retards récurrents. Le chef de projet veut les regrouper en familles logiques pour faciliter l'analyse. Quelle technique doit-il utiliser ?",
       en: 'In a workshop the team generates over 150 ideas about the possible causes of recurring delays. The project manager wants to group them into logical families to ease analysis. Which technique should be used?',
@@ -287,7 +287,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
     id: 'xt14',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-08',
+    ecoTask: 'process-02',
     question: {
       fr: "Une organisation veut visualiser clairement comment ses exigences réglementaires, les livrables du projet et les équipes responsables sont reliés entre eux. Quelle technique doit utiliser le chef de projet ?",
       en: 'An organization wants to clearly visualize how its regulatory requirements, project deliverables and responsible teams relate to one another. Which technique should the project manager use?',
@@ -308,7 +308,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
     id: 'xt15',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-11',
+    ecoTask: 'process-05',
     question: {
       fr: "Trois fournisseurs répondent aux exigences techniques minimales d'un projet critique, mais diffèrent nettement par le coût, le délai de livraison, le risque et le support après déploiement. Quelle technique permet de retenir l'option la plus adaptée ?",
       en: 'Three suppliers meet the minimum technical requirements of a critical project but differ markedly in cost, delivery time, risk and post-deployment support. Which technique identifies the best-fit option?',
@@ -327,9 +327,9 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
   },
   {
     id: 'xt16',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'business-02',
+    ecoTask: 'process-03',
     question: {
       fr: "Un comité doit choisir un projet parmi trois. Projet A : VAN 900 k€, récupération 5 ans, ressources élevées. Projet B : VAN 750 k€, récupération 2 ans, ressources modérées. Projet C : VAN 650 k€, récupération 1 an, ressources faibles. L'organisation a peu de ressources et veut maximiser la valeur tout en limitant son exposition au risque. Quelle doit être la première action du comité ?",
       en: 'A committee must pick one of three projects. A: NPV €900k, payback 5 years, high resources. B: NPV €750k, payback 2 years, moderate resources. C: NPV €650k, payback 1 year, low resources. The organization has limited resources and wants to maximize value while limiting risk exposure. What should the committee do first?',
@@ -348,9 +348,9 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
   },
   {
     id: 'xt17',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'medium',
-    ecoTask: 'process-03',
+    ecoTask: 'business-05',
     question: {
       fr: "Lors d'un atelier de risques, l'équipe identifie plus de 40 risques potentiels. Le sponsor demande de déterminer rapidement ceux qui nécessitent une attention immédiate. Quelle technique utiliser en premier ?",
       en: 'In a risk workshop the team identifies more than 40 potential risks. The sponsor asks which ones need immediate attention. Which technique should be used first?',
@@ -371,7 +371,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
     id: 'xt18',
     domain: 'people',
     difficulty: 'medium',
-    ecoTask: 'people-09',
+    ecoTask: 'people-04',
     question: {
       fr: "Lors d'un atelier agile, l'équipe doit décider si une solution est assez comprise et soutenue pour être mise en œuvre. Le Scrum Master demande à chacun de montrer de 0 à 5 doigts. La plupart affichent 4 ou 5, mais deux personnes montrent 2. Quelle est la meilleure action ?",
       en: 'In an agile workshop the team must decide whether a solution is understood and supported enough to implement. The Scrum Master asks everyone to show 0 to 5 fingers. Most show 4 or 5, but two people show 2. What is the best action?',
@@ -390,9 +390,9 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
   },
   {
     id: 'xt19',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'hard',
-    ecoTask: 'process-10',
+    ecoTask: 'business-03',
     question: {
       fr: "Un programme stratégique de remplacement de systèmes hérités est mené en mode hybride. À six mois, plusieurs parties prenantes demandent de nouvelles fonctionnalités à forte valeur long terme, mais qui menaceraient la date réglementaire de mise en conformité imposée par l'État. Le sponsor trouve ces fonctionnalités attractives, l'équipe conformité exige de tenir l'échéance. Que doit faire le chef de projet ?",
       en: 'A strategic program replacing legacy systems runs in hybrid mode. At six months, several stakeholders ask for new features with strong long-term value that would threaten the government-mandated compliance date. The sponsor likes the features; the compliance team insists on the deadline. What should the project manager do?',
@@ -432,9 +432,9 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
   },
   {
     id: 'xt21',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'business-02',
+    ecoTask: 'process-03',
     question: {
       fr: "Une organisation mène plusieurs projets stratégiques en parallèle. L'un d'eux a la VAN la plus élevée du portefeuille mais requiert les ressources critiques utilisées par trois autres projets en cours. Le comité de portefeuille hésite à le lancer. Que doit recommander le chef de projet ?",
       en: 'An organization runs several strategic projects in parallel. One has the portfolio’s highest NPV but needs critical resources used by three other ongoing projects. The portfolio committee hesitates to launch it. What should the project manager recommend?',
@@ -455,7 +455,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
     id: 'xt22',
     domain: 'people',
     difficulty: 'medium',
-    ecoTask: 'people-01',
+    ecoTask: 'people-02',
     question: {
       fr: "Dans un projet stratégique, deux experts seniors s'opposent régulièrement sur les choix techniques. Les décisions ralentissent et des membres hésitent à participer aux réunions. Le chef de projet constate que chaque expert a des arguments valables et que le désaccord porte sur les priorités plutôt que sur les faits. Que doit-il faire ?",
       en: 'On a strategic project, two senior experts keep clashing over technical choices. Decisions slow down and team members hesitate to speak in meetings. The project manager sees that each expert has valid arguments and the disagreement is about priorities rather than facts. What should they do?',
@@ -464,7 +464,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
       { fr: "Choisir lui-même la solution pour accélérer et éviter de nouvelles discussions", en: "Choose the solution himself to speed up and avoid further discussion" },
       { fr: "Escalader immédiatement au sponsor pour qu'il tranche entre les deux experts", en: "Immediately escalate to the sponsor to settle between the two experts" },
       { fr: "Faire voter l'équipe pour retenir la solution qui obtient le plus de voix", en: "Have the team vote and keep the solution with the most votes" },
-      { fr: "Animer une discussion structurée pour faire émerger les intérêts sous-jacents et rechercher une solution commune", en: 'Facilitate a structured discussion to surface underlying interests and seek a shared solution' },
+      { fr: "Animer une discussion structurée pour faire émerger les intérêts sous-jacents", en: "Facilitate a structured discussion to bring out the underlying interests" },
     ],
     correct: 3,
     explanation: {
@@ -474,9 +474,9 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
   },
   {
     id: 'xt23',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'business-02',
+    ecoTask: 'process-03',
     question: {
       fr: "Le projet X promet un bénéfice estimé de 320 000 € et le projet Y de 470 000 €. L'organisation choisit le projet X. Quel est le coût d'opportunité de cette décision ?",
       en: 'Project X promises an estimated benefit of €320,000 and project Y €470,000. The organization chooses project X. What is the opportunity cost of this decision?',
@@ -495,9 +495,9 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
   },
   {
     id: 'xt24',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'business-02',
+    ecoTask: 'process-03',
     question: {
       fr: "Trois projets sont candidats : A (VAN 400 k€), B (VAN 520 k€) et C (VAN 610 k€). Les ressources ne permettent d'en mener qu'un seul et le comité retient A pour des raisons stratégiques. Quel est le coût d'opportunité ?",
       en: 'Three projects are candidates: A (NPV €400k), B (NPV €520k) and C (NPV €610k). Resources allow only one, and the committee picks A for strategic reasons. What is the opportunity cost?',
@@ -516,9 +516,9 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
   },
   {
     id: 'xt25',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'business-02',
+    ecoTask: 'process-03',
     question: {
       fr: "Une équipe met en service un nouvel outil de gestion des commandes. Il fonctionne correctement et les employés traitent désormais les commandes deux fois plus vite. Quel élément représente le résultat (outcome) obtenu ?",
       en: 'A team puts a new order-management tool into service. It works correctly and employees now process orders twice as fast. Which element is the outcome achieved?',
@@ -539,7 +539,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
     id: 'xt26',
     domain: 'process',
     difficulty: 'easy',
-    ecoTask: 'process-13',
+    ecoTask: 'process-01',
     question: {
       fr: "Une équipe construit un produit dont les exigences sont stables et connues depuis le début, et où les changements seraient coûteux. Quelle approche est la plus appropriée ?",
       en: 'A team is building a product whose requirements are stable and known from the start, and where changes would be costly. Which approach is the most appropriate?',
@@ -560,7 +560,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
     id: 'xt27',
     domain: 'process',
     difficulty: 'easy',
-    ecoTask: 'process-13',
+    ecoTask: 'process-01',
     question: {
       fr: "Laquelle de ces caractéristiques est typiquement associée à une approche prédictive plutôt qu'adaptative ?",
       en: 'Which of these characteristics is typically associated with a predictive rather than an adaptive approach?',
@@ -581,7 +581,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
     id: 'xt28',
     domain: 'people',
     difficulty: 'easy',
-    ecoTask: 'people-09',
+    ecoTask: 'people-04',
     question: {
       fr: "Des développeurs et des représentants métier travaillent sur un nouveau produit. Pour mieux comprendre les besoins, l'organisation veut appliquer un principe du Manifeste Agile. Quelle pratique est la plus alignée ?",
       en: 'Developers and business representatives are working on a new product. To better understand needs, the organization wants to apply a principle of the Agile Manifesto. Which practice is most aligned?',
@@ -600,9 +600,9 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
   },
   {
     id: 'xt29',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'easy',
-    ecoTask: 'business-02',
+    ecoTask: 'process-03',
     question: {
       fr: "Deux projets sont comparés uniquement sur leur VAN : le projet A a une VAN de 210 000 € et le projet B de 165 000 €. Selon le principe de la VAN, lequel retenir ?",
       en: 'Two projects are compared on NPV alone: project A has an NPV of €210,000 and project B €165,000. According to the NPV principle, which should be selected?',
@@ -621,18 +621,18 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
   },
   {
     id: 'xt30',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'easy',
-    ecoTask: 'business-02',
+    ecoTask: 'process-03',
     question: {
       fr: "Deux projets sont évalués selon leur délai de récupération : le projet A récupère l'investissement en 3 ans, le projet B en 5 ans. Sur ce seul critère, lequel est généralement préféré ?",
       en: 'Two projects are evaluated on payback period: project A recovers the investment in 3 years, project B in 5 years. On this criterion alone, which is generally preferred?',
     },
     options: [
-      { fr: "Le projet B, car il génère des revenus sur une plus longue période", en: "Project B, because it generates revenue over a longer period" },
-      { fr: "Impossible à déterminer sans connaître la VAN de chaque projet", en: "Impossible to determine without knowing each project’s NPV" },
-      { fr: "Le projet A, car il récupère l'investissement plus vite et limite l'exposition financière", en: 'Project A, because it recovers the investment faster and limits financial exposure' },
-      { fr: "Les deux sont équivalents puisqu'ils récupèrent finalement la mise", en: "Both are equivalent since they eventually recover the outlay" },
+      { fr: "Le projet B, car il génère des revenus sur une période plus longue après l'investissement", en: "Project B, because it generates revenue over a longer period after the investment" },
+      { fr: "Impossible à déterminer sans connaître la VAN de chacun des deux projets comparés", en: "Impossible to determine without knowing the NPV of each of the two projects compared" },
+      { fr: "Le projet A, car il récupère l'investissement plus vite et limite l'exposition financière", en: "Project A, as it recovers the investment faster and limits financial exposure" },
+      { fr: "Les deux sont équivalents, puisqu'ils finissent par récupérer la mise initiale", en: "Both are equivalent, since they both eventually recover the initial outlay" },
     ],
     correct: 2,
     explanation: {
@@ -644,7 +644,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
     id: 'xt31',
     domain: 'process',
     difficulty: 'easy',
-    ecoTask: 'process-08',
+    ecoTask: 'process-02',
     question: {
       fr: "Dans un canevas de projet (project canvas), quelle section permet d'identifier explicitement les activités ou livrables exclus du projet ?",
       en: 'In a project canvas, which section explicitly identifies the activities or deliverables excluded from the project?',
@@ -665,7 +665,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
     id: 'xt32',
     domain: 'process',
     difficulty: 'easy',
-    ecoTask: 'process-13',
+    ecoTask: 'process-01',
     question: {
       fr: "Comment définit-on l'adaptation (tailoring) en gestion de projet ?",
       en: 'How is tailoring defined in project management?',

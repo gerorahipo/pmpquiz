@@ -3,156 +3,124 @@
     "id": "people-01",
     "domain": "people",
     "label": {
-      "fr": "Gérer les conflits",
-      "en": "Manage conflict"
+      "fr": "Développer une vision commune",
+      "en": "Develop a common vision"
     }
   },
   {
     "id": "people-02",
     "domain": "people",
     "label": {
-      "fr": "Diriger une équipe",
-      "en": "Lead a team"
+      "fr": "Gérer les conflits",
+      "en": "Manage conflict"
     }
   },
   {
     "id": "people-03",
     "domain": "people",
     "label": {
-      "fr": "Soutenir la performance de l'équipe",
-      "en": "Support team performance"
+      "fr": "Diriger l'équipe de projet",
+      "en": "Lead the project team"
     }
   },
   {
     "id": "people-04",
     "domain": "people",
     "label": {
-      "fr": "Responsabiliser l'équipe et les parties prenantes",
-      "en": "Empower team members and stakeholders"
+      "fr": "Impliquer les parties prenantes",
+      "en": "Engage stakeholders"
     }
   },
   {
     "id": "people-05",
     "domain": "people",
     "label": {
-      "fr": "Assurer la formation adéquate des membres et parties prenantes",
-      "en": "Ensure team members/stakeholders are adequately trained"
+      "fr": "Aligner les attentes des parties prenantes",
+      "en": "Align stakeholder expectations"
     }
   },
   {
     "id": "people-06",
     "domain": "people",
     "label": {
-      "fr": "Constituer une équipe",
-      "en": "Build a team"
+      "fr": "Gérer les attentes des parties prenantes",
+      "en": "Manage stakeholder expectations"
     }
   },
   {
     "id": "people-07",
     "domain": "people",
     "label": {
-      "fr": "Lever les obstacles et blocages",
-      "en": "Address and remove impediments, obstacles and blockers"
+      "fr": "Assurer le transfert des connaissances",
+      "en": "Ensure knowledge transfer"
     }
   },
   {
     "id": "people-08",
     "domain": "people",
     "label": {
-      "fr": "Négocier les accords projet",
-      "en": "Negotiate project agreements"
-    }
-  },
-  {
-    "id": "people-09",
-    "domain": "people",
-    "label": {
-      "fr": "Collaborer avec les parties prenantes",
-      "en": "Collaborate with stakeholders"
-    }
-  },
-  {
-    "id": "people-10",
-    "domain": "people",
-    "label": {
-      "fr": "Construire une compréhension partagée",
-      "en": "Build shared understanding"
-    }
-  },
-  {
-    "id": "people-11",
-    "domain": "people",
-    "label": {
-      "fr": "Engager et soutenir les équipes virtuelles",
-      "en": "Engage and support virtual teams"
-    }
-  },
-  {
-    "id": "people-12",
-    "domain": "people",
-    "label": {
-      "fr": "Définir les règles de fonctionnement de l'équipe",
-      "en": "Define team ground rules"
-    }
-  },
-  {
-    "id": "people-13",
-    "domain": "people",
-    "label": {
-      "fr": "Mentorer les parties prenantes concernées",
-      "en": "Mentor relevant stakeholders"
-    }
-  },
-  {
-    "id": "people-14",
-    "domain": "people",
-    "label": {
-      "fr": "Favoriser la performance par l'intelligence émotionnelle",
-      "en": "Promote team performance through the application of emotional intelligence"
+      "fr": "Planifier et gérer la communication",
+      "en": "Plan and manage communication"
     }
   },
   {
     "id": "process-01",
     "domain": "process",
     "label": {
-      "fr": "Exécuter le projet avec un sentiment d’urgence",
-      "en": "Execute project with urgency"
+      "fr": "Développer un plan de management du projet intégré et planifier la livraison",
+      "en": "Develop an integrated project management plan and plan delivery"
     }
   },
   {
     "id": "process-02",
     "domain": "process",
     "label": {
-      "fr": "Gérer les communications",
-      "en": "Manage communications"
+      "fr": "Développer et gérer le périmètre du projet",
+      "en": "Develop and manage project scope"
     }
   },
   {
     "id": "process-03",
     "domain": "process",
     "label": {
-      "fr": "Évaluer et gérer les risques",
-      "en": "Assess and manage risks"
+      "fr": "Garantir une livraison axée sur la valeur",
+      "en": "Ensure value-driven delivery"
     }
   },
   {
     "id": "process-04",
     "domain": "process",
     "label": {
-      "fr": "Engager les parties prenantes",
-      "en": "Engage stakeholders"
+      "fr": "Planifier et gérer les ressources",
+      "en": "Plan and manage resources"
     }
   },
   {
     "id": "process-05",
     "domain": "process",
     "label": {
-      "fr": "Planifier et gérer le budget et les ressources",
-      "en": "Plan and manage budget and resources"
+      "fr": "Planifier et gérer les approvisionnements",
+      "en": "Plan and manage procurement"
     }
   },
   {
     "id": "process-06",
+    "domain": "process",
+    "label": {
+      "fr": "Planifier et gérer les finances",
+      "en": "Plan and manage finances"
+    }
+  },
+  {
+    "id": "process-07",
+    "domain": "process",
+    "label": {
+      "fr": "Planifier et optimiser la qualité des produits/livrables",
+      "en": "Plan and optimize quality of products/deliverables"
+    }
+  },
+  {
+    "id": "process-08",
     "domain": "process",
     "label": {
       "fr": "Planifier et gérer l'échéancier",
@@ -160,95 +128,31 @@
     }
   },
   {
-    "id": "process-07",
-    "domain": "process",
-    "label": {
-      "fr": "Planifier et gérer la qualité des livrables",
-      "en": "Plan and manage quality of products/deliverables"
-    }
-  },
-  {
-    "id": "process-08",
-    "domain": "process",
-    "label": {
-      "fr": "Planifier et gérer le périmètre",
-      "en": "Plan and manage scope"
-    }
-  },
-  {
     "id": "process-09",
     "domain": "process",
     "label": {
-      "fr": "Intégrer les activités de planification du projet",
-      "en": "Integrate project planning activities"
+      "fr": "Évaluer l'état du projet",
+      "en": "Evaluate project status"
     }
   },
   {
     "id": "process-10",
     "domain": "process",
     "label": {
-      "fr": "Gérer les changements du projet",
-      "en": "Manage project changes"
-    }
-  },
-  {
-    "id": "process-11",
-    "domain": "process",
-    "label": {
-      "fr": "Planifier et gérer les achats",
-      "en": "Plan and manage procurement"
-    }
-  },
-  {
-    "id": "process-12",
-    "domain": "process",
-    "label": {
-      "fr": "Gérer les artefacts du projet",
-      "en": "Manage project artifacts"
-    }
-  },
-  {
-    "id": "process-13",
-    "domain": "process",
-    "label": {
-      "fr": "Déterminer la méthodologie / les pratiques appropriées",
-      "en": "Determine appropriate project methodology/methods and practices"
-    }
-  },
-  {
-    "id": "process-14",
-    "domain": "process",
-    "label": {
-      "fr": "Établir la structure de gouvernance du projet",
-      "en": "Establish project governance structure"
-    }
-  },
-  {
-    "id": "process-15",
-    "domain": "process",
-    "label": {
-      "fr": "Gérer les problèmes du projet",
-      "en": "Manage project issues"
-    }
-  },
-  {
-    "id": "process-16",
-    "domain": "process",
-    "label": {
-      "fr": "Assurer le transfert de connaissances pour la continuité du projet",
-      "en": "Ensure knowledge transfer for project continuity"
-    }
-  },
-  {
-    "id": "process-17",
-    "domain": "process",
-    "label": {
-      "fr": "Planifier et gérer la clôture du projet ou de la phase",
-      "en": "Plan and manage project/phase closure"
+      "fr": "Gérer la clôture du projet",
+      "en": "Manage project closure"
     }
   },
   {
     "id": "business-01",
+    "domain": "business",
+    "label": {
+      "fr": "Définir et établir la gouvernance du projet",
+      "en": "Define and establish project governance"
+    }
+  },
+  {
+    "id": "business-02",
     "domain": "business",
     "label": {
       "fr": "Planifier et gérer la conformité du projet",
@@ -256,27 +160,51 @@
     }
   },
   {
-    "id": "business-02",
-    "domain": "business",
-    "label": {
-      "fr": "Évaluer et livrer les bénéfices et la valeur du projet",
-      "en": "Evaluate and deliver project benefits and value"
-    }
-  },
-  {
     "id": "business-03",
     "domain": "business",
     "label": {
-      "fr": "Évaluer et traiter l'impact des changements de l'environnement d'affaires externe",
-      "en": "Evaluate and address external business environment changes for impact on scope"
+      "fr": "Gérer et maîtriser les changements",
+      "en": "Manage and control changes"
     }
   },
   {
     "id": "business-04",
     "domain": "business",
     "label": {
+      "fr": "Éliminer les obstacles et gérer les points à traiter",
+      "en": "Remove impediments and manage issues"
+    }
+  },
+  {
+    "id": "business-05",
+    "domain": "business",
+    "label": {
+      "fr": "Planifier et gérer les risques",
+      "en": "Plan and manage risk"
+    }
+  },
+  {
+    "id": "business-06",
+    "domain": "business",
+    "label": {
+      "fr": "Amélioration continue",
+      "en": "Continuous improvement"
+    }
+  },
+  {
+    "id": "business-07",
+    "domain": "business",
+    "label": {
       "fr": "Soutenir le changement organisationnel",
       "en": "Support organizational change"
+    }
+  },
+  {
+    "id": "business-08",
+    "domain": "business",
+    "label": {
+      "fr": "Évaluer les changements dans l'environnement commercial externe",
+      "en": "Evaluate external business environment changes"
     }
   }
 ]

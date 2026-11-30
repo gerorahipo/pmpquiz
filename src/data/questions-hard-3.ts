@@ -44,7 +44,7 @@ export const HARD_QUESTIONS_3: Question[] = [
   },
   {
     id: 'hq33',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'hard',
     question: {
       fr: "Une crise médiatique touche votre projet : un défaut produit est relayé sur les réseaux sociaux. Le plan de communication prévoit un reporting mensuel aux parties prenantes. Que faites-vous ?",
@@ -136,7 +136,7 @@ export const HARD_QUESTIONS_3: Question[] = [
   },
   {
     id: 'hq37',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'hard',
     question: {
       fr: "L'équipe A (interne) attend une API de l'équipe B (autre département, hors de votre autorité) dans 3 semaines. B vient de perdre deux développeurs. Votre jalon en dépend. Quelle est la MEILLEURE combinaison d'actions ?",
@@ -159,7 +159,7 @@ export const HARD_QUESTIONS_3: Question[] = [
   },
   {
     id: 'hq38',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'hard',
     question: {
       fr: "On vous demande de reprendre les « leçons apprises » d'un projet similaire. Vous découvrez qu'elles se réduisent à un fichier rempli le dernier jour, générique et sans contexte. Pour VOTRE projet, que mettez-vous en place ?",
@@ -251,7 +251,7 @@ export const HARD_QUESTIONS_3: Question[] = [
   },
   {
     id: 'hq42',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'hard',
     question: {
       fr: "Le client exige d'assister aux daily meetings de l'équipe « pour la transparence ». Depuis sa venue, l'équipe ne mentionne plus aucun problème. Que proposez-vous ?",
@@ -343,7 +343,7 @@ export const HARD_QUESTIONS_3: Question[] = [
   },
   {
     id: 'hq46',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'hard',
     question: {
       fr: "Vous découvrez qu'un jalon contractuel de votre fournisseur a été validé par un membre de votre équipe alors que les critères n'étaient pas remplis, « pour ne pas bloquer sa facturation ». Que faites-vous ?",
@@ -489,8 +489,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "Un risque de financement critique : compresser le chemin du jalon, dialoguer avec le financeur, prévoir la trésorerie",
-        en: "A critical funding risk: compress the milestone path, talk to the funder, plan cash",
+        fr: "Un risque de financement critique : compresser le chemin du jalon et dialoguer avec le financeur",
+        en: "A critical funding risk: compress the milestone path and talk to the funder",
       },
       { fr: "Attendre le jalon puis négocier avec le financeur si la condition n'est pas remplie", en: "Wait for the milestone, then negotiate with the funder if the condition is not met" },
       { fr: "Déclarer le jalon atteint sur la base du travail prévu pour déclencher la tranche", en: "Declare the milestone achieved based on planned work to trigger the tranche" },
@@ -527,7 +527,7 @@ export const HARD_QUESTIONS_3: Question[] = [
   },
   {
     id: 'hq54',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'hard',
     question: {
       fr: "Votre plan de bascule prévoit un gel des changements (freeze) de 2 semaines avant la mise en production. Le marketing exige une « micro-modification » du texte d'accueil pendant le gel. Que faites-vous ?",
@@ -619,7 +619,7 @@ export const HARD_QUESTIONS_3: Question[] = [
   },
   {
     id: 'hq58',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'hard',
     question: {
       fr: "Un test de charge tardif révèle que l'architecture ne tiendra pas le volume cible. Le correctif estimé : 2 mois. La date de lancement, annoncée publiquement, est dans 6 semaines. Quelles options présentez-vous à la gouvernance ?",
@@ -642,7 +642,7 @@ export const HARD_QUESTIONS_3: Question[] = [
   },
   {
     id: 'hq59',
-    domain: 'process',
+    domain: 'business',
     difficulty: 'hard',
     question: {
       fr: "Le projet précédent a échoué avec la même équipe et le même périmètre. Votre analyse montre : estimations imposées d'en haut, risques identifiés mais jamais traités, reporting embelli. Par quoi commencez-vous VOTRE gouvernance ?",
@@ -711,7 +711,7 @@ export const HARD_QUESTIONS_3: Question[] = [
   },
   {
     id: 'hq62',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'hard',
     question: {
       fr: "Votre successeur reprend le projet à mi-parcours. Vous avez une semaine de tuilage. Que priorisez-vous dans le transfert ?",
@@ -736,7 +736,7 @@ export const HARD_QUESTIONS_3: Question[] = [
   // ─────────────── BUSINESS hb01–hb08 ───────────────
   {
     id: 'hb01',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'hard',
     question: {
       fr: "Deux projets en compétition pour le budget : P1 (VAN 800 k€, payback 4 ans) ; P2 (VAN 500 k€, payback 18 mois). L'entreprise traverse une crise de trésorerie. Que recommandez-vous et pourquoi ?",
@@ -759,7 +759,7 @@ export const HARD_QUESTIONS_3: Question[] = [
   },
   {
     id: 'hb02',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'hard',
     question: {
       fr: "Votre projet a déjà consommé 2 M€ sur 3. Une analyse récente montre que les bénéfices attendus ont fondu de 70 % (marché retourné). Le sponsor veut continuer « pour ne pas perdre les 2 M€ investis ». Que lui opposez-vous ?",
@@ -805,7 +805,7 @@ export const HARD_QUESTIONS_3: Question[] = [
   },
   {
     id: 'hb04',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'hard',
     question: {
       fr: "Six mois après la livraison de votre projet, le sponsor rapporte que les bénéfices mesurés atteignent 30 % de la cible : les utilisateurs ont massivement conservé l'ancien processus « en parallèle ». Quelle leçon systémique en tirez-vous pour les projets futurs ?",
@@ -897,7 +897,7 @@ export const HARD_QUESTIONS_3: Question[] = [
   },
   {
     id: 'hb08',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'hard',
     question: {
       fr: "Votre PMO calcule que votre projet affiche un ROI de 22 %, mais vous découvrez que le calcul omet les coûts de formation et de maintenance des 3 premières années (qui ramèneraient le ROI à 9 %, sous le seuil de 12 % du portefeuille). Le projet est déjà approuvé. Que faites-vous ?",

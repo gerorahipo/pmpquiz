@@ -11,7 +11,7 @@ import type { Question } from '../types'
 export const PMPDORE_QUESTIONS: Question[] = [
   {
     id: "pd001",
-    domain: "process",
+    domain: 'business',
     difficulty: "medium",
     question: {
       fr: "Chez PMP doré, une entreprise spécialisée dans l’organisation d’événements, l’équipe prépare son événement annuel destiné aux bénéficiaires d’un fonds de retraite. Depuis trois ans, l’organisation utilise des approches Agile pour planifier et exécuter cet événement. Pendant la phase d’initialisation du projet, le chef de projet analyse les risques potentiels et les opportunités d’amélioration. Afin d’alimenter le registre des risques, il décide d’exploiter les enseignements tirés des éditions précédentes de l’événement. Quel document devrait être utilisé en priorité pour construire ce registre des risques ?",
@@ -43,7 +43,7 @@ export const PMPDORE_QUESTIONS: Question[] = [
   },
   {
     id: "pd002",
-    domain: "people",
+    domain: 'people',
     difficulty: "medium",
     question: {
       fr: "Chez PMP doré, un nouveau membre rejoint l’équipe projet. Le chef de projet constate que sa période d’intégration et de formation prend plus de temps que prévu, ce qui commence à affecter la performance globale du projet. Quelle action le chef de projet doit-il entreprendre en priorité pour améliorer la situation ?",
@@ -75,7 +75,7 @@ export const PMPDORE_QUESTIONS: Question[] = [
   },
   {
     id: "pd003",
-    domain: "process",
+    domain: 'business',
     difficulty: "medium",
     question: {
       fr: "Pendant la phase d’exécution d’un projet informatique de santé au sein de PMP doré, les parties prenantes ont formulé une demande de changement concernant les exigences des utilisateurs. Il ne reste aucun budget disponible pour couvrir cette demande de changement. Que doit faire le chef de projet ensuite ?",
@@ -107,7 +107,7 @@ export const PMPDORE_QUESTIONS: Question[] = [
   },
   {
     id: "pd020",
-    domain: "process",
+    domain: 'business',
     difficulty: "medium",
     question: {
       fr: "Chez PMP doré, lors d'un projet d'intégration d'un outil CRM, une partie prenante influente demande des fonctionnalités hors périmètre directement à l'équipe. Que doit faire le leader technique ?",
@@ -139,7 +139,7 @@ export const PMPDORE_QUESTIONS: Question[] = [
   },
   {
     id: "pd010",
-    domain: "people",
+    domain: 'people',
     difficulty: "medium",
     question: {
       fr: "Chez PMP doré, le client d'un projet de déploiement cloud valide tous les livrables mais refuse de signer le procès-verbal de réception officielle. Quelle est la meilleure action du chef de projet ?",
@@ -171,7 +171,7 @@ export const PMPDORE_QUESTIONS: Question[] = [
   },
   {
     id: "pd011",
-    domain: "process",
+    domain: 'business',
     difficulty: "medium",
     question: {
       fr: "Chez PMP doré, l'équipe d'un projet de développement d'une application mobile de paiement souhaite optimiser le processus de déploiement. Quel outil d'amélioration continue le Scrum Master doit-il suggérer ?",

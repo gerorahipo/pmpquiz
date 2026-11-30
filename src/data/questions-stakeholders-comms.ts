@@ -10,9 +10,9 @@ export const STAKEHOLDERS_COMMS_QUESTIONS: Question[] = [
   // ─────────────────────────── EASY ───────────────────────────
   {
     id: 'xc01',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'easy',
-    ecoTask: 'process-04',
+    ecoTask: 'people-04',
     question: {
       fr: "Quelles trois dimensions le cube des parties prenantes utilise-t-il pour cartographier une partie prenante ?",
       en: 'Which three dimensions does the stakeholder cube use to map a stakeholder?',
@@ -31,9 +31,9 @@ export const STAKEHOLDERS_COMMS_QUESTIONS: Question[] = [
   },
   {
     id: 'xc02',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'easy',
-    ecoTask: 'process-04',
+    ecoTask: 'people-04',
     question: {
       fr: "Dans la matrice d'évaluation de l'engagement, quelle est la différence entre une partie prenante « non informée » et une partie prenante « neutre » ?",
       en: 'In the stakeholder engagement assessment matrix, what is the difference between an “unaware” and a “neutral” stakeholder?',
@@ -52,9 +52,9 @@ export const STAKEHOLDERS_COMMS_QUESTIONS: Question[] = [
   },
   {
     id: 'xc03',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'easy',
-    ecoTask: 'process-02',
+    ecoTask: 'people-08',
     question: {
       fr: "Combien de canaux de communication existent entre 10 parties prenantes, selon la formule n(n-1)/2 ?",
       en: 'How many communication channels exist among 10 stakeholders, using the n(n-1)/2 formula?',
@@ -73,9 +73,9 @@ export const STAKEHOLDERS_COMMS_QUESTIONS: Question[] = [
   },
   {
     id: 'xc04',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'easy',
-    ecoTask: 'process-02',
+    ecoTask: 'people-08',
     question: {
       fr: "Un contrat signé avec un fournisseur est un exemple de quelle combinaison méthode/forme de communication ?",
       en: 'A signed contract with a vendor is an example of which method/form communication combination?',
@@ -96,9 +96,9 @@ export const STAKEHOLDERS_COMMS_QUESTIONS: Question[] = [
   // ─────────────────────────── MEDIUM ───────────────────────────
   {
     id: 'xc05',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'medium',
-    ecoTask: 'process-04',
+    ecoTask: 'people-04',
     question: {
       fr: "Un autre chef de projet, gérant un projet parallèle, revendique la même ressource clé que vous pour le mois prochain. Selon le modèle des directions d'influence, de quelle direction s'agit-il ?",
       en: 'Another project manager, running a parallel project, claims the same key resource as you for next month. According to the influence-direction model, which direction is this?',
@@ -117,9 +117,9 @@ export const STAKEHOLDERS_COMMS_QUESTIONS: Question[] = [
   },
   {
     id: 'xc06',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'medium',
-    ecoTask: 'process-04',
+    ecoTask: 'people-04',
     question: {
       fr: "Une partie prenante est classée « leader » dans la matrice d'évaluation de l'engagement : elle défend activement le projet auprès d'autres cadres. Quel est l'objectif du chef de projet à son égard ?",
       en: 'A stakeholder is classified as “leading” in the engagement assessment matrix: they actively champion the project to other executives. What is the PM’s goal toward them?',
@@ -138,9 +138,9 @@ export const STAKEHOLDERS_COMMS_QUESTIONS: Question[] = [
   },
   {
     id: 'xc07',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'medium',
-    ecoTask: 'process-02',
+    ecoTask: 'people-08',
     question: {
       fr: "Une équipe passe de 8 à 15 personnes en cours de projet. Que devient le nombre de canaux de communication, et quelle est la réponse appropriée du chef de projet ?",
       en: 'A team grows from 8 to 15 people during the project. What happens to the number of communication channels, and what is the PM’s appropriate response?',
@@ -159,9 +159,9 @@ export const STAKEHOLDERS_COMMS_QUESTIONS: Question[] = [
   },
   {
     id: 'xc08',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'business-02',
+    ecoTask: 'process-03',
     question: {
       fr: "Après une démonstration de sprint, le CSAT recueilli auprès des utilisateurs est excellent. Pourtant, le NPS trimestriel mesuré auprès des sponsors est en baisse constante depuis deux trimestres. Comment interpréter cette situation ?",
       en: 'After a sprint demo, the CSAT collected from users is excellent. Yet the quarterly NPS measured among sponsors has been steadily declining for two quarters. How should this be interpreted?',
@@ -182,9 +182,9 @@ export const STAKEHOLDERS_COMMS_QUESTIONS: Question[] = [
   // ─────────────────────────── HARD ───────────────────────────
   {
     id: 'xc09',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'hard',
-    ecoTask: 'business-02',
+    ecoTask: 'process-03',
     question: {
       fr: "Le processus d'approbation des livrables exige de multiples allers-retours et validations. Chaque livrable individuel obtient pourtant un bon CSAT. Que révèle un CES (Customer Effort Score) élevé dans ce contexte, et quelle est la MEILLEURE action ?",
       en: 'The deliverable approval process requires multiple back-and-forths and sign-offs. Yet each individual deliverable gets a good CSAT. What does a high CES (Customer Effort Score) reveal here, and what is the BEST action?',
@@ -203,9 +203,9 @@ export const STAKEHOLDERS_COMMS_QUESTIONS: Question[] = [
   },
   {
     id: 'xc10',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'hard',
-    ecoTask: 'process-04',
+    ecoTask: 'people-04',
     question: {
       fr: "Deux parties prenantes sont toutes deux classées « résistantes ». L'une bloque activement des décisions en comité, l'autre exprime des préoccupations en privé mais ne bloque rien publiquement. Quelle est la MEILLEURE lecture de la situation ?",
       en: 'Two stakeholders are both classified as “resistant”. One actively blocks decisions in committee, the other privately voices concerns but blocks nothing publicly. What is the BEST reading of the situation?',
@@ -226,9 +226,9 @@ export const STAKEHOLDERS_COMMS_QUESTIONS: Question[] = [
   // ─────────────────────── MULTI-RÉPONSES ───────────────────────
   {
     id: 'xc11',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'medium',
-    ecoTask: 'process-04',
+    ecoTask: 'people-04',
     question: {
       fr: "Sélectionnez les DEUX affirmations exactes concernant les cinq niveaux de la matrice d'évaluation de l'engagement.",
       en: 'Select the TWO accurate statements about the five levels of the engagement assessment matrix.',
@@ -248,9 +248,9 @@ export const STAKEHOLDERS_COMMS_QUESTIONS: Question[] = [
   },
   {
     id: 'xc12',
-    domain: 'process',
+    domain: 'people',
     difficulty: 'hard',
-    ecoTask: 'process-02',
+    ecoTask: 'people-08',
     question: {
       fr: "Sélectionnez les DEUX combinaisons méthode/forme correctement associées à leur exemple.",
       en: 'Select the TWO method/form combinations correctly matched to their example.',

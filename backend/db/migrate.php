@@ -27,6 +27,9 @@ ensureColumn($pdo, 'questions', 'correct_multiple', 'JSON NULL');
 ensureColumn($pdo, 'question_options', 'note_fr', 'TEXT NULL');
 ensureColumn($pdo, 'question_options', 'note_en', 'TEXT NULL');
 
+echo "→ Migrating legacy per-task stats (ECO 2021 → ECO 2026)…\n";
+remapLegacyTaskStats($pdo);
+
 echo "→ Seeding content…\n";
 seedContent($pdo, __DIR__ . '/seed');
 
@@ -170,4 +173,53 @@ function loadJson(string $file): array
         throw new RuntimeException("Invalid JSON in $file");
     }
     return $data;
+}
+
+/**
+ * The ECO moved from 35 tasks (2021) to 26 (July 2026). User accuracy per ECO task
+ * (task_stats) is cumulative, so on a database that still holds the 2021 task ids we fold
+ * the old rows into the closest 2026 task instead of discarding user progress. Detected by
+ * the presence of the retired id 'people-14'; idempotent (no-op afterwards).
+ */
+function remapLegacyTaskStats(PDO $pdo): void
+{
+    $legacy = $pdo->query("SELECT COUNT(*) FROM eco_tasks WHERE id = 'people-14'")->fetchColumn();
+    if ((int) $legacy === 0) {
+        echo "  nothing to migrate\n";
+        return;
+    }
+    $map = [
+        'people-01' => 'people-02', 'people-02' => 'people-03', 'people-03' => 'people-03', 'people-04' => 'people-03',
+        'people-05' => 'people-07', 'people-06' => 'people-03', 'people-07' => 'business-04', 'people-08' => 'people-05',
+        'people-09' => 'people-04', 'people-10' => 'people-01', 'people-11' => 'people-03', 'people-12' => 'people-02',
+        'people-13' => 'people-05', 'people-14' => 'people-03',
+        'process-01' => 'process-09', 'process-02' => 'people-08', 'process-03' => 'business-05', 'process-04' => 'people-04',
+        'process-05' => 'process-06', 'process-06' => 'process-08', 'process-07' => 'process-07', 'process-08' => 'process-02',
+        'process-09' => 'process-01', 'process-10' => 'business-03', 'process-11' => 'process-05', 'process-12' => 'process-09',
+        'process-13' => 'process-01', 'process-14' => 'business-01', 'process-15' => 'business-04', 'process-16' => 'people-07',
+        'process-17' => 'process-10',
+        'business-01' => 'business-02', 'business-02' => 'process-03', 'business-03' => 'business-08', 'business-04' => 'business-07',
+    ];
+    $rows = $pdo->query('SELECT user_id, task_id, correct, total FROM task_stats')->fetchAll(PDO::FETCH_ASSOC);
+    $folded = [];
+    foreach ($rows as $r) {
+        $new = $map[$r['task_id']] ?? null;
+        if ($new === null) {
+            continue;
+        }
+        $key = $r['user_id'] . '|' . $new;
+        $folded[$key] ??= ['user_id' => (int) $r['user_id'], 'task_id' => $new, 'correct' => 0, 'total' => 0];
+        $folded[$key]['correct'] += (int) $r['correct'];
+        $folded[$key]['total'] += (int) $r['total'];
+    }
+    $pdo->exec('SET FOREIGN_KEY_CHECKS = 0');
+    $pdo->beginTransaction();
+    $pdo->exec('DELETE FROM task_stats');
+    $ins = $pdo->prepare('INSERT INTO task_stats (user_id, task_id, correct, total) VALUES (?, ?, ?, ?)');
+    foreach ($folded as $f) {
+        $ins->execute([$f['user_id'], $f['task_id'], $f['correct'], $f['total']]);
+    }
+    $pdo->commit();
+    $pdo->exec('SET FOREIGN_KEY_CHECKS = 1');
+    echo '  folded ' . count($rows) . ' legacy rows into ' . count($folded) . " ECO 2026 rows\n";
 }

@@ -12,7 +12,7 @@ export const ECO2026_ETHICS_QUESTIONS: Question[] = [
     id: 'xl01',
     domain: 'business',
     difficulty: 'easy',
-    ecoTask: 'business-01',
+    ecoTask: 'business-02',
     question: {
       fr: "Depuis la mise à jour de juillet 2026 de l'ECO, quelle est la répartition des 3 domaines de l'examen PMP ?",
       en: 'Since the July 2026 ECO update, what is the PMP exam’s 3-domain split?',
@@ -33,7 +33,7 @@ export const ECO2026_ETHICS_QUESTIONS: Question[] = [
     id: 'xl02',
     domain: 'business',
     difficulty: 'easy',
-    ecoTask: 'business-01',
+    ecoTask: 'business-02',
     question: {
       fr: "Combien de questions comporte l'examen PMP depuis juillet 2026, et combien de temps est alloué ?",
       en: 'How many questions does the PMP exam have since July 2026, and how much time is allotted?',
@@ -54,7 +54,7 @@ export const ECO2026_ETHICS_QUESTIONS: Question[] = [
     id: 'xl03',
     domain: 'business',
     difficulty: 'easy',
-    ecoTask: 'business-01',
+    ecoTask: 'business-02',
     question: {
       fr: 'Combien de tâches ECO au total sont réparties entre les 3 domaines de l’examen (2026) ?',
       en: 'How many total ECO tasks are spread across the exam’s 3 domains (2026)?',
@@ -75,7 +75,7 @@ export const ECO2026_ETHICS_QUESTIONS: Question[] = [
     id: 'xl04',
     domain: 'business',
     difficulty: 'easy',
-    ecoTask: 'business-01',
+    ecoTask: 'business-02',
     question: {
       fr: "Combien de valeurs fondamentales, non négociables, structurent le code d'éthique et de déontologie du PMI ?",
       en: 'How many core, non-negotiable values structure the PMI Code of Ethics and Professional Conduct?',
@@ -98,7 +98,7 @@ export const ECO2026_ETHICS_QUESTIONS: Question[] = [
     id: 'xl05',
     domain: 'business',
     difficulty: 'medium',
-    ecoTask: 'business-01',
+    ecoTask: 'business-02',
     question: {
       fr: 'Quelle part approximative des questions de l’examen PMP 2026 porte sur des approches prédictives, contre adaptatives/agiles ou hybrides ?',
       en: 'Roughly what share of 2026 PMP exam questions involve predictive approaches, versus adaptive/agile or hybrid?',
@@ -119,7 +119,7 @@ export const ECO2026_ETHICS_QUESTIONS: Question[] = [
     id: 'xl06',
     domain: 'business',
     difficulty: 'medium',
-    ecoTask: 'business-01',
+    ecoTask: 'business-02',
     question: {
       fr: "Quels DEUX types de questions sont NOUVEAUX dans l'examen PMP depuis la mise à jour 2026 ?",
       en: 'Which TWO question types are NEW to the PMP exam since the 2026 update?',
@@ -141,7 +141,7 @@ export const ECO2026_ETHICS_QUESTIONS: Question[] = [
     id: 'xl07',
     domain: 'business',
     difficulty: 'medium',
-    ecoTask: 'business-01',
+    ecoTask: 'business-02',
     question: {
       fr: "Un fournisseur potentiel se révèle être dirigé par un proche du chef de projet, juste avant l'attribution d'un contrat. Quelle est la MEILLEURE action ?",
       en: 'A prospective vendor turns out to be run by someone close to the project manager, just before contract award. What is the BEST action?',
@@ -162,7 +162,7 @@ export const ECO2026_ETHICS_QUESTIONS: Question[] = [
     id: 'xl08',
     domain: 'business',
     difficulty: 'medium',
-    ecoTask: 'business-01',
+    ecoTask: 'business-02',
     question: {
       fr: "Un supérieur hiérarchique demande de présenter un statut de projet plus favorable que la réalité pour rassurer un comité de direction. Quelle est la MEILLEURE réponse ?",
       en: 'A superior asks you to present a project status rosier than reality to reassure a steering committee. What is the BEST response?',
@@ -183,7 +183,7 @@ export const ECO2026_ETHICS_QUESTIONS: Question[] = [
     id: 'xl09',
     domain: 'business',
     difficulty: 'medium',
-    ecoTask: 'business-01',
+    ecoTask: 'business-02',
     question: {
       fr: "Vous découvrez qu'un(e) collègue chef(fe) de projet falsifie des données de reporting pour masquer un retard. Quelle est la MEILLEURE action ?",
       en: 'You discover a fellow project manager is falsifying reporting data to hide a delay. What is the BEST action?',
@@ -206,7 +206,7 @@ export const ECO2026_ETHICS_QUESTIONS: Question[] = [
     id: 'xl10',
     domain: 'business',
     difficulty: 'hard',
-    ecoTask: 'business-01',
+    ecoTask: 'business-02',
     question: {
       fr: "Selon la nouvelle structure de l'ECO 2026, à combien de questions correspond environ le domaine « Processus » (41 %) sur un total de 180 ?",
       en: 'Under the new 2026 ECO structure, roughly how many questions does the “Process” domain (41%) represent out of 180 total?',
@@ -227,16 +227,16 @@ export const ECO2026_ETHICS_QUESTIONS: Question[] = [
     id: 'xl11',
     domain: 'business',
     difficulty: 'hard',
-    ecoTask: 'business-01',
+    ecoTask: 'business-02',
     question: {
       fr: "Face à une question d'éthique proposant 4 réponses, quelle technique d'élimination rapide le référentiel PMI recommande-t-il implicitement ?",
       en: 'Facing an ethics question with 4 answer options, what fast elimination technique does the PMI framework implicitly recommend?',
     },
     options: [
-      { fr: "Éliminer ce qui ment, cache ou favorise ; garder ce qui protège et est transparent", en: "Eliminate what lies, hides or favors; keep what protects and is transparent" },
-      { fr: 'Choisir toujours l’option la plus rapide à mettre en œuvre', en: 'Always choose the option that is quickest to implement' },
-      { fr: 'Choisir l’option qui évite tout conflit avec la hiérarchie', en: 'Choose the option that avoids any conflict with leadership' },
-      { fr: 'Choisir l’option la moins coûteuse pour l’organisation', en: 'Choose the option cheapest for the organization' },
+      { fr: "Éliminer ce qui ment, cache ou favorise ; garder ce qui protège et reste transparent", en: "Eliminate what lies, hides or favors; keep what protects and stays transparent" },
+      { fr: "Choisir toujours l'option la plus rapide à mettre en œuvre pour limiter les délais", en: "Always choose the option that is quickest to implement to limit delays" },
+      { fr: "Choisir l'option qui évite tout conflit avec la hiérarchie et préserve les relations", en: "Choose the option that avoids any conflict with the hierarchy and preserves relationships" },
+      { fr: "Choisir l'option la moins coûteuse pour l'organisation, à court comme à long terme", en: "Choose the option that is cheapest for the organization, short term and long term" },
     ],
     correct: 0,
     explanation: {
@@ -248,7 +248,7 @@ export const ECO2026_ETHICS_QUESTIONS: Question[] = [
     id: 'xl12',
     domain: 'business',
     difficulty: 'hard',
-    ecoTask: 'business-01',
+    ecoTask: 'business-02',
     question: {
       fr: "Un(e) candidat(e) mémorise uniquement les anciens chiffres de l'ECO (Personnes 42 %, Processus 50 %, Environnement d'affaires 8 %, 230 minutes) pour réviser. Quel est le risque principal ?",
       en: 'A candidate memorizes only the old ECO figures (People 42%, Process 50%, Business Environment 8%, 230 minutes) to study. What is the main risk?',

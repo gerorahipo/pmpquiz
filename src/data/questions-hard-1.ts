@@ -228,7 +228,7 @@ export const HARD_QUESTIONS_1: Question[] = [
   },
   {
     id: 'hp08',
-    domain: 'people',
+    domain: 'process',
     difficulty: 'hard',
     question: {
       fr: "En négociation avec un client pour un avenant, celui-ci menace de résilier le contrat si vous n'acceptez pas un délai que vos données jugent infaisable. Votre direction veut préserver la relation. Quelle posture adoptez-vous ?",
@@ -1220,7 +1220,7 @@ export const HARD_QUESTIONS_1: Question[] = [
   },
   {
     id: 'hp39',
-    domain: 'people',
+    domain: 'process',
     difficulty: 'hard',
     question: {
       fr: "Vous animez un projet avec 40 % de prestataires d'une ESN dont le contrat arrive à échéance à mi-projet. Leur motivation décline : « On ne sait pas si on sera renouvelés. » Le renouvellement ne dépend pas de vous. Que faites-vous ?",
