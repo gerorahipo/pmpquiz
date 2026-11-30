@@ -25,7 +25,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
     },
     options: [
       { fr: 'La directrice financière', en: 'The finance director' },
-      { fr: 'Le responsable des opérations', en: 'The operations manager' },
+      { fr: "Le responsable des opérations", en: "The operations manager" },
       { fr: 'Le représentant syndical', en: 'The union representative' },
       { fr: 'Le sponsor', en: 'The sponsor' },
     ],
@@ -66,7 +66,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       en: 'The sponsor delegated to an advisor the right to approve routine project decisions. Three times in two months, the sponsor then overturned those approvals, forcing the team to redo work. What should the project manager do?',
     },
     options: [
-      { fr: "Clarifier avec le sponsor, formellement, l'étendue de la délégation (types de décisions, seuils, escalade) et la consigner dans le cadre de gouvernance", en: 'Formally clarify with the sponsor the scope of the delegation (decision types, thresholds, escalation) and record it in the governance framework' },
+      { fr: "Clarifier avec le sponsor l'étendue de la délégation et la consigner dans la gouvernance", en: "Clarify the scope of the delegation with the sponsor and record it in governance" },
       { fr: 'Exiger une validation écrite du sponsor pour chaque décision, quelle que soit son importance', en: 'Require written sponsor approval for every decision, whatever its importance' },
       { fr: 'Soumettre chaque reprise de travail comme une demande de changement facturable au sponsor', en: 'Submit each rework as a chargeable change request to the sponsor' },
       { fr: 'Demander au sponsor de remplacer son conseiller par un représentant plus proche de lui', en: 'Ask the sponsor to replace the advisor with a representative closer to them' },
@@ -89,7 +89,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
     options: [
       { fr: "Demander au chef de service d'imposer l'utilisation de l'outil", en: 'Ask the head of department to mandate use of the tool' },
       { fr: "Ajouter une session de formation obligatoire pour tout le service", en: 'Add a mandatory training session for the whole ward' },
-      { fr: "Rencontrer l'infirmière pour comprendre ses craintes précises, la recenser comme partie prenante clé et l'associer aux ajustements et aux tests", en: 'Meet the nurse to understand her specific concerns, record her as a key stakeholder, and involve her in adjustments and testing' },
+      { fr: "La rencontrer pour comprendre ses craintes, puis l'associer aux ajustements et aux tests", en: "Meet her to understand her concerns, then involve her in adjustments and testing" },
       { fr: "Limiter la diffusion des informations qu'elle reçoit pour réduire la propagation de son discours", en: 'Limit the information she receives to reduce the spread of her views' },
     ],
     correct: 2,
@@ -109,7 +109,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
     },
     options: [
       { fr: 'Réduire unilatéralement le rapport à une seule diapositive de synthèse', en: 'Unilaterally cut the report down to a single summary slide' },
-      { fr: "Échanger avec les dirigeants pour définir leurs besoins (contenu, format, fréquence) et mettre à jour le plan de gestion des communications", en: 'Talk to the executives to define their needs (content, format, frequency) and update the communications management plan' },
+      { fr: "Définir avec les dirigeants leurs besoins (contenu, format, fréquence) et mettre à jour le plan de communication", en: "Define the executives’ needs (content, format, frequency) with them and update the communications plan" },
       { fr: "Envoyer le rapport plus tôt afin qu'ils aient plus de temps pour le lire", en: 'Send the report earlier so they have more time to read it' },
       { fr: 'Présenter oralement le rapport complet au début de chaque réunion', en: 'Present the full report orally at the start of each meeting' },
     ],
@@ -132,7 +132,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       { fr: "Le nombre de livrables produits par l'équipe ce mois-ci", en: 'The number of deliverables the team produced this month' },
       { fr: "Le nombre de courriels envoyés aux parties prenantes", en: 'The number of emails sent to stakeholders' },
       { fr: "Le pourcentage d'avancement du planning", en: 'Schedule percent complete' },
-      { fr: "L'allongement du délai de réponse aux demandes de décision et la baisse de participation des décideurs", en: 'Longer response times to decision requests and lower participation by decision-makers' },
+      { fr: "Les délais de réponse aux décisions et la participation des décideurs", en: "Decision response times and decision-makers’ participation" },
     ],
     correct: 3,
     explanation: {
@@ -151,7 +151,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
     },
     options: [
       { fr: 'Continuer à le tenir satisfait avec les rapports mensuels existants', en: 'Keep him satisfied with the existing monthly reports' },
-      { fr: "Le reclasser en « gérer de près », revoir l'analyse et adapter la stratégie d'engagement en commençant par comprendre ses préoccupations", en: 'Reclassify him as "manage closely", revisit the analysis and adapt the engagement strategy, starting by understanding his concerns' },
+      { fr: "Le reclasser « gérer de près », revoir l'analyse et comprendre d'abord ses préoccupations", en: "Reclassify him as \"manage closely\", revisit the analysis and first understand his concerns" },
       { fr: "Le traiter comme résistant et limiter l'information pour éviter un conflit", en: 'Treat him as resistant and limit information to avoid conflict' },
       { fr: "Rediriger toutes ses demandes vers le sponsor pour préserver le temps de l'équipe", en: 'Redirect all his requests to the sponsor to protect the team’s time' },
     ],
@@ -173,7 +173,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
     options: [
       { fr: "Demander à l'équipe d'ignorer les demandes du directeur", en: 'Tell the team to ignore the director’s requests' },
       { fr: "Laisser le directeur prioriser directement le backlog avec l'équipe", en: 'Let the director prioritize the backlog directly with the team' },
-      { fr: "Demander au sponsor de donner au PO un mandat clair et l'autorité de priorisation, et de convenir comment le directeur contribue (via le PO)", en: 'Ask the sponsor to give the PO a clear mandate and prioritization authority, and agree how the director contributes (through the PO)' },
+      { fr: "Faire donner au PO un mandat clair par le sponsor et cadrer la contribution du directeur via le PO", en: "Have the sponsor give the PO a clear mandate and channel the director’s input through the PO" },
       { fr: 'Ajouter un second product owner issu du métier pour partager les arbitrages', en: 'Add a second business-side product owner to share trade-offs' },
     ],
     correct: 2,
@@ -194,7 +194,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
     options: [
       { fr: 'Communiquer les prix pour garantir une concurrence équitable', en: 'Share the prices to ensure fair competition' },
       { fr: 'Communiquer seulement une fourchette approximative', en: 'Share only an approximate range' },
-      { fr: "Refuser de divulguer ces informations confidentielles, rappeler le processus d'appel d'offres et orienter vers la fonction achats", en: 'Refuse to disclose the confidential information, restate the tender process and refer to procurement' },
+      { fr: "Refuser de divulguer ces informations confidentielles et orienter vers la procédure d'achat", en: "Refuse to disclose the confidential information and refer to the procurement procedure" },
       { fr: 'Ne pas répondre à la demande', en: 'Not respond to the request' },
     ],
     correct: 2,
@@ -237,7 +237,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       { fr: 'Multiplier les visioconférences de suivi', en: 'Hold more follow-up video calls' },
       { fr: "Exiger un rapport quotidien de présence", en: 'Require a daily attendance report' },
       { fr: "Envoyer l'exigence uniquement par courriel (communication push)", en: 'Send the requirement by email only (push communication)' },
-      { fr: "Faire reformuler l'exigence par l'équipe avec ses propres mots et confirmer par écrit (compte rendu, critères d'acceptation)", en: 'Have the team restate the requirement in their own words and confirm in writing (minutes, acceptance criteria)' },
+      { fr: "Faire reformuler l'exigence par l'équipe, puis confirmer par écrit", en: "Have the team restate the requirement, then confirm in writing" },
     ],
     correct: 3,
     explanation: {
@@ -256,7 +256,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
     },
     options: [
       { fr: "Un appel téléphonique au référent de l'organisme, plus rapide", en: 'A phone call to the regulator’s contact, which is faster' },
-      { fr: 'Une notification écrite formelle (push) conforme à l’exigence, avec accusé de réception conservé', en: 'A formal written notice (push) meeting the requirement, with the acknowledgment of receipt kept' },
+      { fr: "Une notification écrite formelle (push), avec accusé de réception conservé", en: "A formal written notice (push), with acknowledgment of receipt kept" },
       { fr: 'La publication de la modification sur le portail du projet (pull)', en: 'Posting the change on the project portal (pull)' },
       { fr: 'Une présentation lors de la prochaine réunion d’avancement', en: 'A presentation at the next progress meeting' },
     ],
@@ -279,7 +279,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       { fr: 'La considérer favorable et attendre que les experts soient libérés', en: 'Treat her as supportive and wait for the experts to be released' },
       { fr: 'La reclasser comme résistante et escalader immédiatement', en: 'Reclassify her as resistant and escalate immediately' },
       { fr: "Demander au sponsor de lui imposer la libération des experts", en: 'Ask the sponsor to force the release of the experts' },
-      { fr: "Clarifier avec elle ses contraintes réelles et convenir d'actions concrètes et datées, en réévaluant son engagement réel (et non déclaré)", en: 'Clarify her real constraints and agree concrete, dated actions, reassessing her actual (not stated) engagement' },
+      { fr: "Clarifier ses contraintes et convenir d'actions concrètes datées, en réévaluant son engagement réel", en: "Clarify her constraints and agree dated, concrete actions, reassessing her actual engagement" },
     ],
     correct: 3,
     explanation: {
@@ -297,7 +297,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       en: 'Two steering-committee members, both decision-makers, disagree on the product direction. The project manager has facilitated two working sessions with impact analyses, without convergence. The decision belongs to the committee and drives the critical path in three weeks. What should the project manager do?',
     },
     options: [
-      { fr: "Escalader au sponsor selon le cadre de gouvernance, en présentant les options, leurs impacts et la date limite de décision", en: 'Escalate to the sponsor per the governance framework, presenting the options, their impacts and the decision deadline' },
+      { fr: "Escalader au sponsor via la gouvernance, avec les options, leurs impacts et l'échéance", en: "Escalate to the sponsor through governance, with options, impacts and the deadline" },
       { fr: "Trancher en faveur de l'option la moins risquée pour tenir le planning", en: 'Decide in favor of the least risky option to keep the schedule' },
       { fr: "Reporter la décision jusqu'à ce qu'un consensus apparaisse", en: 'Postpone the decision until a consensus emerges' },
       { fr: 'Demander à chacun de décider pour sa partie du périmètre', en: 'Ask each to decide for their own part of the scope' },
@@ -321,7 +321,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       { fr: 'Organiser davantage de revues de sprint', en: 'Hold more sprint reviews' },
       { fr: 'Faire valider chaque incrément par le sponsor', en: 'Have each increment approved by the sponsor' },
       { fr: 'Ajouter des sessions de formation pour les utilisateurs occasionnels', en: 'Add training sessions for occasional users' },
-      { fr: "Réexaminer l'identification des parties prenantes pour inclure des représentants de chaque groupe d'utilisateurs et les impliquer dès les revues", en: 'Revisit stakeholder identification to include representatives of every user group and involve them from the reviews on' },
+      { fr: "Réexaminer l'identification des parties prenantes pour inclure tous les groupes d'utilisateurs", en: "Revisit stakeholder identification to include every user group" },
     ],
     correct: 3,
     explanation: {
@@ -341,7 +341,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
     options: [
       { fr: "Se baser sur l'organigramme de l'organisation cliente", en: 'Rely on the client organization’s org chart' },
       { fr: 'Attendre que les parties prenantes se manifestent', en: 'Wait for stakeholders to come forward' },
-      { fr: "Demander aux parties prenantes déjà identifiées qui d'autre est concerné, et croiser avec le registre et les leçons apprises de projets similaires", en: 'Ask the already-identified stakeholders who else is affected, and cross-check with registers and lessons learned from similar projects' },
+      { fr: "Demander aux parties prenantes connues « qui d'autre est concerné ? » et croiser avec les leçons apprises", en: "Ask known stakeholders \"who else is affected?\" and cross-check with lessons learned" },
       { fr: 'Envoyer un questionnaire général à tous les habitants de la région', en: 'Send a general questionnaire to everyone in the region' },
     ],
     correct: 2,
@@ -362,7 +362,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
     options: [
       { fr: 'Interpréter la réponse comme un engagement ferme et le consigner', en: 'Interpret the answer as a firm commitment and record it' },
       { fr: 'Exiger un engagement écrit signé sous 24 heures', en: 'Demand a signed written commitment within 24 hours' },
-      { fr: "Clarifier en privé, par des questions ouvertes, les conditions et contraintes réelles, puis confirmer la compréhension par écrit", en: 'Clarify privately, with open questions, the real conditions and constraints, then confirm the understanding in writing' },
+      { fr: "Clarifier en privé, par des questions ouvertes, les vraies contraintes, puis confirmer par écrit", en: "Clarify privately, with open questions, the real constraints, then confirm in writing" },
       { fr: 'Escalader au sponsor pour obtenir une décision', en: 'Escalate to the sponsor for a decision' },
     ],
     correct: 2,
@@ -384,7 +384,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       { fr: 'Exiger sa présence à toutes les réunions pour préserver son engagement', en: 'Require his attendance at all meetings to preserve engagement' },
       { fr: 'Le retirer du registre des parties prenantes actives', en: 'Remove him from the active stakeholder register' },
       { fr: "Le remplacer par un délégué sans pouvoir de décision", en: 'Replace him with a delegate with no decision authority' },
-      { fr: "Adapter le mode d'engagement : le réserver aux moments décisionnels, lui envoyer une synthèse ciblée et convenir ensemble de cette fréquence", en: 'Adapt the engagement mode: reserve him for decision points, send a targeted summary and agree on that frequency together' },
+      { fr: "Adapter son engagement : le solliciter aux moments décisionnels et lui envoyer une synthèse ciblée", en: "Adapt his engagement: involve him at decision points and send a targeted summary" },
     ],
     correct: 3,
     explanation: {
@@ -402,7 +402,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       en: 'Two directors each privately tell the project manager a conflicting priority for the next release and ask them to say nothing to the other. What should the project manager do?',
     },
     options: [
-      { fr: "Encourager chacun à exposer ouvertement sa position et organiser une séance commune pour aligner les priorités sur les objectifs du projet", en: 'Encourage each to state their position openly and hold a joint session to align priorities with project objectives' },
+      { fr: "Inviter chacun à exposer sa position et organiser une séance commune pour aligner les priorités", en: "Invite each to state their position openly and hold a joint session to align priorities" },
       { fr: 'Garder les deux confidences et suivre la priorité du plus influent', en: 'Keep both confidences and follow the more influential one’s priority' },
       { fr: "Révéler à chacun ce que l'autre a dit afin d'accélérer la résolution", en: 'Reveal to each what the other said to speed up resolution' },
       { fr: 'Choisir la priorité qui lui semble la meilleure sans en informer personne', en: 'Pick the priority he or she thinks best without telling anyone' },
@@ -445,7 +445,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       en: 'An environmental NGO publicly criticizes the project in the media using partly inaccurate figures. The project manager must react. What is the BEST approach?',
     },
     options: [
-      { fr: "Se coordonner avec le sponsor et la communication de l'organisation pour une réponse factuelle via le porte-parole désigné, et ouvrir un dialogue avec l'ONG pour comprendre ses préoccupations", en: 'Coordinate with the sponsor and the organization’s communications to give a factual response via the designated spokesperson, and open a dialogue with the NGO to understand its concerns' },
+      { fr: "Répondre factuellement via le porte-parole et le sponsor, et dialoguer avec l'ONG sur ses préoccupations", en: "Respond factually through the spokesperson and sponsor, and talk with the NGO about its concerns" },
       { fr: 'Publier un démenti sur les réseaux sociaux au nom du projet', en: 'Post a rebuttal on social media on behalf of the project' },
       { fr: 'Ne pas réagir pour ne pas amplifier la polémique', en: 'Not react so as not to amplify the controversy' },
       { fr: "Demander au service juridique d'envoyer une mise en demeure à l'ONG", en: 'Ask the legal department to send the NGO a formal notice' },
@@ -467,7 +467,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
     },
     options: [
       { fr: "L'identification des parties prenantes", en: 'Stakeholder identification' },
-      { fr: "L'analyse et la priorisation, qui permettent de planifier un engagement adapté (qui, quand, comment)", en: 'Analysis and prioritization, which enable planning tailored engagement (who, when, how)' },
+      { fr: "L'analyse et la priorisation, pour planifier un engagement adapté (qui, quand, comment)", en: "Analysis and prioritization, to plan tailored engagement (who, when, how)" },
       { fr: "Le suivi de l'engagement des parties prenantes", en: 'Monitoring stakeholder engagement' },
       { fr: "La clôture des relations avec les parties prenantes", en: 'Closing out stakeholder relationships' },
     ],
@@ -490,7 +490,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       { fr: 'Lui rappeler que la story validée correspond à sa demande écrite et clore le sujet', en: 'Remind him the approved story matches his written request and close the matter' },
       { fr: "Intégrer immédiatement la modification dans l'itération en cours pour le satisfaire", en: 'Immediately add the change to the current iteration to satisfy him' },
       { fr: "Escalader la divergence au sponsor pour obtenir son arbitrage", en: 'Escalate the divergence to the sponsor for arbitration' },
-      { fr: "Échanger avec lui pour comprendre l'évolution de son besoin, puis faire inscrire le nouvel élément au backlog pour que le product owner le priorise", en: 'Talk with him to understand how his need evolved, then have the new item added to the backlog for the product owner to prioritize' },
+      { fr: "Comprendre l'évolution de son besoin, puis inscrire le nouvel élément au backlog pour priorisation par le PO", en: "Understand how his need evolved, then add the new item to the backlog for the PO to prioritize" },
     ],
     correct: 3,
     explanation: {
@@ -509,7 +509,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
     },
     options: [
       { fr: 'Dans le journal des problèmes, avec une action immédiate de résolution', en: 'In the issue log, with an immediate resolution action' },
-      { fr: "Dans le registre des risques, avec une réponse et un responsable, en la reliant aux actions du plan d'engagement", en: 'In the risk register, with a response and an owner, linked to the engagement plan actions' },
+      { fr: "Dans le registre des risques, avec réponse et responsable, en lien avec le plan d'engagement", en: "In the risk register, with a response and owner, linked to the engagement plan" },
       { fr: 'Dans le journal des modifications, comme demande de changement anticipée', en: 'In the change log, as an anticipated change request' },
       { fr: 'Uniquement dans le plan de communication, sous forme de point de contact régulier', en: 'Only in the communications plan, as a regular touch point' },
     ],

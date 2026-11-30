@@ -12607,8 +12607,8 @@
     },
     "options": [
       {
-        "fr": "Clarifier avec le sponsor, formellement, l'étendue de la délégation (types de décisions, seuils, escalade) et la consigner dans le cadre de gouvernance",
-        "en": "Formally clarify with the sponsor the scope of the delegation (decision types, thresholds, escalation) and record it in the governance framework"
+        "fr": "Clarifier avec le sponsor l'étendue de la délégation et la consigner dans la gouvernance",
+        "en": "Clarify the scope of the delegation with the sponsor and record it in governance"
       },
       {
         "fr": "Exiger une validation écrite du sponsor pour chaque décision, quelle que soit son importance",
@@ -12648,8 +12648,8 @@
         "en": "Add a mandatory training session for the whole ward"
       },
       {
-        "fr": "Rencontrer l'infirmière pour comprendre ses craintes précises, la recenser comme partie prenante clé et l'associer aux ajustements et aux tests",
-        "en": "Meet the nurse to understand her specific concerns, record her as a key stakeholder, and involve her in adjustments and testing"
+        "fr": "La rencontrer pour comprendre ses craintes, puis l'associer aux ajustements et aux tests",
+        "en": "Meet her to understand her concerns, then involve her in adjustments and testing"
       },
       {
         "fr": "Limiter la diffusion des informations qu'elle reçoit pour réduire la propagation de son discours",
@@ -12677,8 +12677,8 @@
         "en": "Unilaterally cut the report down to a single summary slide"
       },
       {
-        "fr": "Échanger avec les dirigeants pour définir leurs besoins (contenu, format, fréquence) et mettre à jour le plan de gestion des communications",
-        "en": "Talk to the executives to define their needs (content, format, frequency) and update the communications management plan"
+        "fr": "Définir avec les dirigeants leurs besoins (contenu, format, fréquence) et mettre à jour le plan de communication",
+        "en": "Define the executives’ needs (content, format, frequency) with them and update the communications plan"
       },
       {
         "fr": "Envoyer le rapport plus tôt afin qu'ils aient plus de temps pour le lire",
@@ -12718,8 +12718,8 @@
         "en": "Schedule percent complete"
       },
       {
-        "fr": "L'allongement du délai de réponse aux demandes de décision et la baisse de participation des décideurs",
-        "en": "Longer response times to decision requests and lower participation by decision-makers"
+        "fr": "Les délais de réponse aux décisions et la participation des décideurs",
+        "en": "Decision response times and decision-makers’ participation"
       }
     ],
     "correct": 3,
@@ -12743,8 +12743,8 @@
         "en": "Keep him satisfied with the existing monthly reports"
       },
       {
-        "fr": "Le reclasser en « gérer de près », revoir l'analyse et adapter la stratégie d'engagement en commençant par comprendre ses préoccupations",
-        "en": "Reclassify him as \"manage closely\", revisit the analysis and adapt the engagement strategy, starting by understanding his concerns"
+        "fr": "Le reclasser « gérer de près », revoir l'analyse et comprendre d'abord ses préoccupations",
+        "en": "Reclassify him as \"manage closely\", revisit the analysis and first understand his concerns"
       },
       {
         "fr": "Le traiter comme résistant et limiter l'information pour éviter un conflit",
@@ -12780,8 +12780,8 @@
         "en": "Let the director prioritize the backlog directly with the team"
       },
       {
-        "fr": "Demander au sponsor de donner au PO un mandat clair et l'autorité de priorisation, et de convenir comment le directeur contribue (via le PO)",
-        "en": "Ask the sponsor to give the PO a clear mandate and prioritization authority, and agree how the director contributes (through the PO)"
+        "fr": "Faire donner au PO un mandat clair par le sponsor et cadrer la contribution du directeur via le PO",
+        "en": "Have the sponsor give the PO a clear mandate and channel the director’s input through the PO"
       },
       {
         "fr": "Ajouter un second product owner issu du métier pour partager les arbitrages",
@@ -12813,8 +12813,8 @@
         "en": "Share only an approximate range"
       },
       {
-        "fr": "Refuser de divulguer ces informations confidentielles, rappeler le processus d'appel d'offres et orienter vers la fonction achats",
-        "en": "Refuse to disclose the confidential information, restate the tender process and refer to procurement"
+        "fr": "Refuser de divulguer ces informations confidentielles et orienter vers la procédure d'achat",
+        "en": "Refuse to disclose the confidential information and refer to the procurement procedure"
       },
       {
         "fr": "Ne pas répondre à la demande",
@@ -12883,8 +12883,8 @@
         "en": "Send the requirement by email only (push communication)"
       },
       {
-        "fr": "Faire reformuler l'exigence par l'équipe avec ses propres mots et confirmer par écrit (compte rendu, critères d'acceptation)",
-        "en": "Have the team restate the requirement in their own words and confirm in writing (minutes, acceptance criteria)"
+        "fr": "Faire reformuler l'exigence par l'équipe, puis confirmer par écrit",
+        "en": "Have the team restate the requirement, then confirm in writing"
       }
     ],
     "correct": 3,
@@ -12908,8 +12908,8 @@
         "en": "A phone call to the regulator’s contact, which is faster"
       },
       {
-        "fr": "Une notification écrite formelle (push) conforme à l’exigence, avec accusé de réception conservé",
-        "en": "A formal written notice (push) meeting the requirement, with the acknowledgment of receipt kept"
+        "fr": "Une notification écrite formelle (push), avec accusé de réception conservé",
+        "en": "A formal written notice (push), with acknowledgment of receipt kept"
       },
       {
         "fr": "La publication de la modification sur le portail du projet (pull)",
@@ -12949,8 +12949,8 @@
         "en": "Ask the sponsor to force the release of the experts"
       },
       {
-        "fr": "Clarifier avec elle ses contraintes réelles et convenir d'actions concrètes et datées, en réévaluant son engagement réel (et non déclaré)",
-        "en": "Clarify her real constraints and agree concrete, dated actions, reassessing her actual (not stated) engagement"
+        "fr": "Clarifier ses contraintes et convenir d'actions concrètes datées, en réévaluant son engagement réel",
+        "en": "Clarify her constraints and agree dated, concrete actions, reassessing her actual engagement"
       }
     ],
     "correct": 3,
@@ -12970,8 +12970,8 @@
     },
     "options": [
       {
-        "fr": "Escalader au sponsor selon le cadre de gouvernance, en présentant les options, leurs impacts et la date limite de décision",
-        "en": "Escalate to the sponsor per the governance framework, presenting the options, their impacts and the decision deadline"
+        "fr": "Escalader au sponsor via la gouvernance, avec les options, leurs impacts et l'échéance",
+        "en": "Escalate to the sponsor through governance, with options, impacts and the deadline"
       },
       {
         "fr": "Trancher en faveur de l'option la moins risquée pour tenir le planning",
@@ -13015,8 +13015,8 @@
         "en": "Add training sessions for occasional users"
       },
       {
-        "fr": "Réexaminer l'identification des parties prenantes pour inclure des représentants de chaque groupe d'utilisateurs et les impliquer dès les revues",
-        "en": "Revisit stakeholder identification to include representatives of every user group and involve them from the reviews on"
+        "fr": "Réexaminer l'identification des parties prenantes pour inclure tous les groupes d'utilisateurs",
+        "en": "Revisit stakeholder identification to include every user group"
       }
     ],
     "correct": 3,
@@ -13044,8 +13044,8 @@
         "en": "Wait for stakeholders to come forward"
       },
       {
-        "fr": "Demander aux parties prenantes déjà identifiées qui d'autre est concerné, et croiser avec le registre et les leçons apprises de projets similaires",
-        "en": "Ask the already-identified stakeholders who else is affected, and cross-check with registers and lessons learned from similar projects"
+        "fr": "Demander aux parties prenantes connues « qui d'autre est concerné ? » et croiser avec les leçons apprises",
+        "en": "Ask known stakeholders \"who else is affected?\" and cross-check with lessons learned"
       },
       {
         "fr": "Envoyer un questionnaire général à tous les habitants de la région",
@@ -13077,8 +13077,8 @@
         "en": "Demand a signed written commitment within 24 hours"
       },
       {
-        "fr": "Clarifier en privé, par des questions ouvertes, les conditions et contraintes réelles, puis confirmer la compréhension par écrit",
-        "en": "Clarify privately, with open questions, the real conditions and constraints, then confirm the understanding in writing"
+        "fr": "Clarifier en privé, par des questions ouvertes, les vraies contraintes, puis confirmer par écrit",
+        "en": "Clarify privately, with open questions, the real constraints, then confirm in writing"
       },
       {
         "fr": "Escalader au sponsor pour obtenir une décision",
@@ -13114,8 +13114,8 @@
         "en": "Replace him with a delegate with no decision authority"
       },
       {
-        "fr": "Adapter le mode d'engagement : le réserver aux moments décisionnels, lui envoyer une synthèse ciblée et convenir ensemble de cette fréquence",
-        "en": "Adapt the engagement mode: reserve him for decision points, send a targeted summary and agree on that frequency together"
+        "fr": "Adapter son engagement : le solliciter aux moments décisionnels et lui envoyer une synthèse ciblée",
+        "en": "Adapt his engagement: involve him at decision points and send a targeted summary"
       }
     ],
     "correct": 3,
@@ -13135,8 +13135,8 @@
     },
     "options": [
       {
-        "fr": "Encourager chacun à exposer ouvertement sa position et organiser une séance commune pour aligner les priorités sur les objectifs du projet",
-        "en": "Encourage each to state their position openly and hold a joint session to align priorities with project objectives"
+        "fr": "Inviter chacun à exposer sa position et organiser une séance commune pour aligner les priorités",
+        "en": "Invite each to state their position openly and hold a joint session to align priorities"
       },
       {
         "fr": "Garder les deux confidences et suivre la priorité du plus influent",
@@ -13205,8 +13205,8 @@
     },
     "options": [
       {
-        "fr": "Se coordonner avec le sponsor et la communication de l'organisation pour une réponse factuelle via le porte-parole désigné, et ouvrir un dialogue avec l'ONG pour comprendre ses préoccupations",
-        "en": "Coordinate with the sponsor and the organization’s communications to give a factual response via the designated spokesperson, and open a dialogue with the NGO to understand its concerns"
+        "fr": "Répondre factuellement via le porte-parole et le sponsor, et dialoguer avec l'ONG sur ses préoccupations",
+        "en": "Respond factually through the spokesperson and sponsor, and talk with the NGO about its concerns"
       },
       {
         "fr": "Publier un démenti sur les réseaux sociaux au nom du projet",
@@ -13242,8 +13242,8 @@
         "en": "Stakeholder identification"
       },
       {
-        "fr": "L'analyse et la priorisation, qui permettent de planifier un engagement adapté (qui, quand, comment)",
-        "en": "Analysis and prioritization, which enable planning tailored engagement (who, when, how)"
+        "fr": "L'analyse et la priorisation, pour planifier un engagement adapté (qui, quand, comment)",
+        "en": "Analysis and prioritization, to plan tailored engagement (who, when, how)"
       },
       {
         "fr": "Le suivi de l'engagement des parties prenantes",
@@ -13283,8 +13283,8 @@
         "en": "Escalate the divergence to the sponsor for arbitration"
       },
       {
-        "fr": "Échanger avec lui pour comprendre l'évolution de son besoin, puis faire inscrire le nouvel élément au backlog pour que le product owner le priorise",
-        "en": "Talk with him to understand how his need evolved, then have the new item added to the backlog for the product owner to prioritize"
+        "fr": "Comprendre l'évolution de son besoin, puis inscrire le nouvel élément au backlog pour priorisation par le PO",
+        "en": "Understand how his need evolved, then add the new item to the backlog for the PO to prioritize"
       }
     ],
     "correct": 3,
@@ -13308,8 +13308,8 @@
         "en": "In the issue log, with an immediate resolution action"
       },
       {
-        "fr": "Dans le registre des risques, avec une réponse et un responsable, en la reliant aux actions du plan d'engagement",
-        "en": "In the risk register, with a response and an owner, linked to the engagement plan actions"
+        "fr": "Dans le registre des risques, avec réponse et responsable, en lien avec le plan d'engagement",
+        "en": "In the risk register, with a response and owner, linked to the engagement plan"
       },
       {
         "fr": "Dans le journal des modifications, comme demande de changement anticipée",
@@ -13324,6 +13324,1821 @@
     "explanation": {
       "fr": "Le désengagement n'est pas encore survenu : c'est un événement incertain, donc un RISQUE (lié aux parties prenantes). On l'inscrit au registre des risques avec une stratégie de réponse et un responsable, et on aligne le plan d'engagement. Un problème (issue) est un événement déjà réalisé ; le journal des modifications sert aux changements demandés.",
       "en": "The withdrawal has not happened yet: it is an uncertain event, hence a (stakeholder-related) RISK. Log it in the risk register with a response strategy and owner, and align the engagement plan. An issue is an event that has already occurred; the change log is for requested changes."
+    }
+  },
+  {
+    "id": "xd01",
+    "domain": "process",
+    "difficulty": "medium",
+    "ecoTask": "process-06",
+    "question": {
+      "fr": "Une équipe construit un site d'e-learning. Le WBS est approuvé, mais la liste détaillée des activités n'est pas terminée et aucune séquence n'est définie. Plusieurs responsables commencent déjà à estimer les durées « pour gagner du temps ». Que doit faire le chef de projet ?",
+      "en": "A team is building an e-learning site. The WBS is approved, but the detailed activity list is not finished and no sequence is defined. Several leads are already estimating durations \"to save time\". What should the project manager do?"
+    },
+    "options": [
+      {
+        "fr": "Laisser faire : les estimations serviront de base pour définir les activités manquantes",
+        "en": "Let them continue: the estimates will help define the missing activities"
+      },
+      {
+        "fr": "Terminer la définition des activités et leur séquencement avant de poursuivre les estimations",
+        "en": "Finish defining and sequencing the activities before continuing the estimates"
+      },
+      {
+        "fr": "Lancer l'analyse du chemin critique avec les estimations disponibles",
+        "en": "Start critical path analysis with the estimates available"
+      },
+      {
+        "fr": "Établir tout de suite la référence de base de l'échéancier pour stabiliser la planification",
+        "en": "Immediately set the schedule baseline to stabilize planning"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "Les processus d'échéancier s'enchaînent : définir les activités → séquencer → estimer les durées → élaborer l'échéancier. Estimer sur une liste incomplète produit des durées partielles, un chemin critique faux et une référence de base non fiable.",
+      "en": "Schedule processes follow a logical order: define activities → sequence → estimate durations → develop the schedule. Estimating on an incomplete list gives partial durations, a wrong critical path and an unreliable baseline."
+    }
+  },
+  {
+    "id": "xd02",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-06",
+    "question": {
+      "fr": "Dans un projet d'intégration, plusieurs activités dépendent des spécifications d'un partenaire, qui ne seront disponibles que dans trois mois. Le chef de projet doit pourtant finaliser un échéancier approuvable. Quelle est la meilleure approche ?",
+      "en": "On an integration project, several activities depend on a partner’s specifications, which will not be available for three months. The project manager must still produce a schedule that can be approved. What is the best approach?"
+    },
+    "options": [
+      {
+        "fr": "Suspendre toute la planification jusqu'à la réception des spécifications",
+        "en": "Suspend all planning until the specifications arrive"
+      },
+      {
+        "fr": "Estimer les activités concernées avec les durées les plus pessimistes",
+        "en": "Estimate the affected activities with the most pessimistic durations"
+      },
+      {
+        "fr": "Retirer ces activités de l'échéancier jusqu'à leur clarification",
+        "en": "Remove those activities from the schedule until clarified"
+      },
+      {
+        "fr": "Détailler le proche et connu, planifier le lointain en macro et le détailler plus tard (planification progressive)",
+        "en": "Detail the near and known, plan the distant at a high level and detail it later (rolling wave)"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "fr": "La planification par vagues successives (rolling wave) détaille ce qui est connu à court terme et garde le reste en macro-lots, à raffiner quand l'information arrive. Attendre bloque le projet ; tout estimer au pire gonfle artificiellement ; retirer des activités rend l'échéancier incomplet.",
+      "en": "Rolling-wave planning details what is known in the near term and keeps the rest at a higher level, refining it as information arrives. Waiting stalls the project; pessimistic estimates inflate it artificially; removing activities leaves the schedule incomplete."
+    }
+  },
+  {
+    "id": "xd03",
+    "domain": "process",
+    "difficulty": "medium",
+    "ecoTask": "process-06",
+    "question": {
+      "fr": "Lors de la construction d'un entrepôt frigorifique, la mise en service d'un équipement ne peut avoir lieu qu'après l'obtention d'un permis délivré par une autorité locale, sur laquelle l'équipe n'a aucun contrôle. Comment cette dépendance se qualifie-t-elle ?",
+      "en": "On a cold-storage warehouse build, commissioning a piece of equipment can only occur after a permit is issued by a local authority the team does not control. How is this dependency classified?"
+    },
+    "options": [
+      {
+        "fr": "Dépendance externe",
+        "en": "External dependency"
+      },
+      {
+        "fr": "Dépendance discrétionnaire",
+        "en": "Discretionary dependency"
+      },
+      {
+        "fr": "Dépendance interne facultative",
+        "en": "Optional internal dependency"
+      },
+      {
+        "fr": "Contrainte de ressources",
+        "en": "Resource constraint"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "fr": "Une dépendance externe relie une activité du projet à une activité ou un événement hors du projet (autorité, fournisseur, autre projet). Elle échappe au contrôle de l'équipe : à surveiller activement comme risque. Une dépendance obligatoire est inhérente à la nature du travail ; discrétionnaire = choix de l'équipe.",
+      "en": "An external dependency links a project activity to something outside the project (authority, supplier, other project). It is beyond the team’s control and should be watched as a risk. Mandatory dependencies are inherent to the work; discretionary ones are the team’s choice."
+    }
+  },
+  {
+    "id": "xd04",
+    "domain": "process",
+    "difficulty": "medium",
+    "ecoTask": "process-06",
+    "question": {
+      "fr": "Sur un chantier, les plans d'exécution peuvent commencer dès que le relevé topographique a démarré depuis deux jours, sans attendre qu'il soit terminé. Quelle représentation correspond le mieux ?",
+      "en": "On a construction project, working drawings can begin once the land survey has been under way for two days, without waiting for it to finish. Which representation fits best?"
+    },
+    "options": [
+      {
+        "fr": "Fin à début (FS) sans décalage",
+        "en": "Finish-to-start (FS) with no offset"
+      },
+      {
+        "fr": "Début à début (SS) avec un décalage (lag) de 2 jours",
+        "en": "Start-to-start (SS) with a 2-day lag"
+      },
+      {
+        "fr": "Fin à fin (FF) avec une avance (lead) de 2 jours",
+        "en": "Finish-to-finish (FF) with a 2-day lead"
+      },
+      {
+        "fr": "Début à fin (SF) avec un décalage de 2 jours",
+        "en": "Start-to-finish (SF) with a 2-day lag"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "Le successeur démarre quand le prédécesseur a DÉMARRÉ (SS), avec un délai (lag) de 2 jours. FS exigerait la fin du relevé ; FF et SF relient des fins, ce qui ne correspond pas à l'énoncé.",
+      "en": "The successor starts once the predecessor has STARTED (SS), plus a 2-day delay (lag). FS would require the survey to finish; FF and SF relate finishes, which does not match."
+    }
+  },
+  {
+    "id": "xd05",
+    "domain": "process",
+    "difficulty": "medium",
+    "ecoTask": "process-06",
+    "question": {
+      "fr": "Sur un chantier, les murs ne peuvent être montés qu'après la prise complète du béton des fondations. De quel type de dépendance s'agit-il ?",
+      "en": "On a construction site, walls can only be raised after the foundation concrete has fully cured. What type of dependency is this?"
+    },
+    "options": [
+      {
+        "fr": "Discrétionnaire (logique préférentielle)",
+        "en": "Discretionary (preferred logic)"
+      },
+      {
+        "fr": "Externe",
+        "en": "External"
+      },
+      {
+        "fr": "Obligatoire (logique impérative)",
+        "en": "Mandatory (hard logic)"
+      },
+      {
+        "fr": "Facultative",
+        "en": "Optional"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "fr": "Une dépendance obligatoire est imposée par la nature du travail (contrainte physique, contractuelle ou légale) : on ne peut pas monter les murs avant que les fondations soient prises. Elle ne peut pas être contournée par du fast tracking.",
+      "en": "A mandatory dependency is imposed by the nature of the work (physical, contractual or legal): walls cannot go up before the foundations cure. It cannot be bypassed through fast tracking."
+    }
+  },
+  {
+    "id": "xd06",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-06",
+    "question": {
+      "fr": "Une équipe logicielle décide de toujours développer l'interface avant l'API « parce que c'est son habitude », alors qu'aucune contrainte technique ne l'impose. Le sponsor demande de raccourcir l'échéancier. Que peut en conclure le chef de projet ?",
+      "en": "A software team always builds the UI before the API \"because that is their habit\", although no technical constraint requires it. The sponsor asks to shorten the schedule. What can the project manager conclude?"
+    },
+    "options": [
+      {
+        "fr": "C'est une dépendance obligatoire qu'il faut respecter",
+        "en": "It is a mandatory dependency that must be respected"
+      },
+      {
+        "fr": "C'est une dépendance externe qui nécessite l'accord d'un tiers",
+        "en": "It is an external dependency requiring a third party’s approval"
+      },
+      {
+        "fr": "C'est une dépendance discrétionnaire : on peut la revoir (parallélisation) en mesurant les risques",
+        "en": "It is a discretionary dependency: it can be revisited (parallelizing) after weighing the risks"
+      },
+      {
+        "fr": "C'est une contrainte de ressources, donc on ne peut rien changer",
+        "en": "It is a resource constraint, so nothing can change"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "fr": "Une logique préférentielle (discrétionnaire) est un choix de l'équipe, pas une contrainte. C'est justement là qu'on peut agir pour comprimer l'échéancier (chevauchement/fast tracking), en mesurant le risque de reprise de travail.",
+      "en": "Preferred (discretionary) logic is a team choice, not a constraint. That is exactly where you can act to compress the schedule (overlap/fast tracking), weighing the rework risk."
+    }
+  },
+  {
+    "id": "xd07",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-06",
+    "question": {
+      "fr": "La rédaction de la documentation utilisateur peut démarrer dès que le développement est en cours, mais elle ne peut pas se terminer avant la fin des tests. Quelle relation logique exprime cette contrainte de fin ?",
+      "en": "User documentation can start while development is under way, but it cannot be completed before testing finishes. Which logical relationship expresses this finishing constraint?"
+    },
+    "options": [
+      {
+        "fr": "Fin à début (FS)",
+        "en": "Finish-to-start (FS)"
+      },
+      {
+        "fr": "Début à début (SS)",
+        "en": "Start-to-start (SS)"
+      },
+      {
+        "fr": "Fin à fin (FF)",
+        "en": "Finish-to-finish (FF)"
+      },
+      {
+        "fr": "Début à fin (SF)",
+        "en": "Start-to-finish (SF)"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "fr": "Fin à fin (FF) : le successeur (documentation) ne peut pas se terminer avant que le prédécesseur (tests) soit terminé, tout en pouvant commencer plus tôt. FS bloquerait aussi le début ; SS ne contraint que les débuts.",
+      "en": "Finish-to-finish (FF): the successor (documentation) cannot finish before the predecessor (testing) finishes, while it may start earlier. FS would also block the start; SS only constrains starts."
+    }
+  },
+  {
+    "id": "xd08",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-06",
+    "question": {
+      "fr": "Lors d'une migration de serveurs, l'ancien système ne peut être arrêté qu'une fois le nouveau système démarré (aucune interruption de service n'est tolérée). Quelle relation logique modélise cette contrainte ?",
+      "en": "During a server migration, the old system can only be shut down once the new system has started (no service interruption is tolerated). Which logical relationship models this constraint?"
+    },
+    "options": [
+      {
+        "fr": "Début à fin (SF) : la fin de l'ancien dépend du démarrage du nouveau",
+        "en": "Start-to-finish (SF): the old system’s finish depends on the new one’s start"
+      },
+      {
+        "fr": "Fin à début (FS) : le nouveau démarre quand l'ancien est arrêté",
+        "en": "Finish-to-start (FS): the new one starts when the old one stops"
+      },
+      {
+        "fr": "Début à début (SS) : les deux démarrent ensemble",
+        "en": "Start-to-start (SS): both start together"
+      },
+      {
+        "fr": "Fin à fin (FF) : les deux se terminent ensemble",
+        "en": "Finish-to-finish (FF): both finish together"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "fr": "Début à fin (SF) est la relation la plus rare : la fin du successeur (arrêt de l'ancien système) dépend du début du prédécesseur (démarrage du nouveau). Les trois autres ne reflètent pas cette logique de relève.",
+      "en": "Start-to-finish (SF) is the rarest relationship: the successor’s finish (old system shutdown) depends on the predecessor’s start (new system startup). The others do not capture this handover logic."
+    }
+  },
+  {
+    "id": "xd09",
+    "domain": "process",
+    "difficulty": "medium",
+    "ecoTask": "process-06",
+    "question": {
+      "fr": "Dans un chantier de rénovation, la peinture peut commencer deux jours avant la fin complète de l'enduit. Quelle technique d'échéancier représente cette situation ?",
+      "en": "On a renovation job, painting may start two days before plastering is fully finished. Which scheduling technique represents this?"
+    },
+    "options": [
+      {
+        "fr": "Un décalage (lag) de 2 jours",
+        "en": "A 2-day lag"
+      },
+      {
+        "fr": "Une avance (lead) de 2 jours en fin à début",
+        "en": "A 2-day lead on finish-to-start"
+      },
+      {
+        "fr": "Une marge libre de 2 jours",
+        "en": "Two days of free float"
+      },
+      {
+        "fr": "Un jalon intermédiaire",
+        "en": "An intermediate milestone"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "Une avance (lead) permet au successeur de démarrer avant la fin du prédécesseur ; un décalage (lag) retarde le successeur. C'est souvent utilisé pour accélérer l'échéancier en acceptant un certain risque de reprise.",
+      "en": "A lead lets the successor start before the predecessor finishes; a lag delays the successor. Leads are often used to speed up a schedule at the cost of some rework risk."
+    }
+  },
+  {
+    "id": "xd10",
+    "domain": "process",
+    "difficulty": "medium",
+    "ecoTask": "process-06",
+    "question": {
+      "fr": "Un chef de projet doit donner une première durée pour une activité de migration de messagerie. Il dispose d'une activité très proche, réalisée l'an dernier avec des données fiables (9 jours). Peu de détails sont connus pour la nouvelle activité. Quelle technique est la plus adaptée ?",
+      "en": "A project manager must give a first duration for a mailbox-migration activity. A very similar activity was done last year with reliable data (9 days). Little detail is known about the new one. Which technique fits best?"
+    },
+    "options": [
+      {
+        "fr": "L'estimation ascendante",
+        "en": "Bottom-up estimating"
+      },
+      {
+        "fr": "L'estimation analogique",
+        "en": "Analogous estimating"
+      },
+      {
+        "fr": "L'estimation à trois points",
+        "en": "Three-point estimating"
+      },
+      {
+        "fr": "L'analyse de Monte-Carlo",
+        "en": "Monte Carlo analysis"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "L'estimation analogique s'appuie sur un projet ou une activité comparable passé(e) : rapide et peu coûteuse, adaptée quand peu de détails sont connus, mais moins précise. L'ascendante exige un travail détaillé que l'on n'a pas encore.",
+      "en": "Analogous estimating relies on a comparable past project or activity: quick and cheap, suited when little detail is known, though less precise. Bottom-up requires detail not yet available."
+    }
+  },
+  {
+    "id": "xd11",
+    "domain": "process",
+    "difficulty": "medium",
+    "ecoTask": "process-06",
+    "question": {
+      "fr": "Les données historiques montrent qu'une équipe pose en moyenne 45 m² de revêtement de sol par jour. Le projet prévoit 900 m². Quelle technique et quelle durée en résultent ?",
+      "en": "Historical data show a crew lays 45 m² of flooring per day on average. The project requires 900 m². Which technique and duration result?"
+    },
+    "options": [
+      {
+        "fr": "Estimation analogique — 45 jours",
+        "en": "Analogous estimating — 45 days"
+      },
+      {
+        "fr": "Estimation à trois points — 20 jours",
+        "en": "Three-point estimating — 20 days"
+      },
+      {
+        "fr": "Estimation paramétrique — 20 jours",
+        "en": "Parametric estimating — 20 days"
+      },
+      {
+        "fr": "Estimation ascendante — 900 jours",
+        "en": "Bottom-up estimating — 900 days"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "fr": "L'estimation paramétrique applique un taux statistique (m² par jour) à une quantité : 900 ÷ 45 = 20 jours. Elle est d'autant plus fiable que les données historiques sont fiables et le travail linéaire/évolutif.",
+      "en": "Parametric estimating applies a statistical rate (m² per day) to a quantity: 900 ÷ 45 = 20 days. It is as reliable as the historical data and the scalability of the work."
+    }
+  },
+  {
+    "id": "xd12",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-06",
+    "question": {
+      "fr": "Une activité a une durée optimiste de 6 jours, la plus probable de 9 jours et pessimiste de 18 jours. Quelle est l'estimation PERT (distribution bêta) ?",
+      "en": "An activity has an optimistic duration of 6 days, a most likely duration of 9 days and a pessimistic duration of 18 days. What is the PERT (beta distribution) estimate?"
+    },
+    "options": [
+      {
+        "fr": "9 jours",
+        "en": "9 days"
+      },
+      {
+        "fr": "10 jours",
+        "en": "10 days"
+      },
+      {
+        "fr": "11 jours",
+        "en": "11 days"
+      },
+      {
+        "fr": "12 jours",
+        "en": "12 days"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "PERT = (O + 4M + P) / 6 = (6 + 36 + 18) / 6 = 10 jours (écart-type (P − O)/6 = 2). La moyenne triangulaire (O + M + P)/3 donnerait 11 jours : c'est le piège classique.",
+      "en": "PERT = (O + 4M + P) / 6 = (6 + 36 + 18) / 6 = 10 days (standard deviation (P − O)/6 = 2). The triangular average (O + M + P)/3 would give 11 days — the classic trap."
+    }
+  },
+  {
+    "id": "xd13",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-06",
+    "question": {
+      "fr": "Cinq experts donnent des durées très divergentes (4 à 16 jours) pour la même activité. L'architecte principal, très respecté, impose systématiquement son avis en réunion. Le chef de projet veut un consensus fiable en réduisant cette influence. Quelle technique choisir ?",
+      "en": "Five experts give widely different durations (4 to 16 days) for the same activity. The lead architect, highly respected, systematically imposes their view in meetings. The project manager wants a reliable consensus while reducing that influence. Which technique should be used?"
+    },
+    "options": [
+      {
+        "fr": "La technique Delphi : tours d'estimation anonymes jusqu'à convergence",
+        "en": "The Delphi technique: anonymous estimation rounds until convergence"
+      },
+      {
+        "fr": "La moyenne simple des cinq estimations en réunion plénière",
+        "en": "A simple average of the five estimates in a plenary meeting"
+      },
+      {
+        "fr": "L'estimation paramétrique sur la base d'un ratio quelconque",
+        "en": "Parametric estimating based on an arbitrary ratio"
+      },
+      {
+        "fr": "L'estimation ascendante réalisée par l'architecte seul",
+        "en": "Bottom-up estimating performed by the architect alone"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "fr": "Delphi est une méthode itérative et ANONYME : les experts révisent leurs estimations après avoir vu une synthèse, ce qui limite l'effet d'autorité et les biais de groupe. Une réunion plénière reproduit justement l'influence qu'on veut éviter.",
+      "en": "Delphi is an iterative, ANONYMOUS method: experts revise estimates after seeing a summary, limiting authority effects and group bias. A plenary meeting reproduces precisely the influence to avoid."
+    }
+  },
+  {
+    "id": "xd14",
+    "domain": "process",
+    "difficulty": "medium",
+    "ecoTask": "process-06",
+    "question": {
+      "fr": "Un client exige un échéancier contractuel très précis. Le WBS est complet jusqu'aux lots de travaux, les ressources et quantités sont connues. Quelle technique donnera en général l'estimation de durée la plus fiable (au prix d'un effort plus important) ?",
+      "en": "A client requires a highly accurate contractual schedule. The WBS is complete down to work packages, and resources and quantities are known. Which technique will generally give the most reliable duration estimate (at higher effort)?"
+    },
+    "options": [
+      {
+        "fr": "L'estimation analogique",
+        "en": "Analogous estimating"
+      },
+      {
+        "fr": "L'estimation ascendante",
+        "en": "Bottom-up estimating"
+      },
+      {
+        "fr": "Le jugement d'expert seul",
+        "en": "Expert judgment alone"
+      },
+      {
+        "fr": "L'estimation paramétrique à partir d'un ratio sectoriel",
+        "en": "Parametric estimating from an industry ratio"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "L'estimation ascendante agrège des estimations détaillées de chaque composant : elle est généralement la plus précise, mais plus longue et coûteuse, et nécessite un périmètre bien décomposé (ici le WBS est complet).",
+      "en": "Bottom-up estimating aggregates detailed estimates of each component: generally the most accurate, but slower and costlier, and it needs a well-decomposed scope (here the WBS is complete)."
+    }
+  },
+  {
+    "id": "xd15",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-06",
+    "question": {
+      "fr": "Une activité A a les dates suivantes : début au plus tôt = jour 5, fin au plus tôt = jour 12, début au plus tard = jour 9, fin au plus tard = jour 16. Elle prend finalement 6 jours de retard sur sa propre durée. Quel est l'effet sur la date de fin du projet (A étant sur son seul chemin) ?",
+      "en": "Activity A has: early start = day 5, early finish = day 12, late start = day 9, late finish = day 16. It then overruns by 6 days. What is the effect on the project end date (A being on its own path)?"
+    },
+    "options": [
+      {
+        "fr": "Aucun effet : l'activité n'est pas critique",
+        "en": "No effect: the activity is not critical"
+      },
+      {
+        "fr": "2 jours de retard (6 − 4 de marge)",
+        "en": "2-day delay (6 − 4 days of float)"
+      },
+      {
+        "fr": "Retard de 6 jours",
+        "en": "6-day delay"
+      },
+      {
+        "fr": "Retard de 4 jours",
+        "en": "4-day delay"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "Marge totale = LS − ES = 9 − 5 = 4 jours (ou LF − EF = 16 − 12). Les 4 premiers jours de retard sont absorbés par la marge ; au-delà, la fin du projet recule : 6 − 4 = 2 jours.",
+      "en": "Total float = LS − ES = 9 − 5 = 4 days (or LF − EF = 16 − 12). The first 4 days of delay are absorbed by the float; beyond that the end date slips: 6 − 4 = 2 days."
+    }
+  },
+  {
+    "id": "xd16",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-06",
+    "question": {
+      "fr": "Le sponsor demande de gagner 2 jours. Options de compression (par jour gagné) : activité A (critique) 3 000 € ; activité B (critique) 2 000 € ; activité C (critique) 5 000 € ; activité D (NON critique) 1 000 €. Quelle activité le chef de projet doit-il comprimer en premier (ajout de ressources) ?",
+      "en": "The sponsor asks to save 2 days. Crashing options (cost per day saved): activity A (critical) €3,000; B (critical) €2,000; C (critical) €5,000; D (NOT critical) €1,000. Which activity should the project manager crash first (adding resources)?"
+    },
+    "options": [
+      {
+        "fr": "A",
+        "en": "A"
+      },
+      {
+        "fr": "B",
+        "en": "B"
+      },
+      {
+        "fr": "C",
+        "en": "C"
+      },
+      {
+        "fr": "D",
+        "en": "D"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "La compression ne raccourcit le projet que sur le chemin critique, et on choisit d'abord l'activité critique au plus faible coût par jour gagné : B (2 000 €/jour). D est la moins chère mais, non critique, elle ne réduit pas la durée du projet — c'est le piège.",
+      "en": "Compression only shortens the project on the critical path, and you pick first the critical activity with the lowest cost per day saved: B (€2,000/day). D is cheapest but non-critical, so it does not reduce project duration — the trap."
+    }
+  },
+  {
+    "id": "xd17",
+    "domain": "process",
+    "difficulty": "medium",
+    "ecoTask": "process-06",
+    "question": {
+      "fr": "Quelle est la principale contrepartie de la compression par chevauchement (fast tracking), par rapport à la compression par ajout de ressources (crashing) ?",
+      "en": "What is the main trade-off of fast tracking compared with crashing?"
+    },
+    "options": [
+      {
+        "fr": "Elle augmente presque toujours les coûts de main-d'œuvre",
+        "en": "It almost always increases labor costs"
+      },
+      {
+        "fr": "Elle augmente surtout le risque de reprise de travail, sans coût direct obligatoire",
+        "en": "It mainly raises the rework risk, without necessarily adding direct cost"
+      },
+      {
+        "fr": "Elle ne fonctionne que sur les activités non critiques",
+        "en": "It only works on non-critical activities"
+      },
+      {
+        "fr": "Elle supprime des activités du périmètre",
+        "en": "It removes activities from the scope"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "Fast tracking = faire en parallèle des activités normalement séquentielles : peu ou pas de coût direct, mais davantage de risque (reprise, communication). Crashing = ajouter des ressources : coût plus élevé, mais pas de chevauchement. Les deux ne valent que sur le chemin critique.",
+      "en": "Fast tracking = performing normally sequential activities in parallel: little or no direct cost, but more risk (rework, coordination). Crashing = adding resources: higher cost, no overlap. Both only pay off on the critical path."
+    }
+  },
+  {
+    "id": "xd18",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-06",
+    "question": {
+      "fr": "Un ingénieur est affecté à deux activités parallèles pendant deux semaines (surallocation). Ces activités ont chacune de la marge, et la date de fin du projet ne doit pas changer. Quelle technique de gestion des ressources convient le mieux ?",
+      "en": "An engineer is assigned to two parallel activities for two weeks (over-allocation). Each activity has float, and the project end date must not change. Which resource-management technique fits best?"
+    },
+    "options": [
+      {
+        "fr": "Le nivellement des ressources, qui accepte de décaler la date de fin si besoin",
+        "en": "Resource leveling, which accepts moving the end date if needed"
+      },
+      {
+        "fr": "Le lissage : ajuster les activités dans leur marge sans toucher à la date de fin",
+        "en": "Smoothing: adjust activities within their float without touching the end date"
+      },
+      {
+        "fr": "La compression par ajout de ressources (crashing)",
+        "en": "Crashing"
+      },
+      {
+        "fr": "La suppression de l'une des deux activités",
+        "en": "Removing one of the two activities"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "Le lissage (smoothing) utilise la marge des activités pour étaler la charge sans toucher au chemin critique ni à la date de fin. Le nivellement (leveling) résout les conflits de disponibilité, quitte à allonger l'échéancier et à modifier le chemin critique.",
+      "en": "Smoothing uses activity float to spread the load without touching the critical path or end date. Leveling resolves availability conflicts, even if that lengthens the schedule and alters the critical path."
+    }
+  },
+  {
+    "id": "xd19",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-06",
+    "question": {
+      "fr": "À mi-parcours d'un projet, l'indice SPI est de 1,06. Pourtant, une activité du chemin critique a déjà cinq jours de retard ; l'avance globale provient de lots non critiques terminés plus tôt que prévu. Le sponsor dit : « le SPI est supérieur à 1, tout va bien ». Quelle est la meilleure réponse ?",
+      "en": "Midway through a project, SPI is 1.06. Yet a critical-path activity is already five days late; the overall lead comes from non-critical packages finished early. The sponsor says \"SPI is above 1, all is well\". What is the best response?"
+    },
+    "options": [
+      {
+        "fr": "Confirmer : un SPI supérieur à 1 indique que le projet tiendra sa date",
+        "en": "Confirm: an SPI above 1 shows the project will meet its date"
+      },
+      {
+        "fr": "Expliquer que le SPI ignore le chemin critique et analyser l'échéancier pour mesurer l'impact réel sur la date de fin",
+        "en": "Explain that SPI ignores the critical path and analyze the schedule to measure the real impact on the end date"
+      },
+      {
+        "fr": "Rebaseliner immédiatement l'échéancier pour intégrer l'avance globale",
+        "en": "Immediately rebaseline the schedule to include the overall lead"
+      },
+      {
+        "fr": "Ajouter des ressources sur tous les lots non critiques",
+        "en": "Add resources to all non-critical packages"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "Le SPI (EV/PV) agrège la valeur du travail réalisé, sans distinguer le chemin critique : des gains sur des lots non critiques peuvent masquer un retard critique, seul déterminant de la date de fin. Il faut compléter par l'analyse du réseau (chemin critique, marges).",
+      "en": "SPI (EV/PV) aggregates the value of work done without distinguishing the critical path: gains on non-critical packages can mask a critical delay, which alone drives the end date. Complement it with network analysis (critical path, float)."
+    }
+  },
+  {
+    "id": "xd20",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-06",
+    "question": {
+      "fr": "Un fournisseur annonce un retard de deux jours sur une activité qui possède un seul jour de marge totale et dont un autre chemin est déjà très proche du chemin critique. Le chef de projet doit d'abord :",
+      "en": "A supplier announces a two-day delay on an activity that has only one day of total float, and another path is already very close to critical. The project manager should first:"
+    },
+    "options": [
+      {
+        "fr": "Considérer le retard comme absorbé puisque l'activité n'est pas sur le chemin critique",
+        "en": "Treat the delay as absorbed since the activity is not on the critical path"
+      },
+      {
+        "fr": "Ajouter deux jours à la fin du projet dans le rapport officiel",
+        "en": "Add two days to the project end date in the official report"
+      },
+      {
+        "fr": "Recalculer l'échéancier pour voir si le chemin critique change et l'effet sur la date de fin",
+        "en": "Recalculate the schedule to see whether the critical path changes and the effect on the end date"
+      },
+      {
+        "fr": "Remplacer immédiatement le fournisseur",
+        "en": "Replace the supplier immediately"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "fr": "Avec 1 jour de marge et 2 jours de retard, l'activité consomme sa marge et devient critique, voire prolonge le projet d'un jour ; un chemin quasi critique peut aussi basculer. Il faut recalculer le réseau avant de choisir une réponse (actions, risques, remplacement).",
+      "en": "With 1 day of float and a 2-day delay, the activity uses up its float and becomes critical, possibly extending the project by a day; a near-critical path may also take over. Recalculate the network before choosing a response (actions, risks, replacement)."
+    }
+  },
+  {
+    "id": "xd21",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-10",
+    "question": {
+      "fr": "Après trois semaines de retard, un chef de projet voudrait « mettre à jour discrètement » la référence de base de l'échéancier pour que le projet apparaisse de nouveau à l'heure. Quelle est la bonne démarche ?",
+      "en": "After a three-week slip, a project manager would like to \"quietly update\" the schedule baseline so the project looks on time again. What is the right approach?"
+    },
+    "options": [
+      {
+        "fr": "Mettre à jour la référence de base : un échéancier à jour est plus fiable",
+        "en": "Update the baseline: an up-to-date schedule is more reliable"
+      },
+      {
+        "fr": "Analyser les causes et options, puis passer par une demande de changement approuvée si la baseline doit changer",
+        "en": "Analyze causes and options, then use an approved change request if the baseline must change"
+      },
+      {
+        "fr": "Ajouter trois semaines de réserve de gestion dans l'échéancier",
+        "en": "Add three weeks of management reserve to the schedule"
+      },
+      {
+        "fr": "Ne rien faire tant que le sponsor ne pose pas la question",
+        "en": "Do nothing until the sponsor asks"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "La référence de base ne se modifie que par la maîtrise intégrée des changements. On analyse d'abord l'écart (causes, options, effets) ; si un rebaselining se justifie, il est soumis et approuvé — jamais pour masquer un écart, sinon on perd la capacité de mesurer la performance.",
+      "en": "The baseline only changes through integrated change control. Analyze the variance first (causes, options, effects); if a rebaseline is warranted, submit and obtain approval — never to hide a variance, or performance can no longer be measured."
+    }
+  },
+  {
+    "id": "xd22",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-06",
+    "question": {
+      "fr": "Le comité de direction demande : « quelle est la probabilité de livrer avant le 15 décembre ? ». Les durées de l'échéancier sont incertaines et plusieurs chemins sont proches. Quelle technique répond le mieux à cette question ?",
+      "en": "The executive board asks, \"what is the probability of delivering before December 15?\" Schedule durations are uncertain and several paths are close. Which technique best answers this?"
+    },
+    "options": [
+      {
+        "fr": "La simulation de Monte-Carlo appliquée à l'échéancier",
+        "en": "Monte Carlo simulation applied to the schedule"
+      },
+      {
+        "fr": "L'estimation analogique de la durée totale",
+        "en": "Analogous estimating of total duration"
+      },
+      {
+        "fr": "Le calcul du chemin critique en valeurs déterministes",
+        "en": "Critical path calculation with deterministic values"
+      },
+      {
+        "fr": "L'analyse de la valeur acquise (EVM)",
+        "en": "Earned value analysis (EVM)"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "fr": "La simulation de Monte-Carlo exécute l'échéancier des milliers de fois avec des durées aléatoires issues de distributions : elle fournit une distribution de probabilités des dates de fin (ex. 70 % de chances avant le 15 décembre). Le CPM déterministe donne une seule date.",
+      "en": "Monte Carlo simulation runs the schedule thousands of times with random durations drawn from distributions: it yields a probability distribution of end dates (e.g., 70% chance before December 15). Deterministic CPM gives one date."
+    }
+  },
+  {
+    "id": "xd23",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-06",
+    "question": {
+      "fr": "Selon la méthode de la chaîne critique (critical chain), quel est le rôle d'un tampon d'alimentation (feeding buffer) ?",
+      "en": "According to the critical chain method, what is the role of a feeding buffer?"
+    },
+    "options": [
+      {
+        "fr": "Protéger la date de fin du projet en cas de dépassement de la chaîne critique",
+        "en": "Protect the project end date in case the critical chain overruns"
+      },
+      {
+        "fr": "Protéger la chaîne critique des retards des chemins non critiques qui l'alimentent",
+        "en": "Protect the critical chain from delays of the non-critical paths feeding it"
+      },
+      {
+        "fr": "Réserver du budget pour les risques inconnus",
+        "en": "Set aside budget for unknown risks"
+      },
+      {
+        "fr": "Remplacer la marge totale sur chaque activité",
+        "en": "Replace the total float on every activity"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "Le tampon d'alimentation est placé là où un chemin non critique rejoint la chaîne critique, pour que ses retards ne la perturbent pas. Le tampon de projet (en fin de chaîne critique) protège la date de fin. Les tampons agrègent les marges de sécurité au lieu de les disperser dans chaque tâche.",
+      "en": "A feeding buffer sits where a non-critical path joins the critical chain so its delays do not disrupt it. The project buffer (at the end of the critical chain) protects the end date. Buffers aggregate safety margins instead of scattering them across tasks."
+    }
+  },
+  {
+    "id": "xd24",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-06",
+    "question": {
+      "fr": "Le sponsor veut gagner dix jours. L'analyse a déjà été faite : la compression par ajout de ressources coûterait 18 000 € avec un risque faible ; le chevauchement des tests serait gratuit mais présente 60 % de probabilité de reprise coûteuse. Le budget approuvé n'inclut pas ces 18 000 €. Quelle est la meilleure suite ?",
+      "en": "The sponsor wants to save ten days. The analysis is done: crashing would cost €18,000 with low risk; overlapping the tests would be free but carries a 60% probability of costly rework. The approved budget does not include the €18,000. What is the best next step?"
+    },
+    "options": [
+      {
+        "fr": "Appliquer le chevauchement : il ne coûte rien",
+        "en": "Apply the overlap: it costs nothing"
+      },
+      {
+        "fr": "Appliquer la compression par ajout de ressources et puiser dans la réserve de gestion sans en informer personne",
+        "en": "Apply crashing and draw on management reserve without telling anyone"
+      },
+      {
+        "fr": "Refuser toute compression : elle dépasse le budget approuvé",
+        "en": "Refuse any compression: it exceeds the approved budget"
+      },
+      {
+        "fr": "Présenter les options chiffrées au sponsor, recommander le crashing via une demande de changement (baseline des coûts modifiée)",
+        "en": "Present the quantified options to the sponsor, recommend crashing via a change request (cost baseline changes)"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "fr": "Les options sont déjà analysées : le rôle du chef de projet est de recommander (ici la moins risquée) et de faire approuver par la maîtrise des changements, car la référence des coûts évolue. L'utilisation de la réserve de gestion exige l'aval du sponsor/gouvernance. Un risque de 60 % de reprise rend le chevauchement peu attractif.",
+      "en": "The options are already analyzed: the project manager’s job is to recommend (here the lower-risk one) and have it approved via change control, as the cost baseline changes. Using management reserve requires sponsor/governance approval. A 60% rework probability makes overlap unattractive."
+    }
+  },
+  {
+    "id": "xd25",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-06",
+    "question": {
+      "fr": "Un projet d'importation dépend du dédouanement d'un équipement critique, attendu dans cinq semaines. L'administration vient d'annoncer un allongement des délais de traitement pour des dossiers similaires. L'échéancier actuel montre un SPI de 1,00 et aucun retard. Le sponsor juge qu'il n'y a rien à faire. Quelle est la meilleure action ?",
+      "en": "An import project depends on customs clearance of critical equipment, expected in five weeks. The administration has just announced longer processing times for similar files. The current schedule shows an SPI of 1.00 and no delays. The sponsor sees nothing to do. What is the best action?"
+    },
+    "options": [
+      {
+        "fr": "Suivre la position du sponsor : aucun retard n'est constaté",
+        "en": "Follow the sponsor’s position: no delay is observed"
+      },
+      {
+        "fr": "Réévaluer l'exposition de cette dépendance externe, simuler les scénarios d'impact et préparer des réponses",
+        "en": "Reassess the exposure of this external dependency, model impact scenarios and prepare responses"
+      },
+      {
+        "fr": "Repousser immédiatement la date de fin d'un mois dans la référence de base",
+        "en": "Immediately push the baseline end date back one month"
+      },
+      {
+        "fr": "Ajouter une réserve pour aléas à toutes les activités du projet",
+        "en": "Add contingency to every activity in the project"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "Le SPI mesure le passé ; une dépendance externe dont le délai se dégrade est un risque futur. On quantifie l'exposition (scénarios, probabilités, effet sur le chemin critique) puis on prépare des réponses (plan B, accélération de la demande, réserve ciblée). Repousser la date ou gonfler tout le projet est disproportionné et non documenté.",
+      "en": "SPI measures the past; an external dependency whose lead time is deteriorating is a future risk. Quantify the exposure (scenarios, probabilities, effect on the critical path) then prepare responses (plan B, expediting, targeted reserve). Moving the date or padding everything is disproportionate and undocumented."
+    }
+  },
+  {
+    "id": "xd26",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-06",
+    "question": {
+      "fr": "Toutes les activités du chemin critique sont terminées. Une activité non critique, mais obligatoire pour une exigence réglementaire de mise en service, a 5 jours de marge, alors que son fournisseur annonce 7 jours de retard. Le sponsor déclare : « le chemin critique est terminé, nous sommes protégés ». Quelle est la meilleure réponse ?",
+      "en": "All critical-path activities are complete. A non-critical activity, mandatory for a regulatory go-live requirement, has 5 days of float, while its supplier announces a 7-day delay. The sponsor says, \"the critical path is done, we are safe.\" What is the best response?"
+    },
+    "options": [
+      {
+        "fr": "Confirmer : seul le chemin critique détermine la date de fin",
+        "en": "Confirm: only the critical path determines the end date"
+      },
+      {
+        "fr": "Recalculer : 7 jours de retard pour 5 de marge en font un nouveau chemin critique (+2 jours)",
+        "en": "Recalculate: 7 days late against 5 of float makes it a new critical path (+2 days)"
+      },
+      {
+        "fr": "Appliquer immédiatement un crashing sur l'ensemble du projet",
+        "en": "Immediately crash the entire project"
+      },
+      {
+        "fr": "Noter le risque dans le registre et poursuivre selon le plan",
+        "en": "Log the risk in the register and continue per plan"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "Le chemin critique n'est pas figé : quand une activité dépasse sa marge, elle devient critique. Ici 7 − 5 = 2 jours de dépassement, sur une activité obligatoire avant le lancement. Il faut recalculer, informer le sponsor de l'effet réel et décider des actions (accélérer le fournisseur, etc.).",
+      "en": "The critical path is not fixed: when an activity exceeds its float, it becomes critical. Here 7 − 5 = 2 days over, on an activity required before launch. Recalculate, inform the sponsor of the real effect and decide actions (expedite the supplier, etc.)."
+    }
+  },
+  {
+    "id": "xd27",
+    "domain": "people",
+    "difficulty": "hard",
+    "ecoTask": "process-06",
+    "question": {
+      "fr": "Les indicateurs sont verts (SPI 0,97, aucun retard critique), mais deux experts travaillent à plus de 130 % de leur capacité depuis plusieurs mois pour tenir les dates, et une phase d'intégration complexe démarre dans quatre semaines. Le sponsor est satisfait. Quelle est la meilleure action ?",
+      "en": "Indicators are green (SPI 0.97, no critical delay), but two experts have been working at over 130% of capacity for months to hold the dates, and a complex integration phase starts in four weeks. The sponsor is satisfied. What is the best action?"
+    },
+    "options": [
+      {
+        "fr": "Ne rien changer : les indicateurs sont proches de 1",
+        "en": "Change nothing: the indicators are close to 1"
+      },
+      {
+        "fr": "Évaluer la durabilité de cette performance et le risque de surcharge, puis proposer des options au sponsor",
+        "en": "Assess the sustainability of this performance and the overload risk, then propose options to the sponsor"
+      },
+      {
+        "fr": "Ajouter des ressources à toutes les activités critiques",
+        "en": "Add resources to all critical activities"
+      },
+      {
+        "fr": "Réduire immédiatement la charge des experts, quel qu'en soit l'effet sur l'échéancier",
+        "en": "Immediately cut the experts’ load, whatever the effect on the schedule"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "Des indicateurs corrects peuvent reposer sur une surcharge non soutenable : c'est un risque futur (qualité, rotation, retard à l'intégration). On le quantifie et on propose des options documentées au sponsor. Supprimer la surcharge sans analyse peut casser l'échéancier ; ajouter des ressources partout est non ciblé.",
+      "en": "Healthy-looking indicators may rest on unsustainable overload — a future risk (quality, attrition, integration delay). Quantify it and propose documented options to the sponsor. Removing the overload without analysis may break the schedule; adding resources everywhere is untargeted."
+    }
+  },
+  {
+    "id": "xd28",
+    "domain": "process",
+    "difficulty": "medium",
+    "ecoTask": "process-06",
+    "question": {
+      "fr": "Dans la planification de l'échéancier, l'équipe ajoute une durée supplémentaire de 10 jours à des activités pour couvrir des risques déjà identifiés. Comment cette durée est-elle traitée ?",
+      "en": "In schedule planning, the team adds 10 extra days to activities to cover risks already identified. How is this extra duration treated?"
+    },
+    "options": [
+      {
+        "fr": "Une réserve pour aléas de l'échéancier, intégrée à la baseline et suivie à sa consommation",
+        "en": "A schedule contingency reserve, built into the baseline and tracked as it is used"
+      },
+      {
+        "fr": "C'est une réserve de gestion hors référence de base, utilisable sans autorisation",
+        "en": "It is a management reserve outside the baseline, usable without approval"
+      },
+      {
+        "fr": "C'est une marge libre qui peut être consommée par n'importe quelle activité",
+        "en": "It is free float that any activity may consume"
+      },
+      {
+        "fr": "C'est du gold plating à supprimer",
+        "en": "It is gold plating to be removed"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "fr": "La réserve pour aléas (contingency) couvre des risques IDENTIFIÉS : elle est intégrée à l'échéancier/référence de base, liée aux risques, et sa consommation est documentée. La réserve de gestion, elle, couvre les inconnus non identifiés et nécessite une autorisation.",
+      "en": "Contingency covers IDENTIFIED risks: it is built into the schedule/baseline, tied to risks, and its use is documented. Management reserve covers unidentified unknowns and requires authorization."
+    }
+  },
+  {
+    "id": "xb01",
+    "domain": "business",
+    "difficulty": "medium",
+    "ecoTask": "business-02",
+    "question": {
+      "fr": "Un projet exige un investissement de 400 000 € et devrait générer 500 000 € de bénéfices totaux. Quel est son retour sur investissement (ROI) ?",
+      "en": "A project requires a €400,000 investment and is expected to generate €500,000 in total benefits. What is its return on investment (ROI)?"
+    },
+    "options": [
+      {
+        "fr": "20 %",
+        "en": "20%"
+      },
+      {
+        "fr": "25 %",
+        "en": "25%"
+      },
+      {
+        "fr": "80 %",
+        "en": "80%"
+      },
+      {
+        "fr": "125 %",
+        "en": "125%"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "ROI = (bénéfices − coût) / coût = (500 000 − 400 000) / 400 000 = 25 %. 125 % est le rapport bénéfices/coût (BCR = 1,25) et 20 % divise par les bénéfices au lieu du coût : deux pièges fréquents.",
+      "en": "ROI = (benefits − cost) / cost = (500,000 − 400,000) / 400,000 = 25%. 125% is the benefit/cost ratio (BCR = 1.25) and 20% divides by benefits instead of cost — two common traps."
+    }
+  },
+  {
+    "id": "xb02",
+    "domain": "business",
+    "difficulty": "hard",
+    "ecoTask": "business-02",
+    "question": {
+      "fr": "Deux projets mutuellement exclusifs ont le même ROI de 30 %, mais le projet A investit 200 000 € et le projet B 2 000 000 €. Le sponsor veut maximiser la valeur financière créée pour l'organisation. Quel indicateur est le plus pertinent pour les départager ?",
+      "en": "Two mutually exclusive projects have the same ROI of 30%, but project A invests €200,000 and project B €2,000,000. The sponsor wants to maximize the financial value created for the organization. Which indicator is the most relevant to separate them?"
+    },
+    "options": [
+      {
+        "fr": "Le délai de récupération (payback)",
+        "en": "Payback period"
+      },
+      {
+        "fr": "La VAN (NPV) : elle exprime la valeur créée en montant, actualisée",
+        "en": "NPV: it expresses the value created in monetary terms, discounted"
+      },
+      {
+        "fr": "Un second calcul de ROI avec une autre formule",
+        "en": "A second ROI calculation with another formula"
+      },
+      {
+        "fr": "Le coût réel (AC) déjà engagé",
+        "en": "Actual cost (AC) already incurred"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "Le ROI est un pourcentage : il ne tient pas compte de la taille de l'investissement ni du temps. La VAN actualise les flux et donne la valeur absolue créée : à ROI égal, le projet B crée beaucoup plus de valeur en montant. Le coût réel est un coût engagé, pas un critère de choix.",
+      "en": "ROI is a percentage: it ignores investment size and timing. NPV discounts the cash flows and gives the absolute value created: with equal ROI, project B creates far more value in absolute terms. Actual cost is incurred cost, not a selection criterion."
+    }
+  },
+  {
+    "id": "xb03",
+    "domain": "business",
+    "difficulty": "medium",
+    "ecoTask": "business-02",
+    "question": {
+      "fr": "Quelle est la principale limite du délai de récupération (payback period) comme critère de sélection de projets ?",
+      "en": "What is the main limitation of the payback period as a project selection criterion?"
+    },
+    "options": [
+      {
+        "fr": "Il ne peut pas être calculé pour un projet rentable",
+        "en": "It cannot be computed for a profitable project"
+      },
+      {
+        "fr": "Il ignore les flux générés après la récupération de l'investissement",
+        "en": "It ignores cash flows generated after the investment is recovered"
+      },
+      {
+        "fr": "Il exige de connaître le taux d'actualisation exact",
+        "en": "It requires knowing the exact discount rate"
+      },
+      {
+        "fr": "Il mesure uniquement le risque technique",
+        "en": "It only measures technical risk"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "Le payback indique en combien de temps on récupère la mise initiale : utile pour la liquidité ou un contexte très incertain, mais il ignore les bénéfices ultérieurs et (dans sa forme simple) l'actualisation. Il ne permet donc pas de comparer la valeur totale créée.",
+      "en": "Payback tells how fast the initial outlay is recovered: useful for liquidity or very uncertain contexts, but it ignores later benefits and (in its simple form) discounting. It cannot compare total value created."
+    }
+  },
+  {
+    "id": "xb04",
+    "domain": "business",
+    "difficulty": "hard",
+    "ecoTask": "business-02",
+    "question": {
+      "fr": "Deux projets mutuellement exclusifs : A (TRI 18 %, VAN 1,2 M€) et B (TRI 25 %, VAN 0,4 M€). Le taux d'actualisation est de 10 % et l'organisation cherche à maximiser la valeur créée. Lequel choisir ?",
+      "en": "Two mutually exclusive projects: A (IRR 18%, NPV €1.2M) and B (IRR 25%, NPV €0.4M). The discount rate is 10% and the organization wants to maximize value created. Which should be chosen?"
+    },
+    "options": [
+      {
+        "fr": "B, car son taux de rentabilité interne est le plus élevé",
+        "en": "B, because its internal rate of return is the highest"
+      },
+      {
+        "fr": "A : sa VAN est la plus élevée et les deux dépassent le taux d'actualisation",
+        "en": "A: its NPV is the highest and both exceed the discount rate"
+      },
+      {
+        "fr": "Aucun : un TRI supérieur à 10 % n'est pas suffisant",
+        "en": "Neither: an IRR above 10% is not enough"
+      },
+      {
+        "fr": "Les deux : ils sont indépendants",
+        "en": "Both: they are independent"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "Pour des projets mutuellement exclusifs et un objectif de création de valeur, la VAN prime : A ajoute 1,2 M€ contre 0,4 M€. Un TRI plus élevé sur un investissement plus petit ou plus court ne signifie pas plus de valeur absolue.",
+      "en": "For mutually exclusive projects and a value-creation goal, NPV prevails: A adds €1.2M versus €0.4M. A higher IRR on a smaller or shorter investment does not mean more absolute value."
+    }
+  },
+  {
+    "id": "xb05",
+    "domain": "business",
+    "difficulty": "hard",
+    "ecoTask": "business-02",
+    "question": {
+      "fr": "Un projet coûte 100 000 € aujourd'hui et génère 60 000 € de bénéfices à la fin de l'année 1 puis 60 000 € à la fin de l'année 2. Taux d'actualisation : 10 %. Quelle est approximativement la VAN et quelle décision en découle ?",
+      "en": "A project costs €100,000 today and generates €60,000 at the end of year 1 and €60,000 at the end of year 2. Discount rate: 10%. What is approximately the NPV and what decision follows?"
+    },
+    "options": [
+      {
+        "fr": "+20 000 € : accepter",
+        "en": "+€20,000: accept"
+      },
+      {
+        "fr": "−40 000 € : rejeter",
+        "en": "−€40,000: reject"
+      },
+      {
+        "fr": "+4 100 € environ : accepter, marge mince",
+        "en": "About +€4,100: accept, thin margin"
+      },
+      {
+        "fr": "+120 000 € : accepter",
+        "en": "+€120,000: accept"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "fr": "VAN = −100 000 + 60 000/1,10 + 60 000/1,10² ≈ −100 000 + 54 545 + 49 587 = +4 132 €. Positive → crée de la valeur au-delà du taux exigé, mais la marge est mince. +20 000 € oublierait l'actualisation (somme 120 000 − 100 000).",
+      "en": "NPV = −100,000 + 60,000/1.10 + 60,000/1.10² ≈ −100,000 + 54,545 + 49,587 = +€4,132. Positive → creates value above the required rate, but the margin is thin. +€20,000 would ignore discounting (120,000 − 100,000)."
+    }
+  },
+  {
+    "id": "xb06",
+    "domain": "business",
+    "difficulty": "medium",
+    "ecoTask": "process-05",
+    "question": {
+      "fr": "Une organisation souscrit un abonnement annuel à un logiciel en ligne (SaaS) pour son projet, au lieu d'acheter des serveurs et des licences. Comment ces dépenses sont-elles généralement classées ?",
+      "en": "An organization takes out an annual online software (SaaS) subscription for its project rather than buying servers and licenses. How is this spending generally classified?"
+    },
+    "options": [
+      {
+        "fr": "Dépenses d'investissement (CapEx)",
+        "en": "Capital expenditure (CapEx)"
+      },
+      {
+        "fr": "Dépenses d'exploitation (OpEx)",
+        "en": "Operating expenditure (OpEx)"
+      },
+      {
+        "fr": "Réserve pour imprévus",
+        "en": "Contingency reserve"
+      },
+      {
+        "fr": "Réserve de gestion",
+        "en": "Management reserve"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "L'achat d'actifs durables (serveurs, licences perpétuelles) est un CapEx amorti sur plusieurs années ; un abonnement récurrent est une charge d'exploitation (OpEx). Cette distinction influence le financement, la fiscalité et le choix de solution. Les réserves ne sont pas des types de dépenses.",
+      "en": "Buying durable assets (servers, perpetual licenses) is CapEx amortized over years; a recurring subscription is an operating expense (OpEx). The distinction affects funding, taxation and solution choice. Reserves are not spending types."
+    }
+  },
+  {
+    "id": "xb07",
+    "domain": "process",
+    "difficulty": "medium",
+    "ecoTask": "process-05",
+    "question": {
+      "fr": "Le chef de projet rédige le plan de management des coûts. Que doit-on principalement y définir ?",
+      "en": "The project manager is writing the cost management plan. What should it mainly define?"
+    },
+    "options": [
+      {
+        "fr": "Le coût exact de chaque activité du projet",
+        "en": "The exact cost of each project activity"
+      },
+      {
+        "fr": "Les règles d'estimation, de budgétisation, de suivi et de maîtrise des coûts (seuils, précision, formats)",
+        "en": "The rules for estimating, budgeting, monitoring and controlling costs (thresholds, accuracy, formats)"
+      },
+      {
+        "fr": "Les bénéfices attendus du business case",
+        "en": "The business case’s expected benefits"
+      },
+      {
+        "fr": "Les coûts réels déjà engagés",
+        "en": "The actual costs already incurred"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "Le plan de management des coûts décrit COMMENT les coûts seront planifiés, estimés, budgétisés, gérés et maîtrisés — pas leurs montants. Les montants figurent dans les estimations et la référence des coûts ; les bénéfices dans le business case.",
+      "en": "The cost management plan describes HOW costs will be planned, estimated, budgeted, managed and controlled — not their amounts. Amounts live in the estimates and the cost baseline; benefits in the business case."
+    }
+  },
+  {
+    "id": "xb08",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-05",
+    "question": {
+      "fr": "Les estimations des lots de travaux totalisent 900 000 €. La réserve pour aléas (risques identifiés) est de 100 000 € et la réserve de gestion (inconnus non identifiés) de 80 000 €. Quelle est la référence des coûts (cost baseline) et quel est le budget total du projet ?",
+      "en": "Work-package estimates total €900,000. Contingency reserve (identified risks) is €100,000 and management reserve (unidentified unknowns) is €80,000. What are the cost baseline and the total project budget?"
+    },
+    "options": [
+      {
+        "fr": "Baseline 900 000 € ; budget 980 000 €",
+        "en": "Baseline €900,000; budget €980,000"
+      },
+      {
+        "fr": "Baseline 1 000 000 € ; budget 1 080 000 €",
+        "en": "Baseline €1,000,000; budget €1,080,000"
+      },
+      {
+        "fr": "Baseline 1 080 000 € ; budget 1 080 000 €",
+        "en": "Baseline €1,080,000; budget €1,080,000"
+      },
+      {
+        "fr": "Baseline 1 000 000 € ; budget 1 000 000 €",
+        "en": "Baseline €1,000,000; budget €1,000,000"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "Cost baseline = estimations + réserves pour aléas = 900 000 + 100 000 = 1 000 000 €. Budget du projet = baseline + réserve de gestion = 1 080 000 €. La réserve de gestion est hors baseline et son usage exige une approbation.",
+      "en": "Cost baseline = estimates + contingency = 900,000 + 100,000 = €1,000,000. Project budget = baseline + management reserve = €1,080,000. Management reserve is outside the baseline and needs approval to be used."
+    }
+  },
+  {
+    "id": "xb09",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-05",
+    "question": {
+      "fr": "Un risque déjà inscrit au registre des risques, avec une réponse planifiée, se matérialise et coûte 30 000 €. Un événement totalement imprévu survient en parallèle et coûte 50 000 €. Quelles réserves sont mobilisées ?",
+      "en": "A risk already in the risk register, with a planned response, occurs and costs €30,000. A completely unforeseen event occurs at the same time and costs €50,000. Which reserves are used?"
+    },
+    "options": [
+      {
+        "fr": "Les deux sont couverts par la réserve de gestion, sans autre formalité",
+        "en": "Both are covered by the management reserve with no further formality"
+      },
+      {
+        "fr": "Les deux sont couverts par la réserve pour aléas",
+        "en": "Both are covered by the contingency reserve"
+      },
+      {
+        "fr": "30 000 € par la réserve de gestion, 50 000 € par la réserve pour aléas",
+        "en": "€30,000 from management reserve, €50,000 from contingency"
+      },
+      {
+        "fr": "30 k€ en réserve pour aléas (risque identifié) ; 50 k€ en réserve de gestion, avec approbation",
+        "en": "€30k from contingency (identified risk); €50k from management reserve, with approval"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "fr": "Risque identifié → réserve pour aléas (« inconnus connus », dans la baseline). Événement imprévu → réserve de gestion (« inconnus inconnus », hors baseline), dont l'usage passe par une approbation et un changement de la baseline.",
+      "en": "Identified risk → contingency reserve (\"known unknowns\", inside the baseline). Unforeseen event → management reserve (\"unknown unknowns\", outside the baseline), whose use requires approval and a baseline change."
+    }
+  },
+  {
+    "id": "xb10",
+    "domain": "process",
+    "difficulty": "medium",
+    "ecoTask": "process-05",
+    "question": {
+      "fr": "Lors d'une étude de faisabilité, le périmètre est à peine esquissé et l'on doit estimer très tôt l'enveloppe financière. Quel type d'estimation est approprié, avec quelle fourchette d'incertitude typique ?",
+      "en": "In a feasibility study, scope is barely sketched and a financial envelope must be estimated very early. Which type of estimate is appropriate, with what typical uncertainty range?"
+    },
+    "options": [
+      {
+        "fr": "Estimation définitive, −5 % à +10 %",
+        "en": "Definitive estimate, −5% to +10%"
+      },
+      {
+        "fr": "Estimation budgétaire, −10 % à +25 %",
+        "en": "Budget estimate, −10% to +25%"
+      },
+      {
+        "fr": "Estimation d'ordre de grandeur (ROM), ≈ −25 % à +75 %",
+        "en": "Rough order of magnitude (ROM), ≈ −25% to +75%"
+      },
+      {
+        "fr": "Estimation de contrôle, ±1 %",
+        "en": "Control estimate, ±1%"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "fr": "Plus le périmètre est flou, plus l'estimation est large : ROM très tôt (≈ −25/+75 %), budgétaire ensuite (≈ −10/+25 %), définitive quand la définition est avancée (≈ −5/+10 %). La précision s'affine avec l'élaboration progressive.",
+      "en": "The vaguer the scope, the wider the estimate: ROM very early (≈ −25/+75%), budget later (≈ −10/+25%), definitive when definition is advanced (≈ −5/+10%). Accuracy improves with progressive elaboration."
+    }
+  },
+  {
+    "id": "xb11",
+    "domain": "process",
+    "difficulty": "medium",
+    "ecoTask": "process-05",
+    "question": {
+      "fr": "Quelle affirmation décrit le mieux la relation entre définition du périmètre et précision des estimations de coût ?",
+      "en": "Which statement best describes the relationship between scope definition and cost-estimate accuracy?"
+    },
+    "options": [
+      {
+        "fr": "Plus le périmètre est défini, plus la fourchette d'incertitude se resserre",
+        "en": "The more defined the scope, the narrower the uncertainty range"
+      },
+      {
+        "fr": "La définition du périmètre n'influence pas la précision",
+        "en": "Scope definition does not affect accuracy"
+      },
+      {
+        "fr": "Plus le périmètre est défini, plus l'estimation devient imprécise",
+        "en": "The more defined the scope, the less accurate the estimate"
+      },
+      {
+        "fr": "Une estimation ROM est généralement plus précise qu'une estimation définitive",
+        "en": "A ROM estimate is generally more accurate than a definitive one"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "fr": "La précision augmente avec la connaissance du périmètre, des quantités et des spécifications : on passe d'une estimation d'ordre de grandeur à budgétaire puis définitive. C'est l'élaboration progressive.",
+      "en": "Accuracy rises with knowledge of scope, quantities and specifications: from rough order of magnitude to budget to definitive. This is progressive elaboration."
+    }
+  },
+  {
+    "id": "xb12",
+    "domain": "process",
+    "difficulty": "medium",
+    "ecoTask": "process-05",
+    "question": {
+      "fr": "Des données historiques fiables montrent que l'installation d'un réseau coûte en moyenne 6 500 € par poste de travail. Le projet prévoit 240 postes, soit 1,56 M€. Quelle technique d'estimation des coûts est utilisée ?",
+      "en": "Reliable historical data show that installing a network costs on average €6,500 per workstation. The project covers 240 workstations, i.e., €1.56M. Which cost-estimating technique is used?"
+    },
+    "options": [
+      {
+        "fr": "L'estimation analogique",
+        "en": "Analogous estimating"
+      },
+      {
+        "fr": "L'estimation paramétrique",
+        "en": "Parametric estimating"
+      },
+      {
+        "fr": "L'estimation à trois points",
+        "en": "Three-point estimating"
+      },
+      {
+        "fr": "L'analyse des réserves",
+        "en": "Reserve analysis"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "L'estimation paramétrique utilise une relation statistique entre des données historiques et une variable (coût unitaire × quantité). 6 500 € × 240 = 1,56 M€. L'analogique s'appuie sur un projet comparable global, sans paramètre unitaire.",
+      "en": "Parametric estimating uses a statistical relationship between historical data and a variable (unit cost × quantity). €6,500 × 240 = €1.56M. Analogous relies on an overall comparable project, with no unit parameter."
+    }
+  },
+  {
+    "id": "xb13",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-05",
+    "question": {
+      "fr": "L'organisation plafonne le financement du projet à 4 M€ par an. La planification montre un besoin de 5 M€ en année 2. Quelle technique est principalement utilisée pour résoudre cet écart ?",
+      "en": "The organization caps project funding at €4M per year. Planning shows a €5M need in year 2. Which technique is mainly used to resolve this gap?"
+    },
+    "options": [
+      {
+        "fr": "La réconciliation des limites de financement : replanifier le travail pour lisser les dépenses",
+        "en": "Funding limit reconciliation: reschedule work to smooth spending"
+      },
+      {
+        "fr": "L'analyse des tendances",
+        "en": "Trend analysis"
+      },
+      {
+        "fr": "L'analyse du coût de la qualité",
+        "en": "Cost of quality analysis"
+      },
+      {
+        "fr": "L'estimation paramétrique",
+        "en": "Parametric estimating"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "fr": "La réconciliation des limites de financement compare les dépenses planifiées aux plafonds de financement et conduit à ajuster l'échéancier (voire le périmètre) pour que les dépenses restent compatibles. Elle précède la finalisation de la référence des coûts.",
+      "en": "Funding limit reconciliation compares planned spending to funding ceilings and leads to adjusting the schedule (or scope) so spending fits. It precedes finalizing the cost baseline."
+    }
+  },
+  {
+    "id": "xb14",
+    "domain": "process",
+    "difficulty": "medium",
+    "ecoTask": "process-07",
+    "question": {
+      "fr": "Dans le coût de la qualité (COQ), lequel de ces éléments relève du coût de non-conformité ?",
+      "en": "In the cost of quality (COQ), which of these items is a cost of non-conformance?"
+    },
+    "options": [
+      {
+        "fr": "La formation des équipes aux normes de qualité",
+        "en": "Training teams on quality standards"
+      },
+      {
+        "fr": "Les inspections et audits planifiés",
+        "en": "Planned inspections and audits"
+      },
+      {
+        "fr": "Les reprises de travail et réclamations sous garantie",
+        "en": "Rework and warranty claims"
+      },
+      {
+        "fr": "La conception de procédures de test",
+        "en": "Designing test procedures"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "fr": "COQ = coût de conformité (prévention : formation, procédures ; évaluation : inspections, audits) + coût de non-conformité (défaillances internes : reprises, rebuts ; externes : garanties, retours). Investir en prévention réduit généralement le coût total.",
+      "en": "COQ = cost of conformance (prevention: training, procedures; appraisal: inspections, audits) + cost of non-conformance (internal failures: rework, scrap; external: warranty, returns). Investing in prevention generally lowers total cost."
+    }
+  },
+  {
+    "id": "xb15",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-05",
+    "question": {
+      "fr": "Un an après l'approbation du budget, un nouvel auditeur interroge les hypothèses derrière une estimation de 250 000 €. Quel élément du dossier permet le mieux de justifier et de réviser cette estimation ?",
+      "en": "A year after budget approval, a new auditor questions the assumptions behind a €250,000 estimate. Which element of the file best allows justifying and revising this estimate?"
+    },
+    "options": [
+      {
+        "fr": "Le registre des risques",
+        "en": "The risk register"
+      },
+      {
+        "fr": "La base des estimations : méthode, hypothèses, contraintes et niveau de confiance",
+        "en": "The basis of estimates: method, assumptions, constraints and confidence level"
+      },
+      {
+        "fr": "Le journal des problèmes",
+        "en": "The issue log"
+      },
+      {
+        "fr": "Le rapport d'avancement mensuel",
+        "en": "The monthly status report"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "La base des estimations documente COMMENT l'estimation a été produite : méthode, hypothèses, contraintes, fourchette, niveau de confiance. Elle permet de comprendre, valider et réviser l'estimation lorsque le contexte change.",
+      "en": "The basis of estimates documents HOW the estimate was produced: method, assumptions, constraints, range, confidence level. It lets people understand, validate and revise the estimate when context changes."
+    }
+  },
+  {
+    "id": "xb16",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-05",
+    "question": {
+      "fr": "À un instant donné : PV = 300 k€, EV = 270 k€, AC = 330 k€. Quelle conclusion est exacte ?",
+      "en": "At a given point: PV = €300k, EV = €270k, AC = €330k. Which conclusion is correct?"
+    },
+    "options": [
+      {
+        "fr": "Le projet est en avance sur le planning et sous le budget",
+        "en": "The project is ahead of schedule and under budget"
+      },
+      {
+        "fr": "Le projet est en avance sur le planning mais au-dessus du budget",
+        "en": "The project is ahead of schedule but over budget"
+      },
+      {
+        "fr": "En retard (SPI = 0,90) et au-dessus du budget (CPI ≈ 0,82)",
+        "en": "Behind schedule (SPI = 0.90) and over budget (CPI ≈ 0.82)"
+      },
+      {
+        "fr": "Le projet est en retard mais sous le budget",
+        "en": "The project is behind schedule but under budget"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "fr": "SV = EV − PV = −30 k€ → SPI = 270/300 = 0,90 (retard). CV = EV − AC = −60 k€ → CPI = 270/330 ≈ 0,82 (dépassement). On a produit 270 k€ de valeur en dépensant 330 k€, alors que 300 k€ de travail étaient prévus.",
+      "en": "SV = EV − PV = −€30k → SPI = 270/300 = 0.90 (behind). CV = EV − AC = −€60k → CPI = 270/330 ≈ 0.82 (over budget). We earned €270k of value while spending €330k, with €300k of work planned."
+    }
+  },
+  {
+    "id": "xb17",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-05",
+    "question": {
+      "fr": "BAC = 1 200 k€, EV = 400 k€, AC = 500 k€. Les causes du dépassement sont structurelles et l'on s'attend à ce que la performance de coût actuelle se poursuive. Quelle est la prévision à l'achèvement (EAC) ?",
+      "en": "BAC = €1,200k, EV = €400k, AC = €500k. The causes of the overrun are structural and current cost performance is expected to continue. What is the estimate at completion (EAC)?"
+    },
+    "options": [
+      {
+        "fr": "1 300 k€",
+        "en": "€1,300k"
+      },
+      {
+        "fr": "1 500 k€",
+        "en": "€1,500k"
+      },
+      {
+        "fr": "1 200 k€",
+        "en": "€1,200k"
+      },
+      {
+        "fr": "1 700 k€",
+        "en": "€1,700k"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "CPI = EV/AC = 400/500 = 0,80. Si la performance actuelle se poursuit : EAC = BAC/CPI = 1 200/0,80 = 1 500 k€. 1 300 k€ = AC + (BAC − EV) correspond à un écart considéré comme atypique (qui ne se reproduira pas).",
+      "en": "CPI = EV/AC = 400/500 = 0.80. If current performance continues: EAC = BAC/CPI = 1,200/0.80 = €1,500k. €1,300k = AC + (BAC − EV) corresponds to a variance treated as atypical (will not recur)."
+    }
+  },
+  {
+    "id": "xb18",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-05",
+    "question": {
+      "fr": "BAC = 1 200 k€, EV = 400 k€, AC = 500 k€. On veut tenir le budget initial (BAC). Quel est l'indice de performance à l'achèvement (TCPI) et que signifie-t-il ?",
+      "en": "BAC = €1,200k, EV = €400k, AC = €500k. The goal is to stay within the original budget (BAC). What is the to-complete performance index (TCPI) and what does it mean?"
+    },
+    "options": [
+      {
+        "fr": "0,80 : l'équipe peut se permettre de dépenser davantage",
+        "en": "0.80: the team can afford to spend more"
+      },
+      {
+        "fr": "1,14 : chaque euro dépensé doit désormais produire 1,14 € de valeur",
+        "en": "1.14: each euro spent must now produce €1.14 of value"
+      },
+      {
+        "fr": "1,00 : le projet est exactement sur la trajectoire",
+        "en": "1.00: the project is exactly on track"
+      },
+      {
+        "fr": "0,88 : le projet est en avance",
+        "en": "0.88: the project is ahead"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "TCPI (sur BAC) = (BAC − EV)/(BAC − AC) = 800/700 ≈ 1,14. Comme le CPI actuel est de 0,80, tenir le budget exigerait une efficacité très supérieure à celle observée : objectif probablement irréaliste, à signaler.",
+      "en": "TCPI (on BAC) = (BAC − EV)/(BAC − AC) = 800/700 ≈ 1.14. Since current CPI is 0.80, staying on budget would demand efficiency far above what is observed: probably unrealistic, to be flagged."
+    }
+  },
+  {
+    "id": "xb19",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-05",
+    "question": {
+      "fr": "L'indice CPI cumulé du projet est de 0,98 et le sponsor trouve cela acceptable. Cependant, les CPI des trois dernières périodes sont de 0,89, 0,85 et 0,81. Quelle est la meilleure réponse du chef de projet ?",
+      "en": "The project’s cumulative CPI is 0.98 and the sponsor finds that acceptable. However, the CPI of the last three periods is 0.89, 0.85 and 0.81. What is the best response from the project manager?"
+    },
+    "options": [
+      {
+        "fr": "Confirmer : un CPI cumulé proche de 1 signifie que le budget est maîtrisé",
+        "en": "Confirm: a cumulative CPI near 1 means the budget is under control"
+      },
+      {
+        "fr": "Signaler la dégradation récente, la prolonger pour réviser l'EAC et en analyser les causes",
+        "en": "Flag the recent deterioration, extrapolate it to revise the EAC and analyze the causes"
+      },
+      {
+        "fr": "Remplacer la référence des coûts par les coûts réels",
+        "en": "Replace the cost baseline with actual costs"
+      },
+      {
+        "fr": "Utiliser la réserve de gestion pour remonter le CPI",
+        "en": "Use management reserve to bring the CPI back up"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "Le CPI cumulé lisse l'histoire et masque une dérive récente : l'analyse des tendances montre une dégradation continue (0,89 → 0,85 → 0,81). On actualise la prévision et on traite les causes tôt. Les réserves ne « corrigent » pas un indicateur et la baseline ne se remplace pas par les coûts réels.",
+      "en": "Cumulative CPI smooths history and masks a recent drift: trend analysis shows continuous deterioration (0.89 → 0.85 → 0.81). Update the forecast and address causes early. Reserves do not \"fix\" an indicator and the baseline is not replaced by actuals."
+    }
+  },
+  {
+    "id": "xb20",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-14",
+    "question": {
+      "fr": "Une prévision indique un dépassement de 8 % du budget. Pour le couvrir, un chef de projet envisage de prélever directement dans la réserve de gestion. Quelle est la bonne démarche ?",
+      "en": "A forecast shows an 8% budget overrun. To cover it, a project manager considers drawing directly from the management reserve. What is the right approach?"
+    },
+    "options": [
+      {
+        "fr": "Prélever la somme : il s'agit d'un budget du projet",
+        "en": "Draw the amount: it is project budget"
+      },
+      {
+        "fr": "Analyser les options, puis obtenir l'approbation du sponsor/de la gouvernance et mettre à jour la baseline par la maîtrise des changements",
+        "en": "Analyze options, then obtain sponsor/governance approval and update the baseline through change control"
+      },
+      {
+        "fr": "Réduire discrètement la qualité des livrables pour compenser",
+        "en": "Quietly reduce deliverable quality to compensate"
+      },
+      {
+        "fr": "Attendre la fin du projet pour régulariser",
+        "en": "Wait until the project ends to regularize"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "La réserve de gestion est hors baseline et contrôlée par le sponsor/la gouvernance : son utilisation passe par une approbation formelle et une mise à jour de la baseline. Dégrader la qualité en silence ou attendre la clôture sont des pratiques non conformes.",
+      "en": "Management reserve is outside the baseline and controlled by the sponsor/governance: using it requires formal approval and a baseline update. Silently cutting quality or waiting for closure is non-compliant practice."
+    }
+  },
+  {
+    "id": "xb21",
+    "domain": "process",
+    "difficulty": "medium",
+    "ecoTask": "process-05",
+    "question": {
+      "fr": "Les dépenses réelles dépassent régulièrement la référence des coûts. Quel est l'objectif du processus Maîtriser les coûts dans cette situation ?",
+      "en": "Actual spending regularly exceeds the cost baseline. What is the goal of the Control Costs process in this situation?"
+    },
+    "options": [
+      {
+        "fr": "Réduire systématiquement toutes les dépenses",
+        "en": "Systematically reduce all spending"
+      },
+      {
+        "fr": "Remplacer immédiatement la référence des coûts par les coûts réels",
+        "en": "Immediately replace the cost baseline with actual costs"
+      },
+      {
+        "fr": "Surveiller les coûts, identifier et analyser les écarts, puis recommander des actions ou changements",
+        "en": "Monitor costs, identify and analyze variances, then recommend actions or changes"
+      },
+      {
+        "fr": "Supprimer les réserves pour rétablir l'équilibre",
+        "en": "Remove the reserves to restore balance"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "fr": "Maîtriser les coûts = surveiller, comprendre les écarts, gérer les changements de la baseline. Pas de réaction aveugle (coupes générales), pas de réécriture de la baseline pour « faire disparaître » l'écart, pas de suppression des réserves.",
+      "en": "Control Costs = monitor, understand variances, manage baseline changes. No blind reactions (across-the-board cuts), no baseline rewrite to \"erase\" the variance, no removal of reserves."
+    }
+  },
+  {
+    "id": "xb22",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-05",
+    "question": {
+      "fr": "Le registre des risques contient deux risques chiffrés : A (probabilité 30 %, impact 100 k€) et B (probabilité 10 %, impact 400 k€). Quelle réserve pour aléas basée sur la valeur monétaire attendue (EMV) peut-on prévoir pour ces deux risques ?",
+      "en": "The risk register contains two quantified risks: A (30% probability, €100k impact) and B (10% probability, €400k impact). What contingency reserve based on expected monetary value (EMV) can be set for these two risks?"
+    },
+    "options": [
+      {
+        "fr": "500 k€",
+        "en": "€500k"
+      },
+      {
+        "fr": "70 k€",
+        "en": "€70k"
+      },
+      {
+        "fr": "130 k€",
+        "en": "€130k"
+      },
+      {
+        "fr": "40 k€",
+        "en": "€40k"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "EMV = probabilité × impact : A = 0,30 × 100 = 30 k€ ; B = 0,10 × 400 = 40 k€. Total = 70 k€. 500 k€ additionne les impacts bruts (sans probabilité) ; la réserve se dimensionne sur l'espérance, ajustée selon l'appétence au risque.",
+      "en": "EMV = probability × impact: A = 0.30 × 100 = €30k; B = 0.10 × 400 = €40k. Total = €70k. €500k adds raw impacts (ignoring probability); the reserve is sized on the expectation, adjusted for risk appetite."
+    }
+  },
+  {
+    "id": "xb23",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-05",
+    "question": {
+      "fr": "En milieu de projet, la direction réduit de 15 % l'enveloppe financière restante. Quelle est la meilleure démarche du chef de projet ?",
+      "en": "Midway through a project, management cuts the remaining funding envelope by 15%. What is the project manager’s best approach?"
+    },
+    "options": [
+      {
+        "fr": "Réduire de 15 % tous les lots de travaux de façon uniforme",
+        "en": "Cut every work package uniformly by 15%"
+      },
+      {
+        "fr": "Analyser les options (périmètre, échéancier, qualité) et leurs impacts, puis les soumettre aux décideurs via la maîtrise des changements",
+        "en": "Analyze the options (scope, schedule, quality) and their impacts, then submit them to decision-makers through change control"
+      },
+      {
+        "fr": "Continuer comme prévu et attendre le dépassement",
+        "en": "Carry on as planned and wait for the overrun"
+      },
+      {
+        "fr": "Arrêter immédiatement le projet",
+        "en": "Stop the project immediately"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "Une coupe subie se gère par des arbitrages éclairés : où perd-on le moins de valeur ? Quels livrables prioriser ? Le chef de projet instruit les options, quantifie les impacts, et les décideurs tranchent via la maîtrise des changements. Une coupe uniforme détruit la valeur ; continuer en ignorant la contrainte mène au dépassement.",
+      "en": "A cut that is imposed is handled through informed trade-offs: where do we lose the least value? Which deliverables to prioritize? The project manager frames options, quantifies impacts, and decision-makers choose via change control. A uniform cut destroys value; ignoring the constraint leads to an overrun."
+    }
+  },
+  {
+    "id": "xv01",
+    "domain": "people",
+    "difficulty": "medium",
+    "ecoTask": "people-11",
+    "question": {
+      "fr": "Une équipe répartie sur quatre fuseaux horaires tient toutes ses réunions à 8 h (heure du siège). Les collègues d'Asie participent à 22 h et se disent désavantagés ; la participation baisse, bien que les objectifs soient encore tenus. Que doit faire le chef de projet ?",
+      "en": "A team spread over four time zones holds all its meetings at 8 a.m. (headquarters time). Colleagues in Asia join at 10 p.m. and feel disadvantaged; participation drops, although objectives are still met. What should the project manager do?"
+    },
+    "options": [
+      {
+        "fr": "Maintenir l'horaire : les objectifs sont atteints",
+        "en": "Keep the schedule: objectives are being met"
+      },
+      {
+        "fr": "Alterner les horaires, partager l'inconfort équitablement et privilégier l'asynchrone quand c'est possible",
+        "en": "Rotate meeting times, share the inconvenience fairly and favor asynchronous work where possible"
+      },
+      {
+        "fr": "Demander aux équipes d'Asie de s'adapter car le client est au siège",
+        "en": "Ask the Asian teams to adapt because the client is at headquarters"
+      },
+      {
+        "fr": "Supprimer toutes les réunions communes",
+        "en": "Eliminate all joint meetings"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "L'équité et l'inclusion font partie du soutien aux équipes virtuelles : même si les résultats sont bons, une charge toujours portée par les mêmes dégrade l'engagement à long terme. On fait tourner les horaires, on réserve le temps réel aux sujets qui l'exigent et on s'appuie sur l'asynchrone.",
+      "en": "Fairness and inclusion are part of supporting virtual teams: even with good results, a burden always carried by the same people erodes long-term engagement. Rotate times, reserve real time for topics that need it, and rely on asynchronous work."
+    }
+  },
+  {
+    "id": "xv02",
+    "domain": "people",
+    "difficulty": "hard",
+    "ecoTask": "people-11",
+    "question": {
+      "fr": "Une décision d'architecture complexe doit être prise par des experts répartis sur trois continents, avec presque aucun créneau commun. Quelle approche favorise le mieux une décision de qualité, inclusive ?",
+      "en": "A complex architecture decision must be made by experts spread across three continents with almost no common slot. Which approach best fosters a high-quality, inclusive decision?"
+    },
+    "options": [
+      {
+        "fr": "Une visioconférence de quatre heures à un horaire qui arrange le plus grand nombre",
+        "en": "A four-hour video call at a time that suits the largest group"
+      },
+      {
+        "fr": "Laisser le responsable technique du siège décider seul",
+        "en": "Let the headquarters technical lead decide alone"
+      },
+      {
+        "fr": "Une proposition écrite, une période de commentaires asynchrone, puis une courte session en direct",
+        "en": "A written proposal, an asynchronous comment period, then a short live session"
+      },
+      {
+        "fr": "Voter par courriel sans aucune discussion",
+        "en": "Vote by email with no discussion"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "fr": "Combiner asynchrone (réflexion, traçabilité, accès égal) et court temps réel (levée des désaccords) est la pratique recommandée pour les équipes réparties : décision de meilleure qualité et participation équitable. Une longue réunion tardive pénalise toujours les mêmes ; décider seul exclut l'expertise.",
+      "en": "Combining asynchronous work (reflection, traceability, equal access) with a short live session (to resolve disagreements) is the recommended practice for distributed teams: better decisions and fair participation. A long late call penalizes the same people; deciding alone shuts out expertise."
+    }
+  },
+  {
+    "id": "xv03",
+    "domain": "people",
+    "difficulty": "medium",
+    "ecoTask": "people-12",
+    "question": {
+      "fr": "Dans une équipe virtuelle, les messages urgents restent parfois sans réponse pendant deux jours, ce qui crée des malentendus. Quelle action traite le mieux la cause ?",
+      "en": "In a virtual team, urgent messages sometimes go unanswered for two days, creating misunderstandings. Which action best addresses the cause?"
+    },
+    "options": [
+      {
+        "fr": "Définir ensemble des règles : canaux, délais de réponse, disponibilités et protocole d'urgence",
+        "en": "Agree on ground rules together: channels, response times, availability and an urgency protocol"
+      },
+      {
+        "fr": "Envoyer un rappel général chaque matin",
+        "en": "Send a general reminder every morning"
+      },
+      {
+        "fr": "Sanctionner publiquement les personnes qui répondent tard",
+        "en": "Publicly sanction those who reply late"
+      },
+      {
+        "fr": "Imposer l'usage d'un seul outil, sans discussion",
+        "en": "Mandate a single tool, without discussion"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "fr": "Les règles de fonctionnement de l'équipe, définies collectivement, clarifient les attentes (canaux, délais, disponibilité, urgence) et réduisent les malentendus. La sanction publique et l'imposition sans dialogue dégradent la confiance.",
+      "en": "Team ground rules, defined collectively, clarify expectations (channels, response times, availability, urgency) and reduce misunderstandings. Public sanctions and impositions without dialogue erode trust."
+    }
+  },
+  {
+    "id": "xv04",
+    "domain": "people",
+    "difficulty": "hard",
+    "ecoTask": "people-11",
+    "question": {
+      "fr": "Les membres à distance d'un projet hybride se sentent peu reconnus par rapport à ceux du siège : ils reçoivent moins d'informations informelles et sont rarement cités dans les succès. Quelle est la meilleure action du chef de projet ?",
+      "en": "Remote members of a hybrid project feel less recognized than headquarters staff: they receive less informal information and are rarely credited for successes. What is the project manager’s best action?"
+    },
+    "options": [
+      {
+        "fr": "Leur demander de venir davantage au siège",
+        "en": "Ask them to come to headquarters more often"
+      },
+      {
+        "fr": "Ne rien changer : c'est inhérent au travail à distance",
+        "en": "Change nothing: it is inherent to remote work"
+      },
+      {
+        "fr": "Des échanges individuels réguliers, une information ouverte à tous et une reconnaissance visible et équitable",
+        "en": "Regular one-to-ones, information open to all and visible, fair recognition"
+      },
+      {
+        "fr": "Réserver les décisions importantes aux personnes présentes au siège",
+        "en": "Reserve important decisions for people at headquarters"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "fr": "L'isolement et le biais de proximité se combattent par des pratiques délibérées : information accessible à tous, échanges réguliers, reconnaissance équitable. Obliger les gens à revenir ou réserver les décisions au siège accentue l'iniquité.",
+      "en": "Isolation and proximity bias are countered by deliberate practices: information accessible to all, regular check-ins, fair recognition. Forcing people back or keeping decisions at headquarters worsens inequity."
     }
   }
 ]
