@@ -15,8 +15,8 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
         en: 'Escalate the conflict to the project sponsor',
       },
       {
-        fr: 'Rencontrer les deux membres pour comprendre la source du conflit et faciliter une résolution collaborative',
-        en: 'Meet with both team members to understand the source of the conflict and facilitate a collaborative resolution',
+        fr: "Les rencontrer pour comprendre le conflit et faciliter une solution commune",
+        en: "Meet them to understand the conflict and facilitate a joint solution",
       },
       {
         fr: "Imposer sa propre décision technique pour mettre fin au débat",
@@ -42,8 +42,8 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
     },
     options: [
       {
-        fr: 'Organiser un entretien individuel pour comprendre la situation et identifier comment le soutenir',
-        en: 'Hold a one-on-one conversation to understand the situation and identify how to support them',
+        fr: "Avoir un entretien individuel pour comprendre et lui proposer un soutien",
+        en: "Hold a one-on-one to understand and offer support",
       },
       {
         fr: 'Signaler la baisse de performance au responsable fonctionnel',
@@ -96,8 +96,8 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
         en: 'Keep making the decisions to save project time',
       },
       {
-        fr: "Coacher l'équipe, clarifier les limites de délégation et l'encourager à décider progressivement elle-même",
-        en: 'Coach the team, clarify decision boundaries, and progressively encourage them to decide on their own',
+        fr: "Coacher l'équipe et clarifier ce qu'elle peut décider seule",
+        en: "Coach the team and clarify what it can decide on its own",
       },
       {
         fr: "Demander au Scrum Master de prendre toutes les décisions",
@@ -123,8 +123,8 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
     },
     options: [
       {
-        fr: "Adapter les rituels et outils de collaboration pour garantir l'inclusion de tous (horaires tournants, décisions documentées)",
-        en: 'Adapt collaboration rituals and tools to ensure everyone is included (rotating meeting times, documented decisions)',
+        fr: "Adapter les rituels pour inclure tous (horaires tournants, décisions écrites)",
+        en: "Adapt rituals to include everyone (rotating times, written decisions)",
       },
       {
         fr: "Lui demander de s'adapter aux horaires du siège",
@@ -154,8 +154,8 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
     },
     options: [
       {
-        fr: "Rencontrer la partie prenante pour comprendre ses préoccupations et ses attentes",
-        en: 'Meet the stakeholder to understand their concerns and expectations',
+        fr: "Le rencontrer pour comprendre ses préoccupations",
+        en: "Meet them to understand their concerns",
       },
       {
         fr: 'Demander au sponsor de la recadrer',
@@ -189,8 +189,8 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
         en: 'Let the team sort out its differences without intervening',
       },
       {
-        fr: 'Faciliter activement la communication, clarifier rôles et règles, et aider à résoudre les conflits',
-        en: 'Actively facilitate communication, clarify roles and ground rules, and help resolve conflicts',
+        fr: "Faciliter la communication, clarifier rôles et règles, résoudre les conflits",
+        en: "Facilitate communication, clarify roles and rules, resolve conflicts",
       },
       {
         fr: 'Recomposer immédiatement l’équipe',
@@ -216,7 +216,7 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
     },
     options: [
       { fr: 'Le diagramme de Gantt', en: 'The Gantt chart' },
-      { fr: 'La matrice RACI (matrice des responsabilités)', en: 'The RACI matrix (responsibility assignment matrix)' },
+      { fr: "Une matrice RACI", en: "A RACI matrix" },
       { fr: 'Le registre des hypothèses', en: 'The assumption log' },
       { fr: "L'organigramme de l'entreprise", en: 'The company org chart' },
     ],
@@ -266,8 +266,8 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
     },
     options: [
       {
-        fr: 'Recentrer le daily sur son objectif (synchronisation courte) et planifier les discussions techniques juste après avec les personnes concernées',
-        en: 'Refocus the daily on its purpose (short synchronization) and schedule technical discussions right after with only the people involved',
+        fr: "Recentrer le daily sur la synchronisation, techniques à part",
+        en: "Refocus the daily on synchronization, technical topics separately",
       },
       { fr: 'Supprimer la réunion quotidienne', en: 'Cancel the daily stand-up' },
       { fr: 'Passer la réunion à une heure', en: 'Extend the meeting to one hour' },
@@ -291,8 +291,8 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
     },
     options: [
       {
-        fr: "Présenter au sponsor des données objectives (estimations, vélocité, risques) et négocier périmètre, délai ou ressources",
-        en: 'Present objective data to the sponsor (estimates, velocity, risks) and negotiate scope, schedule or resources',
+        fr: "Présenter des données objectives (vélocité, risques) et négocier périmètre, délai ou ressources",
+        en: "Present objective data (velocity, risks) and negotiate scope, schedule or resources",
       },
       {
         fr: "Accepter la date et demander à l'équipe de faire des heures supplémentaires",
@@ -384,8 +384,8 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
     },
     options: [
       {
-        fr: 'La séquence d’activités la plus longue, qui détermine la durée minimale du projet',
-        en: 'The longest sequence of activities, which determines the minimum project duration',
+        fr: "La séquence la plus longue, qui fixe la durée minimale du projet",
+        en: "The longest sequence, which sets the project’s minimum duration",
       },
       { fr: 'La séquence contenant les activités les plus risquées', en: 'The sequence containing the riskiest activities' },
       { fr: 'La séquence la plus courte du réseau', en: 'The shortest path in the network' },
@@ -462,7 +462,7 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
       en: 'At the end of an iteration, the team presents the increment to stakeholders to gather feedback. What is this event called?',
     },
     options: [
-      { fr: "La revue d'itération (sprint review)", en: 'The iteration review (sprint review)' },
+      { fr: "La revue d'itération", en: "The iteration review" },
       { fr: 'La rétrospective', en: 'The retrospective' },
       { fr: 'La mêlée quotidienne', en: 'The daily stand-up' },
       { fr: 'La planification de sprint', en: 'Sprint planning' },
@@ -501,8 +501,8 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
     },
     options: [
       {
-        fr: 'Une collecte des exigences et une gestion des parties prenantes insuffisantes',
-        en: 'Insufficient requirements collection and stakeholder engagement',
+        fr: "Un recueil des besoins insuffisant",
+        en: "Insufficient requirements gathering",
       },
       { fr: 'Un manque de contrôle qualité', en: 'A lack of quality control' },
       { fr: 'Une mauvaise gestion des coûts', en: 'Poor cost management' },
@@ -585,8 +585,8 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
     },
     options: [
       {
-        fr: 'Analyser la cause racine du défaut avant de corriger',
-        en: 'Analyze the root cause of the defect before fixing',
+        fr: "Chercher la cause racine du défaut",
+        en: "Find the root cause of the defect",
       },
       { fr: 'Livrer quand même et corriger plus tard', en: 'Ship anyway and fix later' },
       { fr: "Assouplir les critères d'acceptation", en: 'Relax the acceptance criteria' },
@@ -607,8 +607,8 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
     },
     options: [
       {
-        fr: 'Capturer les retours d’expérience et archiver les actifs organisationnels',
-        en: 'Capture lessons learned and archive organizational process assets',
+        fr: "Capturer les leçons apprises",
+        en: "Capture lessons learned",
       },
       { fr: 'Réaffecter immédiatement toute l’équipe', en: 'Immediately reassign the whole team' },
       { fr: 'Supprimer la documentation du projet', en: 'Delete the project documentation' },
@@ -629,8 +629,8 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
     },
     options: [
       {
-        fr: 'Le projet est en avance sur le planning mais dépense plus que prévu',
-        en: 'The project is ahead of schedule but spending more than planned',
+        fr: "En avance sur le planning mais au-dessus du budget",
+        en: "Ahead of schedule but over budget",
       },
       {
         fr: 'Le projet est en retard mais économise du budget',
@@ -675,8 +675,8 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
     },
     options: [
       {
-        fr: "Évaluer l'impact de la réglementation sur le projet et proposer les changements nécessaires",
-        en: 'Assess the regulation’s impact on the project and propose the necessary changes',
+        fr: "Évaluer l'impact et proposer les changements",
+        en: "Assess the impact and propose the changes",
       },
       { fr: 'Ignorer la réglementation jusqu’à la prochaine phase', en: 'Ignore the regulation until the next phase' },
       { fr: 'Arrêter immédiatement le projet', en: 'Stop the project immediately' },
@@ -697,8 +697,8 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
     },
     options: [
       {
-        fr: "Le bénéfice quantifiable et/ou intangible que le projet apporte à l'organisation et à ses parties prenantes",
-        en: 'The quantifiable and/or intangible benefit the project brings to the organization and its stakeholders',
+        fr: "Le bénéfice apporté à l'organisation",
+        en: "The benefit delivered to the organization",
       },
       { fr: 'Le budget total du projet', en: 'The total project budget' },
       { fr: 'Le chiffre d’affaires de l’entreprise', en: 'The company’s revenue' },
@@ -719,8 +719,8 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
     },
     options: [
       {
-        fr: 'Alerter le sponsor et recommander une réévaluation du projet (poursuite, ajustement ou arrêt)',
-        en: 'Alert the sponsor and recommend re-evaluating the project (continue, adjust or terminate)',
+        fr: "Alerter le sponsor et recommander de réévaluer le projet",
+        en: "Alert the sponsor and recommend re-evaluating the project",
       },
       { fr: 'Continuer le projet comme prévu, le contrat fait foi', en: 'Continue as planned; the contract prevails' },
       { fr: 'Arrêter le projet de sa propre autorité', en: 'Terminate the project on their own authority' },
@@ -760,8 +760,8 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
     },
     options: [
       {
-        fr: "Évaluer l'impact avec l'équipe et proposer des mesures de réduction, en toute transparence avec les parties prenantes",
-        en: 'Assess the impact with the team and propose reduction measures, being transparent with stakeholders',
+        fr: "Évaluer l'impact et proposer des mesures",
+        en: "Assess the impact and propose measures",
       },
       { fr: "Ne rien faire puisque la loi est respectée", en: 'Do nothing since the law is respected' },
       { fr: 'Minimiser le sujet en communication externe', en: 'Downplay the issue in external communication' },
@@ -782,8 +782,8 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
     },
     options: [
       {
-        fr: "Évaluer les impacts sur le projet, adapter les plans et accompagner l'équipe dans le changement organisationnel",
-        en: 'Assess impacts on the project, adapt plans and support the team through the organizational change',
+        fr: "Évaluer les impacts, adapter les plans, accompagner l'équipe",
+        en: "Assess impacts, adapt plans, support the team",
       },
       {
         fr: 'Isoler le projet de la transformation pour le protéger',

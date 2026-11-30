@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { useI18n } from '../i18n'
 import { api } from '../api'
 import { MODE_LABEL_KEYS, formatDuration } from '../modeMeta'
+import ReadinessCard from '../components/ReadinessCard'
 import type { Attempt, Domain } from '../types'
 
 const DOMAIN_LABEL_KEYS = {
@@ -59,6 +60,8 @@ export default function Stats() {
   return (
     <div className="page">
       <h1>{t('statsTitle')}</h1>
+
+      <ReadinessCard />
 
       {attempts.length === 0 ? (
         <div className="card">

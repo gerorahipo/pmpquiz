@@ -142,7 +142,7 @@ export const ECO2026_ETHICS_QUESTIONS: Question[] = [
       en: 'A prospective vendor turns out to be run by someone close to the project manager, just before contract award. What is the BEST action?',
     },
     options: [
-      { fr: 'Divulguer immédiatement ce conflit d’intérêts avant toute décision d’attribution', en: 'Immediately disclose this conflict of interest before any award decision' },
+      { fr: "Divulguer immédiatement ce conflit d'intérêts avant toute attribution", en: "Disclose this conflict of interest immediately, before any award" },
       { fr: 'Rester discret puisqu’on se sait capable de rester impartial', en: 'Stay quiet since you know you can remain impartial' },
       { fr: 'Écarter silencieusement ce fournisseur de la liste', en: 'Quietly drop this vendor from the shortlist' },
       { fr: 'Attendre de voir si quelqu’un pose la question', en: 'Wait to see if someone raises the question' },
@@ -227,7 +227,7 @@ export const ECO2026_ETHICS_QUESTIONS: Question[] = [
       en: 'Facing an ethics question with 4 answer options, what fast elimination technique does the PMI framework implicitly recommend?',
     },
     options: [
-      { fr: 'Éliminer les options qui mentent, cachent, contournent ou favorisent ; garder celle qui protège, respecte, est transparente et agit avec intégrité', en: 'Eliminate options that lie, hide, bypass, or favor; keep the one that protects, respects, is transparent, and acts with integrity' },
+      { fr: "Éliminer ce qui ment, cache ou favorise ; garder ce qui protège et est transparent", en: "Eliminate what lies, hides or favors; keep what protects and is transparent" },
       { fr: 'Choisir toujours l’option la plus rapide à mettre en œuvre', en: 'Always choose the option that is quickest to implement' },
       { fr: 'Choisir l’option qui évite tout conflit avec la hiérarchie', en: 'Choose the option that avoids any conflict with leadership' },
       { fr: 'Choisir l’option la moins coûteuse pour l’organisation', en: 'Choose the option cheapest for the organization' },
@@ -247,7 +247,7 @@ export const ECO2026_ETHICS_QUESTIONS: Question[] = [
       en: 'A candidate memorizes only the old ECO figures (People 42%, Process 50%, Business Environment 8%, 230 minutes) to study. What is the main risk?',
     },
     options: [
-      { fr: 'Ces chiffres datent de l’ECO 2021 et ne sont plus valides depuis la mise à jour de juillet 2026', en: 'These figures are from the 2021 ECO and are no longer valid since the July 2026 update' },
+      { fr: "Ces chiffres datent de l'ECO 2021 et ne sont plus valides", en: "These figures date from ECO 2021 and are no longer valid" },
       { fr: 'Aucun risque, les deux versions de l’ECO sont interchangeables', en: 'No risk, the two ECO versions are interchangeable' },
       { fr: 'Le risque ne concerne que la durée de l’examen, pas les pourcentages', en: 'The risk only concerns exam duration, not the percentages' },
       { fr: 'Le risque ne concerne que le nombre de questions, pas la durée', en: 'The risk only concerns the question count, not the duration' },

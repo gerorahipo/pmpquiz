@@ -40,7 +40,7 @@ export const CONFLICT_RISK_ISSUES_QUESTIONS: Question[] = [
       en: 'What is the essential difference between a risk and an issue?',
     },
     options: [
-      { fr: "Un risque est orienté vers l'avenir et peut être positif ou négatif ; un point à traiter est présent et toujours négatif", en: 'A risk is future-oriented and can be positive or negative; an issue is present and always negative' },
+      { fr: "Un risque est futur et peut être positif ; un point à traiter est présent et négatif", en: "A risk is future and may be positive; an issue is present and negative" },
       { fr: 'Les deux termes sont strictement synonymes', en: 'The two terms are strictly synonymous' },
       { fr: 'Un point à traiter est toujours plus grave qu’un risque', en: 'An issue is always more serious than a risk' },
       { fr: 'Un risque se consigne dans le journal des points à traiter', en: 'A risk is logged in the issue log' },
@@ -61,7 +61,7 @@ export const CONFLICT_RISK_ISSUES_QUESTIONS: Question[] = [
       en: 'What is the difference between a reward and recognition?',
     },
     options: [
-      { fr: "La récompense est un élément tangible pour un résultat précis ; la reconnaissance est immatérielle et valorise le comportement", en: 'A reward is a tangible item for a specific outcome; recognition is intangible and values the behavior' },
+      { fr: "La récompense est tangible pour un résultat ; la reconnaissance valorise le comportement", en: "A reward is tangible for a result; recognition values the behavior" },
       { fr: 'Les deux termes désignent la même chose', en: 'Both terms describe the same thing' },
       { fr: 'La reconnaissance doit toujours être accompagnée d’une récompense financière', en: 'Recognition must always be accompanied by a financial reward' },
       { fr: 'La récompense concerne le comportement, la reconnaissance concerne le résultat', en: 'Rewards concern behavior, recognition concerns outcomes' },
@@ -105,7 +105,7 @@ export const CONFLICT_RISK_ISSUES_QUESTIONS: Question[] = [
       en: 'Two team members have an ordinary technical disagreement (level 1-2 on the Leas scale). What is the PM’s BEST approach?',
     },
     options: [
-      { fr: "Faciliter une session de collaboration légère entre les deux personnes, sans intervention formelle disproportionnée", en: 'Facilitate a light collaboration session between the two people, without disproportionate formal intervention' },
+      { fr: "Une session de collaboration légère entre les deux personnes", en: "A light collaboration session between the two people" },
       { fr: "Escalader immédiatement au sponsor pour trancher", en: 'Immediately escalate to the sponsor to decide' },
       { fr: "Imposer sa propre décision pour clore rapidement le désaccord", en: 'Impose their own decision to quickly close the disagreement' },
       { fr: "Organiser une médiation formelle avec les ressources humaines", en: 'Arrange formal mediation with human resources' },
@@ -191,7 +191,7 @@ export const CONFLICT_RISK_ISSUES_QUESTIONS: Question[] = [
       en: 'A team wants to identify, even before building its probability-impact matrix, EVERY possible failure mode of a critical component, its effect and its criticality. Which technique is MOST appropriate?',
     },
     options: [
-      { fr: "L'AMDEC / FMEA (analyse des modes de défaillance et de leurs effets)", en: 'FMEA (Failure Mode and Effects Analysis)' },
+      { fr: "L'AMDEC (FMEA)", en: "FMEA" },
       { fr: 'La simulation de Monte-Carlo', en: 'Monte Carlo simulation' },
       { fr: "L'arbre de décision", en: 'A decision tree' },
       { fr: 'Le diagramme en tornade', en: 'A tornado diagram' },
@@ -212,7 +212,7 @@ export const CONFLICT_RISK_ISSUES_QUESTIONS: Question[] = [
       en: 'A conflict between two team members has reached the point where one categorically refuses to keep working with the other and requests an immediate transfer (level 4 “fight/flight” on the Leas scale). The team had previously handled similar disagreements through simple informal facilitation. What is the BEST action?',
     },
     options: [
-      { fr: "Reconnaître que le niveau d'escalade dépasse la facilitation informelle habituelle et engager une intervention formelle adaptée à ce niveau", en: 'Recognize that the escalation level exceeds the team’s usual informal facilitation and engage a formal intervention fit for that level' },
+      { fr: "Reconnaître que le niveau d'escalade exige une intervention formelle", en: "Recognize that the escalation level calls for a formal intervention" },
       { fr: "Continuer avec la même facilitation informelle qui avait fonctionné pour les désaccords précédents", en: 'Continue with the same informal facilitation that worked for previous disagreements' },
       { fr: "Accorder immédiatement le transfert demandé sans autre analyse", en: 'Immediately grant the requested transfer with no further analysis' },
       { fr: "Ignorer la demande en espérant que la situation se résolve d'elle-même", en: 'Ignore the request, hoping the situation resolves itself' },

@@ -115,8 +115,8 @@ export const PMPDORE_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: "Demander à la partie prenante de soumettre sa demande via le processus de contrôle des changements ou en parler au Product Owner.",
-        en: "Ask the stakeholder to submit their request through the change control process or discuss it with the Product Owner."
+        fr: "Lui demander de passer par le contrôle des changements ou le Product Owner",
+        en: "Ask them to go through change control or the Product Owner",
       },
       {
         fr: "Demander à l'équipe d'implémenter la demande pour conserver de bonnes relations.",
@@ -147,8 +147,8 @@ export const PMPDORE_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: "Rencontrer le client pour comprendre ses réticences à signer formellement et documenter ses réserves éventuelles.",
-        en: "Meet with the client to understand their reluctance to sign formally and document any potential reservations."
+        fr: "Rencontrer le client pour comprendre ses réticences et noter ses réserves",
+        en: "Meet the client to understand their reluctance and note their reservations",
       },
       {
         fr: "Considérer le projet comme clos unilatéralement puisque les livrables fonctionnent.",
@@ -179,8 +179,8 @@ export const PMPDORE_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: "Une rétrospective d'équipe dédiée ou une cartographie de flux de valeur (Value Stream Mapping).",
-        en: "A dedicated team retrospective or a Value Stream Mapping workshop."
+        fr: "Une rétrospective dédiée ou une cartographie de flux de valeur",
+        en: "A dedicated retrospective or a value stream map",
       },
       {
         fr: "Une revue des performances individuelles des membres de l'équipe.",

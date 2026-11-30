@@ -12,8 +12,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Faciliter une discussion PO/équipe pour ancrer la définition de terminé et des critères d'acceptation convenus AVANT le développement",
-        en: 'Facilitate a PO/team discussion to anchor the Definition of Done and acceptance criteria agreed BEFORE development',
+        fr: "Faire convenir la définition de terminé AVANT le développement",
+        en: "Agree the Definition of Done BEFORE development",
       },
       {
         fr: 'Escalader le comportement du PO au sponsor',
@@ -44,8 +44,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: 'Recourir à une médiation structurée avec un tiers neutre et des engagements comportementaux écrits',
-        en: 'Use structured mediation with a neutral third party and written behavioral commitments',
+        fr: "Recourir à une médiation avec un tiers neutre et des engagements écrits",
+        en: "Use mediation with a neutral third party and written commitments",
       },
       {
         fr: 'Découper le module pour éliminer toute interface entre eux',
@@ -76,8 +76,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Respecter la confidentialité tout en préparant la transition : plan de transfert de connaissances et réduction du facteur d'unicité, sans révéler la cause",
-        en: 'Respect confidentiality while preparing the transition: knowledge-transfer plan and reducing the single-point dependency, without revealing the cause',
+        fr: "Préserver la confidentialité et préparer la transition",
+        en: "Keep confidentiality and prepare the transition",
       },
       {
         fr: "Informer immédiatement le sponsor du départ",
@@ -108,8 +108,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Négocier directement avec le responsable fonctionnel en présentant l'impact chiffré sur le chemin critique et des options de partage",
-        en: 'Negotiate directly with the functional manager, showing the quantified critical-path impact and sharing options',
+        fr: "Négocier avec lui en chiffrant l'impact sur le chemin critique",
+        en: "Negotiate with them, quantifying the critical-path impact",
       },
       {
         fr: 'Attendre le retour du sponsor pour trancher',
@@ -140,8 +140,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: 'Recadrer la rétrospective sur les processus, puis traiter le problème interpersonnel séparément avec les intéressés',
-        en: 'Refocus the retrospective on process, then handle the interpersonal issue separately with those involved',
+        fr: "Recadrer sur les processus, puis traiter le cas interpersonnel à part",
+        en: "Refocus on processes, then handle the interpersonal case separately",
       },
       {
         fr: 'Laisser le groupe en débattre puisque le sujet est sorti',
@@ -172,8 +172,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: 'Formaliser un processus de décision asynchrone (proposition écrite, délai de commentaires, décision tracée)',
-        en: 'Formalize an asynchronous decision process (written proposal, comment window, logged decision)',
+        fr: "Formaliser une décision asynchrone, tracée et datée",
+        en: "Formalize an asynchronous, traced, dated decision",
       },
       {
         fr: 'Ajouter une réunion de synchronisation hebdomadaire',
@@ -204,8 +204,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Le rencontrer en privé : relier les accords aux risques d'équipe (bus factor, qualité) et convenir d'un engagement, sinon en tirer les conséquences",
-        en: 'Meet privately: connect the agreements to team risks (bus factor, quality) and agree on a commitment, otherwise draw the consequences',
+        fr: "Le rencontrer en privé pour convenir d'un engagement",
+        en: "Meet privately to agree on a commitment",
       },
       {
         fr: "Faire une exception : ses résultats justifient l'autonomie",
@@ -236,8 +236,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Rester sur les critères objectifs : exposer les données, proposer des options (périmètre réduit, livraison progressive) et documenter les risques de chaque scénario",
-        en: 'Stay on objective criteria: show the data, propose options (reduced scope, phased delivery) and document the risks of each scenario',
+        fr: "S'en tenir aux critères objectifs et proposer des options documentées",
+        en: "Stay with objective criteria and offer documented options",
       },
       {
         fr: "Accepter le délai et gérer le dérapage plus tard",
@@ -268,8 +268,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Une décision fondée sur les données (tendance vélocité, taux de bugs) intégrant la dette technique au backlog priorisé avec le PO",
-        en: 'A data-based decision (velocity trend, bug rate) integrating technical debt into the backlog prioritized with the PO',
+        fr: "Une décision fondée sur les données, dette technique au backlog avec le PO",
+        en: "A data-based decision, technical debt added to the backlog with the PO",
       },
       {
         fr: 'Un sprint entièrement dédié à la dette technique imposé',
@@ -300,8 +300,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Comprendre ses préoccupations de fond en entretien, puis co-définir un format d'information qui y répond à moindre coût (tableau de bord, jalons)",
-        en: 'Understand his underlying concerns in a meeting, then co-design an information format that addresses them at lower cost (dashboard, milestones)',
+        fr: "Comprendre ses préoccupations, puis co-définir un format léger",
+        en: "Understand his concerns, then co-define a light format",
       },
       {
         fr: 'Produire les rapports demandés : il est influent',
@@ -332,8 +332,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Enrichir le travail : responsabilités accrues, reconnaissance, opportunités de développement",
-        en: 'Enrich the work: greater responsibility, recognition, growth opportunities',
+        fr: "Enrichir le travail : responsabilités et reconnaissance",
+        en: "Enrich the work: responsibility and recognition",
       },
       {
         fr: 'Augmenter les salaires de 10 %',
@@ -364,8 +364,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Commencer par un style participatif en déléguant progressivement des décisions cadrées, vers l'autonomie",
-        en: 'Start with a participative style, progressively delegating framed decisions, toward autonomy',
+        fr: "Un style participatif, avec une délégation progressive",
+        en: "A participative style, with gradual delegation",
       },
       {
         fr: 'Passer immédiatement à la délégation totale',
@@ -396,8 +396,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Rétablir les faits avec calme et assumer la responsabilité d'équipe, puis clarifier en privé avec le sponsor",
-        en: 'Calmly correct the facts and take team-level accountability, then clarify privately with the sponsor',
+        fr: "Rétablir calmement les faits, puis clarifier en privé avec le sponsor",
+        en: "Calmly restore the facts, then clarify privately with the sponsor",
       },
       {
         fr: 'Laisser passer et corriger par courriel ensuite',
@@ -428,8 +428,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Une instance de priorisation commune au niveau produit (ex. PO en chef ou synchronisation de backlogs) fondée sur la valeur globale",
-        en: 'A shared product-level prioritization forum (e.g., chief PO or backlog sync) based on overall value',
+        fr: "Une priorisation commune fondée sur la valeur globale",
+        en: "A shared prioritization based on overall value",
       },
       {
         fr: 'Fusionner les deux équipes en une seule',
@@ -460,8 +460,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Rééquilibrer la charge de travail immédiatement (ce qui relève de votre rôle) et l'orienter vers les dispositifs d'aide, sans divulguer la confidence",
-        en: 'Rebalance the workload immediately (which is within your role) and point them to support resources, without disclosing the confidence',
+        fr: "Rééquilibrer la charge et orienter vers l'aide, sans divulguer",
+        en: "Rebalance the workload and point to support, without disclosing",
       },
       {
         fr: 'Informer les RH malgré sa demande',
@@ -492,8 +492,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Objectiver le besoin par une matrice de compétences et explorer avec lui un rôle où son expert apporterait une vraie valeur",
-        en: 'Objectify the need with a skills matrix and explore with him a role where his expert would add real value',
+        fr: "Objectiver le besoin par une matrice de compétences",
+        en: "Objectify the need with a skills matrix",
       },
       {
         fr: "Accepter l'expert pour préserver l'alliance",
@@ -524,8 +524,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Un défaut de sécurité psychologique : vos réactions passées aux mauvaises nouvelles ont dissuadé la transparence",
-        en: 'A psychological safety gap: your past reactions to bad news discouraged transparency',
+        fr: "Un manque de sécurité psychologique de votre part",
+        en: "A lack of psychological safety on your part",
       },
       {
         fr: "Un manque de compétence de l'équipe en estimation",
@@ -556,8 +556,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Diversifier les canaux de contribution (écrit asynchrone, préparation en amont) et sensibiliser l'équipe aux styles de travail différents",
-        en: 'Diversify contribution channels (async writing, advance preparation) and raise team awareness of different working styles',
+        fr: "Diversifier les canaux de contribution de l'équipe",
+        en: "Diversify the team’s contribution channels",
       },
       {
         fr: "Le coacher pour qu'il participe davantage à l'oral",
@@ -588,8 +588,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Réorganiser les affectations de revue pour éliminer le conflit d'intérêts, avec discrétion et sans jugement",
-        en: 'Reorganize review assignments to remove the conflict of interest, discreetly and without judgment',
+        fr: "Réorganiser les revues pour supprimer le conflit d'intérêts",
+        en: "Reorganize the reviews to remove the conflict of interest",
       },
       {
         fr: "Ne rien faire tant que la qualité ne baisse pas",
@@ -620,8 +620,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Redéfinir son rôle : passer de veto à conseil, avec obligation d'options gradées (risque/coût) pour chaque objection",
-        en: 'Reframe his role: from veto to advisory, requiring graded options (risk/cost) with every objection',
+        fr: "Remplacer son veto par des options gradées",
+        en: "Replace his veto with graded options",
       },
       {
         fr: "Le retirer des revues d'architecture",
@@ -652,8 +652,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Documenter l'impact projet de leur départ et travailler avec RH/sponsor sur les marges de manœuvre (exceptions, hybride, transition)",
-        en: 'Document the project impact of their departure and work with HR/sponsor on room to maneuver (exceptions, hybrid, transition)',
+        fr: "Documenter l'impact et chercher avec RH/sponsor des marges de manœuvre",
+        en: "Document the impact and seek room to maneuver with HR/the sponsor",
       },
       {
         fr: 'Leur promettre une exception que vous négocierez ensuite',
@@ -684,8 +684,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Intervenir immédiatement pour protéger le junior et l'intégrité des données, puis traiter le comportement par les canaux appropriés",
-        en: 'Intervene immediately to protect the junior and data integrity, then address the behavior through proper channels',
+        fr: "Protéger le junior et les données, puis traiter le comportement",
+        en: "Protect the junior and the data, then address the behavior",
       },
       {
         fr: 'Conseiller au junior de céder pour éviter les représailles',
@@ -716,8 +716,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Scinder en deux équipes alignées sur les flux de valeur, avec une synchronisation inter-équipes légère (ex. Scrum of Scrums)",
-        en: 'Split into two teams aligned to the value streams, with light cross-team sync (e.g., Scrum of Scrums)',
+        fr: "Scinder en deux équipes, avec un Scrum of Scrums",
+        en: "Split into two teams, with a Scrum of Scrums",
       },
       {
         fr: 'Limiter le daily à 15 minutes chronométrées',
@@ -748,8 +748,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Convenir avec lui d'un aménagement temporaire réaliste (charge, horaires) avec des points réguliers, tout en sécurisant le jalon par du soutien d'équipe",
-        en: 'Agree with them on a realistic temporary accommodation (load, hours) with regular check-ins, while securing the milestone through team support',
+        fr: "Convenir d'un aménagement temporaire réaliste avec des points réguliers",
+        en: "Agree a realistic temporary arrangement with regular check-ins",
       },
       {
         fr: 'Accepter son retrait : le jalon prime',
@@ -780,8 +780,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Vérifier les faits auprès de la direction pour pouvoir communiquer une information exacte à l'équipe",
-        en: 'Verify the facts with leadership so you can give the team accurate information',
+        fr: "Vérifier les faits auprès de la direction avant de communiquer",
+        en: "Verify the facts with management before communicating",
       },
       {
         fr: "Démentir la rumeur immédiatement pour rassurer",
@@ -812,8 +812,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Une voie de progression experte (technique) valorisée, alignée sur ses forces et sa motivation intrinsèque",
-        en: 'A valued expert (technical) growth track aligned with her strengths and intrinsic motivation',
+        fr: "Une voie d'expertise technique valorisée et alignée sur sa motivation",
+        en: "A valued technical expertise path aligned with her motivation",
       },
       {
         fr: "La convaincre d'accepter : refuser bloquerait sa carrière",
@@ -844,8 +844,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Reconnaître publiquement les points valides, l'associer à l'amélioration, et convenir en privé des règles de communication",
-        en: 'Publicly acknowledge the valid points, involve him in improvement, and privately agree on communication ground rules',
+        fr: "Reconnaître les points valides et l'associer à l'amélioration",
+        en: "Acknowledge valid points and involve them in improvement",
       },
       {
         fr: 'Défendre systématiquement vos choix pour garder la face',
@@ -876,8 +876,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Proposer au PMO des prévisions probabilistes fondées sur les données de flux (throughput, cycle time), qui répondent au même besoin",
-        en: 'Offer the PMO probabilistic forecasts based on flow data (throughput, cycle time), which meet the same need',
+        fr: "Proposer des prévisions probabilistes basées sur le flux",
+        en: "Offer probabilistic forecasts based on flow",
       },
       {
         fr: "Imposer le retour aux points : le PMO prime",
@@ -908,8 +908,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Des estimations anonymes et simultanées (planning poker silencieux, Delphi) qui neutralisent l'effet hiérarchique",
-        en: 'Anonymous, simultaneous estimation (silent planning poker, Delphi) that neutralizes the hierarchy effect',
+        fr: "Des estimations anonymes et simultanées qui neutralisent la hiérarchie",
+        en: "Anonymous, simultaneous estimates that neutralize hierarchy",
       },
       {
         fr: 'Demander au directeur de ne plus assister aux sessions',
@@ -940,8 +940,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Intégrer ces rôles à part entière dans les rituels, les décisions de planification et la reconnaissance des résultats",
-        en: 'Fully integrate these roles into ceremonies, planning decisions and results recognition',
+        fr: "Les intégrer pleinement aux rituels, décisions et reconnaissance",
+        en: "Fully include them in rituals, decisions and recognition",
       },
       {
         fr: 'Organiser un événement de cohésion pour ressouder',
@@ -972,8 +972,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Refuser d'agir sans motif objectif et documenté, et rediriger vers le processus RH légitime si un problème réel existe",
-        en: 'Refuse to act without objective, documented grounds, and redirect to the legitimate HR process if a real issue exists',
+        fr: "Refuser sans motif objectif et rediriger vers le processus RH",
+        en: "Refuse without objective grounds and redirect to the HR process",
       },
       {
         fr: "Exécuter la demande : le sponsor est l'autorité du projet",
@@ -1004,8 +1004,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Reconnaître la transition : célébrer les accomplissements, aider chacun sur la suite (visibilité, recommandations) tout en sécurisant les livrables finaux",
-        en: 'Acknowledge the transition: celebrate achievements, help each person with next steps (visibility, referrals) while securing the final deliverables',
+        fr: "Reconnaître la transition, aider chacun et sécuriser les livrables",
+        en: "Acknowledge the transition, help each person and secure the deliverables",
       },
       {
         fr: "Cacher les informations sur les réaffectations jusqu'à la fin",
@@ -1036,8 +1036,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Refuser : les usages locaux ne priment jamais sur les lois anticorruption et le code de déontologie ; consulter la conformité pour la suite",
-        en: 'Refuse: local customs never override anti-corruption laws and the code of ethics; consult compliance on next steps',
+        fr: "Refuser : les usages locaux ne priment pas sur les lois anticorruption",
+        en: "Refuse: local customs do not override anti-corruption laws",
       },
       {
         fr: 'Accepter : le respect des usages locaux est culturellement correct',
@@ -1068,8 +1068,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Respecter la décision, partager votre point de vue comme donnée d'entrée, et convenir de critères de réévaluation si des signaux négatifs apparaissent",
-        en: 'Respect the decision, share your view as input, and agree on re-evaluation triggers if negative signals appear',
+        fr: "Respecter la décision et convenir de critères de réévaluation",
+        en: "Respect the decision and agree on re-evaluation criteria",
       },
       {
         fr: 'Annuler la décision : votre expérience prime',
@@ -1100,8 +1100,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Co-construire avec l'équipe des options (préparation anticipée, rotation, report partiel) et chiffrer chaque scénario avant de trancher",
-        en: 'Co-build options with the team (early preparation, rotation, partial postponement) and cost each scenario before deciding',
+        fr: "Co-construire des options avec l'équipe et chiffrer chaque scénario",
+        en: "Co-build options with the team and cost each scenario",
       },
       {
         fr: "Maintenir la date : le coût de 40 k€ est objectif",
@@ -1132,8 +1132,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Traiter les faits professionnels : confronter les engagements de disponibilité non tenus et impliquer RH selon la politique applicable",
-        en: 'Address the professional facts: confront the unmet availability commitments and involve HR per applicable policy',
+        fr: "Traiter les faits professionnels, impliquer RH",
+        en: "Address the professional facts, involve HR",
       },
       {
         fr: 'Fermer les yeux : les livrables sont corrects',
@@ -1164,8 +1164,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Reconnaître le coût temporaire (retour en storming), co-planifier l'intégration avec l'équipe (mentorat, échelonnement) et ajuster les prévisions",
-        en: 'Acknowledge the temporary cost (regression to storming), co-plan the onboarding with the team (mentoring, staggering) and adjust forecasts',
+        fr: "Co-planifier l'intégration et ajuster les prévisions",
+        en: "Co-plan the integration and adjust forecasts",
       },
       {
         fr: 'Refuser les juniors pour protéger la performance',
@@ -1196,8 +1196,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Accepter de le pré-informer (pas de surprise), mais défendre l'intégrité du contenu : un statut se rapporte, il ne se négocie pas",
-        en: 'Agree to pre-brief him (no surprises), but defend content integrity: a status is reported, not negotiated',
+        fr: "Pré-informer sans surprise, mais défendre l'intégrité du statut",
+        en: "Pre-inform with no surprises, but defend the status’s integrity",
       },
       {
         fr: 'Accepter la validation préalable pour préserver la relation',
@@ -1228,8 +1228,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Escalader l'urgence de la décision de renouvellement en chiffrant le risque projet, et être transparent avec les prestataires sur le calendrier de décision",
-        en: 'Escalate the urgency of the renewal decision by quantifying the project risk, and be transparent with contractors about the decision timeline',
+        fr: "Escalader l'urgence en chiffrant le risque et informer les prestataires",
+        en: "Escalate the urgency by quantifying the risk and inform the contractors",
       },
       {
         fr: 'Les rassurer en laissant entendre un renouvellement probable',
@@ -1260,8 +1260,8 @@ export const HARD_QUESTIONS_1: Question[] = [
     },
     options: [
       {
-        fr: "Séquencer : d'abord restaurer le service (qui fait quoi maintenant), ensuite un post-mortem sans blâme pour les causes",
-        en: 'Sequence it: first restore service (who does what now), then a blameless post-mortem for causes',
+        fr: "D'abord restaurer le service, puis un post-mortem sans blâme",
+        en: "First restore service, then a blameless post-mortem",
       },
       {
         fr: 'Laisser le débat des responsabilités se vider d’abord',

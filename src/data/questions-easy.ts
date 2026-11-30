@@ -32,8 +32,8 @@ export const EASY_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: 'Classer les parties prenantes pour adapter leur stratégie d’engagement',
-        en: 'Classify stakeholders to tailor their engagement strategy',
+        fr: "Adapter l'engagement par partie prenante",
+        en: "Tailor engagement per stakeholder",
       },
       { fr: 'Prioriser les risques du projet', en: 'Prioritize project risks' },
       { fr: 'Affecter les ressources aux activités', en: 'Assign resources to activities' },
@@ -75,8 +75,8 @@ export const EASY_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: 'Une décomposition hiérarchique de la totalité du périmètre en lots de travaux',
-        en: 'A hierarchical decomposition of the total scope into work packages',
+        fr: "Une décomposition hiérarchique du périmètre en lots de travaux",
+        en: "A hierarchical decomposition of the scope into work packages",
       },
       { fr: 'La liste des activités ordonnancées dans le temps', en: 'The list of activities sequenced over time' },
       { fr: "L'organigramme de l'équipe projet", en: 'The project team org chart' },
@@ -158,8 +158,8 @@ export const EASY_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: 'Il est temporaire et produit un résultat unique',
-        en: 'It is temporary and produces a unique result',
+        fr: "Temporaire, avec un résultat unique",
+        en: "Temporary, with a unique result",
       },
       { fr: 'Il est répétitif et continu', en: 'It is repetitive and continuous' },
       { fr: 'Il ne nécessite pas de budget', en: 'It requires no budget' },

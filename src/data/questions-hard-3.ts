@@ -11,7 +11,7 @@ export const HARD_QUESTIONS_3: Question[] = [
       en: 'You must shorten the project by 2 weeks. Crashing options: activity A (critical) −1 wk for $8K; B (critical) −1 wk for $5K; C (non-critical, 3 wks float) −2 wks for $3K. What do you do?',
     },
     options: [
-      { fr: 'Compresser B puis A (13 k€) : seules les activités critiques raccourcissent le projet', en: 'Crash B then A ($13K): only critical activities shorten the project' },
+      { fr: "Compresser B puis A (13 k€) : seules les activités critiques comptent", en: "Crash B then A (€13k): only critical activities count" },
       { fr: 'Compresser C : c’est la moins chère', en: 'Crash C: it is the cheapest' },
       { fr: 'Compresser B et C (8 k€)', en: 'Crash B and C ($8K)' },
       { fr: 'Compresser A, B et C pour sécuriser', en: 'Crash A, B and C to be safe' },
@@ -52,8 +52,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "Basculer en communication de crise : messages proactifs, fréquents et coordonnés avec la communication d'entreprise — le plan mensuel est inadapté à la situation",
-        en: 'Switch to crisis communication: proactive, frequent messaging coordinated with corporate communications — the monthly plan does not fit the situation',
+        fr: "Passer en communication de crise, coordonnée et proactive",
+        en: "Switch to crisis communication, coordinated and proactive",
       },
       { fr: 'Respecter le plan : le prochain rapport est dans 3 semaines', en: 'Follow the plan: the next report is in 3 weeks' },
       { fr: 'Ne rien communiquer tant que les faits ne sont pas certains', en: 'Communicate nothing until facts are certain' },
@@ -75,8 +75,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "C'est du gold plating tant que le PO n'a pas arbitré : proposer l'optimisation comme élément de backlog que le PO priorise selon la valeur",
-        en: 'It is gold plating until the PO arbitrates: propose the optimization as a backlog item for the PO to prioritize on value',
+        fr: "Du gold plating : la proposer au PO via le backlog",
+        en: "Gold plating: propose it to the PO via the backlog",
       },
       { fr: "L'implémenter : la capacité est disponible", en: 'Implement it: capacity is available' },
       { fr: "L'interdire : toute optimisation est du gaspillage", en: 'Forbid it: any optimization is waste' },
@@ -98,8 +98,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "Le périmètre croît plus vite que la livraison : à ce rythme la release ne convergera jamais — il faut maîtriser l'ajout de périmètre ou re-négocier la cible",
-        en: 'Scope is growing faster than delivery: at this rate the release will never converge — scope additions must be controlled or the target renegotiated',
+        fr: "Le périmètre croît plus vite que la livraison : le maîtriser ou renégocier",
+        en: "Scope grows faster than delivery: control it or renegotiate",
       },
       { fr: "L'équipe ralentit : il faut la renforcer", en: 'The team is slowing: it must be reinforced' },
       { fr: 'Tout va bien : les deux lignes montent', en: 'All is well: both lines are rising' },
@@ -121,8 +121,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "Exiger l'application des clauses de suivi : jalons de contrôle, justification des heures, audits — et lier la suite du travail à des critères de performance mesurables",
-        en: 'Enforce the monitoring clauses: control milestones, hours justification, audits — and tie further work to measurable performance criteria',
+        fr: "Exiger les clauses de suivi : justification des heures, audits, critères de performance",
+        en: "Enforce monitoring clauses: hours justification, audits, performance criteria",
       },
       { fr: 'Résilier immédiatement le contrat', en: 'Terminate the contract immediately' },
       { fr: 'Convertir unilatéralement le contrat en forfait', en: 'Unilaterally convert the contract to fixed price' },
@@ -144,8 +144,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "Traiter la dépendance comme un risque actif : escalade coordonnée, plan B technique (bouchon/simulateur pour avancer), et suivi rapproché avec B",
-        en: 'Treat the dependency as an active risk: coordinated escalation, a technical plan B (stub/simulator to keep moving), and close tracking with B',
+        fr: "Traiter la dépendance comme un risque actif, avec plan B technique",
+        en: "Treat the dependency as an active risk, with a technical plan B",
       },
       { fr: 'Attendre : B a promis la date', en: 'Wait: B promised the date' },
       { fr: "Développer l'API vous-même sans prévenir B", en: 'Build the API yourself without telling B' },
@@ -167,8 +167,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "Une capture continue : rétrospectives régulières, registre des leçons vivant, et intégration des enseignements dans les plans au fil de l'eau",
-        en: 'Continuous capture: regular retrospectives, a living lessons register, and integrating insights into plans as you go',
+        fr: "Une capture continue : rétrospectives et registre vivant",
+        en: "Continuous capture: retrospectives and a living register",
       },
       { fr: 'Un atelier leçons apprises plus long en fin de projet', en: 'A longer lessons-learned workshop at project end' },
       { fr: 'Un modèle de fichier plus détaillé', en: 'A more detailed file template' },
@@ -190,8 +190,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "La DoR est devenue une barrière au flux : alléger au « suffisamment prêt » et investir dans le raffinement collaboratif plutôt que dans un contrôle d'entrée rigide",
-        en: 'The DoR has become a flow barrier: relax it to “ready enough” and invest in collaborative refinement rather than a rigid entry gate',
+        fr: "La DoR freine le flux : l'alléger et affiner collaborativement",
+        en: "The DoR slows flow: lighten it and refine collaboratively",
       },
       { fr: 'Il faut renforcer la DoR pour forcer la préparation', en: 'The DoR must be tightened to force preparation' },
       { fr: 'Il faut un deuxième PO', en: 'A second PO is needed' },
@@ -213,8 +213,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "Décision explicite avec le PO/parties prenantes : option R possible SI la dette créée est tracée, priorisée et planifiée — sinon option P avec impact sur la release",
-        en: 'Explicit decision with the PO/stakeholders: option Q acceptable IF the created debt is logged, prioritized and scheduled — otherwise option C with its release impact',
+        fr: "Option R seulement si la dette est tracée et planifiée, sinon option P",
+        en: "Option R only if the debt is tracked and planned, otherwise option P",
       },
       { fr: 'Option R systématiquement : la date prime', en: 'Always option Q: the date rules' },
       { fr: 'Option P systématiquement : la qualité prime', en: 'Always option C: quality rules' },
@@ -236,8 +236,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "Analyser la consommation : quels risques ont tiré la réserve, sont-ils récurrents, et la réserve restante couvre-t-elle l'exposition résiduelle quantifiée ?",
-        en: 'Analyze the drawdown: which risks consumed the reserve, are they recurring, and does the remaining reserve cover the quantified residual exposure?',
+        fr: "Analyser quels risques ont consommé la réserve et si le solde suffit",
+        en: "Analyze which risks consumed the reserve and whether the balance suffices",
       },
       { fr: 'Demander immédiatement une rallonge de réserve', en: 'Immediately request a reserve top-up' },
       { fr: 'Basculer les dépenses sur la réserve de management', en: 'Shift spending to the management reserve' },
@@ -259,8 +259,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "Offrir au client des canaux de transparence adaptés (revues, tableau de bord, points dédiés) et rendre le daily à l'équipe",
-        en: 'Give the customer suitable transparency channels (reviews, dashboard, dedicated syncs) and return the daily to the team',
+        fr: "Offrir d'autres canaux de transparence et rendre le daily à l'équipe",
+        en: "Offer other transparency channels and give the daily back to the team",
       },
       { fr: 'Maintenir sa présence : la transparence est une valeur agile', en: 'Keep them attending: transparency is an agile value' },
       { fr: "Briefer l'équipe pour qu'elle parle librement devant lui", en: 'Brief the team to speak freely in front of them' },
@@ -282,8 +282,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: 'PERT = (4 + 4×6 + 14)/6 = 7 j ; la moyenne simple (8 j) surpondère le pessimiste — la distribution est asymétrique vers le risque',
-        en: 'PERT = (4 + 4×6 + 14)/6 = 7d; the simple average (8d) overweights the pessimistic — the distribution is risk-skewed',
+        fr: "PERT = 7 j : la moyenne simple (8 j) surpondère le pessimiste",
+        en: "PERT = 7 d: the simple average (8 d) overweights the pessimistic value",
       },
       { fr: 'PERT = 8 j : la moyenne des trois valeurs', en: 'PERT = 8d: the average of the three values' },
       { fr: 'PERT = 6 j : la valeur la plus probable', en: 'PERT = 6d: the most likely value' },
@@ -305,8 +305,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: 'Des classes de service : une voie « expedite » à capacité limitée avec règles explicites, sans détruire le flux standard',
-        en: 'Classes of service: a capacity-limited “expedite” lane with explicit policies, without destroying the standard flow',
+        fr: "Des classes de service : une voie expedite à capacité limitée",
+        en: "Classes of service: an expedite lane with limited capacity",
       },
       { fr: 'Traiter les urgences en dehors du tableau', en: 'Handle emergencies off the board' },
       { fr: 'Doubler les limites de WIP', en: 'Double the WIP limits' },
@@ -328,8 +328,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "La valeur d'apprentissage du pilote : les tests valident le produit, le pilote valide l'ADOPTION — proposer au pire un pilote raccourci sur le contexte le plus risqué",
-        en: 'The pilot’s learning value: tests validate the product, the pilot validates ADOPTION — at worst propose a shortened pilot on the riskiest context',
+        fr: "La valeur d'apprentissage du pilote : il valide l'ADOPTION, pas seulement le produit",
+        en: "The pilot’s learning value: it validates ADOPTION, not just the product",
       },
       { fr: "Accepter : les tests suffisent", en: 'Accept: testing is enough' },
       { fr: 'Refuser tout compromis sur la durée du pilote', en: 'Refuse any compromise on pilot duration' },
@@ -351,8 +351,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "Traiter les deux volets : notifier formellement l'écart au fournisseur (réserves, plan de complétion) et recadrer en interne la délégation de validation",
-        en: 'Address both sides: formally notify the vendor of the gap (reservations, completion plan) and internally reset the sign-off delegation',
+        fr: "Notifier formellement l'écart au fournisseur et recadrer la délégation interne",
+        en: "Formally notify the vendor of the gap and reframe internal delegation",
       },
       { fr: 'Annuler rétroactivement le paiement du fournisseur', en: 'Retroactively cancel the vendor’s payment' },
       { fr: "Laisser passer : le jalon suivant compensera", en: 'Let it slide: the next milestone will compensate' },
@@ -374,8 +374,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "Des jalons binaires à granularité fine (terminé/non terminé, règle 0/100 ou 50/50) fondés sur des livrables vérifiables — le « % ressenti » est invérifiable",
-        en: 'Fine-grained binary milestones (done/not done, 0/100 or 50/50 rule) based on verifiable deliverables — “felt %” is unverifiable',
+        fr: "Des jalons binaires fins, fondés sur des livrables vérifiables",
+        en: "Fine-grained binary milestones based on verifiable deliverables",
       },
       { fr: 'Demander des % plus précis (à la décimale)', en: 'Ask for more precise percentages (to the decimal)' },
       { fr: "Faire estimer le % par le management", en: 'Have management estimate the %' },
@@ -397,8 +397,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "Une clôture complète et formelle : inventorier et transférer les livrables partiels réutilisables, documenter l'état, archiver, capturer les leçons et libérer les ressources proprement",
-        en: 'A full formal closure: inventory and hand over reusable partial deliverables, document the state, archive, capture lessons and release resources cleanly',
+        fr: "Une clôture formelle complète : transférer les livrables, archiver, capturer les leçons",
+        en: "A full formal closure: transfer deliverables, archive, capture lessons",
       },
       { fr: 'Rien : le projet annulé n’a plus de valeur', en: 'Nothing: a cancelled project has no more value' },
       { fr: 'Garder l’équipe jusqu’à épuisement du budget', en: 'Keep the team until the budget runs out' },
@@ -420,8 +420,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "La coordination inter-trains (rôles et événements de synchronisation) pour ré-arbitrer périmètre, dépendances et date au niveau de la solution",
-        en: 'Cross-train coordination (sync roles and events) to re-arbitrate scope, dependencies and date at the solution level',
+        fr: "La coordination inter-trains pour ré-arbitrer au niveau solution",
+        en: "Cross-train coordination to re-arbitrate at solution level",
       },
       { fr: 'Ajouter des équipes au train A', en: 'Add teams to train A' },
       { fr: "Laisser chaque train gérer indépendamment", en: 'Let each train manage independently' },
@@ -443,8 +443,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "Mettre le plan à jour formellement pour refléter la pratique supérieure (avec preuves d'efficacité), via le processus de changement du plan",
-        en: 'Formally update the plan to reflect the superior practice (with effectiveness evidence), through the plan change process',
+        fr: "Mettre le plan à jour formellement avec preuves d'efficacité",
+        en: "Formally update the plan with evidence of effectiveness",
       },
       { fr: 'Réimposer les inspections prévues au plan', en: 'Re-impose the planned inspections' },
       { fr: "Laisser l'écart : la pratique fonctionne", en: 'Leave the gap: the practice works' },
@@ -466,8 +466,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "Limiter le travail en cours et « swarmer » : finir les stories une à une (flux) plutôt que toutes les commencer en parallèle",
-        en: 'Limit WIP and swarm: finish stories one by one (flow) rather than starting them all in parallel',
+        fr: "Limiter le WIP et « swarmer » pour finir les stories une à une",
+        en: "Limit WIP and swarm to finish stories one by one",
       },
       { fr: 'Allonger la durée des itérations', en: 'Lengthen the iterations' },
       { fr: 'Compter les stories codées dans la vélocité', en: 'Count coded stories in velocity' },
@@ -489,8 +489,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "Traiter comme risque de financement critique : compression ciblée du chemin du jalon, dialogue anticipé avec le financeur sur les conditions, et plan de trésorerie de secours",
-        en: 'Treat it as a critical funding risk: targeted compression of the milestone path, early dialogue with the funder about conditions, and a backup cash plan',
+        fr: "Un risque de financement critique : compresser le chemin du jalon, dialoguer avec le financeur, prévoir la trésorerie",
+        en: "A critical funding risk: compress the milestone path, talk to the funder, plan cash",
       },
       { fr: 'Attendre le jalon et négocier ensuite', en: 'Wait for the milestone and negotiate afterwards' },
       { fr: 'Déclarer le jalon atteint sur la base du travail prévu', en: 'Declare the milestone met based on planned work' },
@@ -512,8 +512,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "La réserve couvre les risques RESTANTS, pas la performance passée : elle ne se libère qu'à mesure que les risques associés expirent ou se referment",
-        en: 'The reserve covers REMAINING risks, not past performance: it is released only as the associated risks expire or close',
+        fr: "La réserve couvre les risques RESTANTS, pas la performance passée",
+        en: "The reserve covers REMAINING risks, not past performance",
       },
       { fr: "Ce n'est pas prématuré : la performance justifie la libération", en: 'It is not premature: performance justifies the release' },
       { fr: 'La réserve ne se libère jamais avant la clôture', en: 'Reserves are never released before closure' },
@@ -535,8 +535,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "Appliquer le processus d'exception du gel : évaluation d'impact expresse et décision par l'autorité désignée — pas de contournement informel, même « micro »",
-        en: 'Apply the freeze exception process: expedited impact assessment and decision by the designated authority — no informal bypass, even “micro”',
+        fr: "Suivre le processus d'exception du gel, avec évaluation d'impact expresse",
+        en: "Follow the freeze exception process, with an express impact assessment",
       },
       { fr: "Accepter : un texte ne casse rien", en: 'Accept: text cannot break anything' },
       { fr: 'Refuser sans examen : le gel est absolu', en: 'Refuse without review: the freeze is absolute' },
@@ -558,8 +558,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "Une priorisation par sévérité×impact avec SLA par classe de sévérité, et un indicateur suivi sur les critiques (pas le volume brut)",
-        en: 'Severity×impact prioritization with per-severity SLAs, and a tracked metric on criticals (not raw volume)',
+        fr: "Prioriser par sévérité × impact, avec SLA, et suivre les critiques",
+        en: "Prioritize by severity × impact, with SLAs, and track the critical ones",
       },
       { fr: 'Un objectif de réduction du nombre total', en: 'A total-count reduction target' },
       { fr: 'Une prime au nombre d’anomalies corrigées', en: 'A bonus per defect fixed' },
@@ -581,8 +581,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "Collaborer avec le juridique sur le flux : modèles pré-approuvés, seuils de délégation, lots de revue — et anticiper les demandes dans le planning",
-        en: 'Work with legal on the flow: pre-approved templates, delegation thresholds, batched reviews — and front-load requests in the schedule',
+        fr: "Collaborer avec le juridique : modèles pré-approuvés, seuils, lots de revue",
+        en: "Collaborate with legal: pre-approved templates, thresholds, review batches",
       },
       { fr: 'Contourner le juridique pour les petits contrats', en: 'Bypass legal for small contracts' },
       { fr: 'Escalader le juridique comme risque au sponsor', en: 'Escalate legal as a risk to the sponsor' },
@@ -604,8 +604,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "Un jalon de ré-estimation financé : 1-2 sprints d'exploration qui réduisent l'incertitude, puis un engagement fondé sur des données réelles",
-        en: 'A funded re-estimation milestone: 1-2 exploration sprints that reduce uncertainty, then a commitment based on real data',
+        fr: "Un jalon de ré-estimation financé : explorer 1-2 sprints puis s'engager",
+        en: "A funded re-estimation milestone: explore 1-2 sprints, then commit",
       },
       { fr: "S'engager sur 8 sprints (le pire cas)", en: 'Commit to 8 sprints (the worst case)' },
       { fr: "S'engager sur 3 sprints (le meilleur cas)", en: 'Commit to 3 sprints (the best case)' },
@@ -627,8 +627,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "Des options chiffrées avec risques : lancement limité (volume plafonné/progressif), report, ou lancement à risque documenté — avec votre recommandation",
-        en: 'Costed options with risks: limited launch (capped/progressive volume), postponement, or documented at-risk launch — with your recommendation',
+        fr: "Des options chiffrées et risquées (lancement limité, report, risque assumé) avec recommandation",
+        en: "Costed, risk-rated options (limited launch, delay, accepted risk) with a recommendation",
       },
       { fr: 'Le maintien du lancement : la date est publique', en: 'Holding the launch: the date is public' },
       { fr: 'Le report : seule option responsable', en: 'Postponement: the only responsible option' },
@@ -650,8 +650,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "Rétablir la boucle information → décision : estimations par ceux qui font, revues de risques AVEC actions et propriétaires, reporting factuel protégé",
-        en: 'Restore the information → decision loop: estimates by those who do the work, risk reviews WITH actions and owners, protected factual reporting',
+        fr: "Rétablir la boucle information → décision, avec reporting factuel protégé",
+        en: "Restore the information → decision loop, with protected factual reporting",
       },
       { fr: 'Changer l’équipe pour repartir à neuf', en: 'Replace the team for a fresh start' },
       { fr: 'Ajouter des niveaux de validation supplémentaires', en: 'Add extra approval layers' },
@@ -673,8 +673,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "Un planning d'intégration maître partagé : jalons d'interface contractualisés, environnement d'intégration continue et instance de coordination récurrente",
-        en: 'A shared master integration schedule: contracted interface milestones, a continuous integration environment and a recurring coordination forum',
+        fr: "Un planning d'intégration maître avec jalons d'interface contractualisés",
+        en: "A master integration schedule with contractualized interface milestones",
       },
       { fr: 'Des pénalités de retard plus sévères pour chacun', en: 'Harsher delay penalties for each vendor' },
       { fr: 'Un intégrateur unique choisi parmi les trois', en: 'A single integrator picked from the three' },
@@ -696,8 +696,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "Négocier avec le client une acceptation avec réserves : liste des anomalies classées, plan de correction daté post-livraison, et avenant formalisant l'accord",
-        en: 'Negotiate acceptance with reservations: a classified defect list, a dated post-delivery fix plan, and an amendment formalizing the agreement',
+        fr: "Négocier une acceptation avec réserves : liste classée, correction datée, avenant",
+        en: "Negotiate acceptance with reservations: ranked list, dated fix, amendment",
       },
       { fr: 'Livrer en masquant les anomalies connues', en: 'Deliver while concealing the known defects' },
       { fr: 'Repousser unilatéralement la livraison de 5 semaines', en: 'Unilaterally push delivery by 5 weeks' },
@@ -719,8 +719,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "Ce qui n'est PAS dans les documents : dynamiques des parties prenantes, risques sensibles, engagements informels, historique des décisions — et des introductions en personne",
-        en: 'What is NOT in the documents: stakeholder dynamics, sensitive risks, informal commitments, decision history — plus in-person introductions',
+        fr: "Ce qui n'est PAS écrit : dynamiques, risques sensibles, engagements informels",
+        en: "What is NOT written: dynamics, sensitive risks, informal commitments",
       },
       { fr: 'La relecture ensemble de tout le plan de management', en: 'Reading the whole management plan together' },
       { fr: "La liste des tâches en cours dans l'outil", en: 'The list of open tasks in the tool' },
@@ -744,8 +744,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "P2 peut primer : en crise de trésorerie, le délai de récupération devient un critère de survie qui peut supplanter la VAN — la recommandation doit expliciter ce compromis",
-        en: 'P2 can prevail: in a cash crisis, payback becomes a survival criterion that may outweigh NPV — the recommendation must make this trade-off explicit',
+        fr: "P2 : en crise de trésorerie, le payback peut primer sur la VAN, à expliciter",
+        en: "P2: in a cash crunch, payback can outweigh NPV, to be made explicit",
       },
       { fr: 'P1 toujours : la VAN est le critère supérieur', en: 'Always P1: NPV is the superior criterion' },
       { fr: 'P2 toujours : le payback prime en toute situation', en: 'Always P2: payback always comes first' },
@@ -767,8 +767,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "Le biais des coûts irrécupérables : la décision ne doit comparer que le coût RESTANT (1 M€) aux bénéfices résiduels — les 2 M€ sont dépensés quelle que soit la décision",
-        en: 'The sunk cost fallacy: the decision must compare only the REMAINING cost ($1M) to residual benefits — the $2M is spent regardless of the decision',
+        fr: "Le biais des coûts irrécupérables : comparer seulement le coût restant aux bénéfices",
+        en: "The sunk-cost bias: compare only the remaining cost to benefits",
       },
       { fr: "Rien : terminer ce qu'on commence est une règle saine", en: 'Nothing: finishing what you start is a healthy rule' },
       { fr: 'Un compromis : ne dépenser que 500 k€ de plus', en: 'A compromise: spend only $500K more' },
@@ -790,8 +790,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "Une stratégie d'anticipation modulée : implémenter maintenant les exigences déjà certaines, isoler architecturalement les zones incertaines, et suivre activement les décrets",
-        en: 'A modulated anticipation strategy: implement the already-certain requirements now, architecturally isolate the uncertain areas, and actively track the implementing rules',
+        fr: "Une anticipation modulée : implémenter le certain, isoler l'incertain, suivre les décrets",
+        en: "Modulated anticipation: implement the certain, isolate the uncertain, track decrees",
       },
       { fr: 'Tout adapter immédiatement aux exigences supposées', en: 'Adapt everything now to the assumed requirements' },
       { fr: 'Attendre les décrets : rien n’est encore obligatoire', en: 'Wait for the rules: nothing is mandatory yet' },
@@ -813,8 +813,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "La réalisation des bénéfices exige un plan de transition avec extinction de l'ancien processus, des mesures d'adoption et un propriétaire des bénéfices actif APRÈS la livraison",
-        en: 'Benefits realization requires a transition plan with retirement of the old process, adoption metrics and an active benefits owner AFTER delivery',
+        fr: "Un plan de transition, des mesures d'adoption et un propriétaire des bénéfices après la livraison",
+        en: "A transition plan, adoption measures and a benefits owner after delivery",
       },
       { fr: 'Les utilisateurs étaient simplement réfractaires', en: 'The users were simply resistant' },
       { fr: 'Les bénéfices cibles étaient trop ambitieux', en: 'The benefit targets were too ambitious' },
@@ -836,8 +836,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "Détruire de la valeur en continuant d'investir dans un objectif potentiellement caduc — il faut forcer une décision rapide avec des options chiffrées (pivot, arrêt, poursuite)",
-        en: 'Destroying value by continuing to invest in a possibly obsolete objective — force a rapid decision with costed options (pivot, stop, continue)',
+        fr: "Investir dans un objectif peut-être caduc : forcer une décision avec options chiffrées",
+        en: "Investing in a possibly obsolete goal: force a decision with costed options",
       },
       { fr: "Démotiver l'équipe par l'incertitude", en: 'Demotivating the team through uncertainty' },
       { fr: 'Perdre la face devant le comité', en: 'Losing face before the committee' },
@@ -859,8 +859,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "Une analyse de valeur élargie : scénarios de taxe carbone, exigences clients futures, risque d'actif échoué et image — le surcoût de 12,5 % s'évalue contre ces flux, pas seulement contre le CAPEX",
-        en: 'An extended value analysis: carbon tax scenarios, future customer requirements, stranded asset risk and reputation — the 12.5% premium is weighed against those flows, not just CAPEX',
+        fr: "Une analyse de valeur élargie : taxe carbone, exigences clients, actif échoué",
+        en: "A broader value analysis: carbon tax, customer requirements, stranded asset",
       },
       { fr: 'Le standard : 1,5 M€ d’économie certaine prime', en: 'Standard: the certain $1.5M saving prevails' },
       { fr: 'Le bas-carbone : l’écologie prime toujours', en: 'Low-carbon: ecology always prevails' },
@@ -882,8 +882,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "L'inaction laisse l'opposition se structurer (recours, blocages) : engager les riverains et l'élue maintenant — mesures d'atténuation, canal de plaintes, communication de chantier",
-        en: 'Inaction lets opposition organize (appeals, blockades): engage residents and the councillor now — mitigation measures, a complaints channel, construction communication',
+        fr: "L'inaction laisse l'opposition se structurer : engager riverains et élue maintenant",
+        en: "Inaction lets opposition build: engage residents and the official now",
       },
       { fr: "Aucun risque : le permis protège juridiquement le projet", en: 'No risk: the permit legally protects the project' },
       { fr: 'Répondre à l’élue par voie de presse', en: 'Answer the councillor through the press' },
@@ -905,8 +905,8 @@ export const HARD_QUESTIONS_3: Question[] = [
     },
     options: [
       {
-        fr: "Corriger et faire remonter le calcul complet à la gouvernance : la décision de poursuivre doit reposer sur des données exactes, même si elle vous est défavorable",
-        en: 'Correct the figures and raise the complete calculation to governance: the continue decision must rest on accurate data, even if unfavorable to you',
+        fr: "Corriger et remonter le calcul complet à la gouvernance, même défavorable",
+        en: "Correct it and escalate the full calculation to governance, even if unfavorable",
       },
       { fr: "Ne rien dire : l'approbation est acquise", en: 'Say nothing: approval is secured' },
       { fr: 'Réduire les coûts de formation pour remonter le ROI', en: 'Cut training costs to lift the ROI' },

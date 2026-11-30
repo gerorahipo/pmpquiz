@@ -60,7 +60,7 @@ export const CHANGE_CLOSURE_QUESTIONS: Question[] = [
       en: 'What does the term “hypercare” refer to at project closure?',
     },
     options: [
-      { fr: 'Un support renforcé post-implémentation, immédiatement après la mise en service', en: 'Intensified post-implementation support, immediately after go-live' },
+      { fr: "Un support renforcé juste après la mise en service", en: "Reinforced support right after go-live" },
       { fr: 'Un type de contrat à coûts remboursables', en: 'A type of cost-reimbursable contract' },
       { fr: 'Une technique de priorisation des exigences', en: 'A requirements prioritization technique' },
       { fr: 'Un outil de gestion de la configuration', en: 'A configuration management tool' },
@@ -104,7 +104,7 @@ export const CHANGE_CLOSURE_QUESTIONS: Question[] = [
       en: 'A team achieved a first visible win in its change initiative (step 6 of Kotter’s model) and considers the work done. What is the BEST assessment of this situation?',
     },
     options: [
-      { fr: "C'est prématuré : il reste à consolider l'élan et à ancrer durablement le changement dans la culture organisationnelle (étapes 7 et 8)", en: 'It is premature: momentum still needs consolidating and the change durably anchoring in the organizational culture (steps 7 and 8)' },
+      { fr: "Prématuré : il faut consolider l'élan et ancrer le changement (étapes 7 et 8)", en: "Premature: consolidate momentum and anchor the change (steps 7 and 8)" },
       { fr: "C'est correct : une victoire à court terme marque la fin du processus de changement", en: 'That is correct: a short-term win marks the end of the change process' },
       { fr: "Il faut revenir à l'étape 1 et recommencer le processus depuis le début", en: 'They must go back to step 1 and restart the process from the beginning' },
       { fr: "Cela dépend uniquement de la taille de l'organisation", en: 'It depends solely on the organization’s size' },
@@ -125,7 +125,7 @@ export const CHANGE_CLOSURE_QUESTIONS: Question[] = [
       en: 'Six months after a predictive project closes, who is generally responsible for verifying that the expected benefits are actually being realized?',
     },
     options: [
-      { fr: "Le responsable des bénéfices (benefits owner), désigné dans le plan de gestion des bénéfices, qui survit à la clôture du projet", en: 'The benefits owner, designated in the benefits management plan, who outlives the project closure' },
+      { fr: "Le responsable des bénéfices, désigné dans le plan de gestion des bénéfices", en: "The benefits owner named in the benefits management plan" },
       { fr: "Le chef de projet, qui reste en poste indéfiniment après la clôture", en: 'The project manager, who remains in post indefinitely after closure' },
       { fr: "Personne : la responsabilité s'arrête à la clôture du projet", en: 'No one: responsibility ends at project closure' },
       { fr: "L'équipe projet, qui est maintenue en place spécifiquement pour cela", en: 'The project team, kept in place specifically for this purpose' },
@@ -169,7 +169,7 @@ export const CHANGE_CLOSURE_QUESTIONS: Question[] = [
       en: 'An organization launches a major transformation by immediately formulating a detailed vision and assigning execution tasks, without first establishing a sense of urgency or building a coalition of influential allies. The initiative meets widespread resistance. Per Kotter’s model, what is the BEST explanation?',
     },
     options: [
-      { fr: "Les deux premières étapes (urgence, coalition) ont été sautées : sans adhésion préalable, l'action rencontre une résistance qui aurait pu être anticipée et atténuée", en: 'The first two steps (urgency, coalition) were skipped: without prior buy-in, the action meets resistance that could have been anticipated and mitigated' },
+      { fr: "Les étapes 1 et 2 (urgence, coalition) ont été sautées : l'adhésion manque", en: "Steps 1 and 2 (urgency, coalition) were skipped: buy-in is missing" },
       { fr: "La vision était mal formulée, c'est la seule cause possible de résistance selon le modèle", en: 'The vision was poorly formulated — the model’s only possible cause of resistance' },
       { fr: "Le modèle de Kotter ne s'applique pas aux transformations majeures, seulement aux petits changements", en: 'Kotter’s model does not apply to major transformations, only to small changes' },
       { fr: "La résistance est aléatoire et ne peut être reliée à l'ordre des étapes suivies", en: 'Resistance is random and cannot be linked to the order of steps followed' },

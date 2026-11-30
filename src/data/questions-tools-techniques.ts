@@ -44,7 +44,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
       { fr: "Répartir le personnel entre les projets du portefeuille", en: 'Allocate staff across the portfolio’s projects' },
       { fr: "Mesurer le moral et la satisfaction de l'équipe", en: 'Measure team morale and satisfaction' },
       { fr: "Découper la phase suivante en lots de travaux", en: 'Break the next phase down into work packages' },
-      { fr: "Décider, au vu des résultats, si le projet continue, est modifié ou est arrêté", en: 'Decide, based on results, whether the project continues, is modified, or is stopped' },
+      { fr: "Décider si le projet continue, est modifié ou arrêté", en: "Decide whether the project continues, is modified or stopped" },
     ],
     correct: 3,
     explanation: {
@@ -64,7 +64,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
     options: [
       { fr: "Comme un actif organisationnel, car elle modifie les procédures internes", en: 'As an organizational process asset, because it changes internal procedures' },
       { fr: "Comme une leçon apprise, car elle servira aux projets futurs", en: 'As a lesson learned, because it will inform future projects' },
-      { fr: "Comme un facteur environnemental de l'entreprise, car elle provient de l'extérieur de l'organisation", en: 'As an enterprise environmental factor, because it originates outside the organization' },
+      { fr: "Un facteur environnemental de l'entreprise, car externe à l'organisation", en: "An enterprise environmental factor, being external to the organization" },
       { fr: "Comme une base de connaissances de l'organisation", en: 'As an organizational knowledge base' },
     ],
     correct: 2,
@@ -105,7 +105,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
     },
     options: [
       { fr: "Le comité de pilotage", en: 'The steering committee' },
-      { fr: "Le bureau de gestion de projets (PMO)", en: 'The project management office (PMO)' },
+      { fr: "Le bureau de gestion de projets (PMO)", en: "The project management office (PMO)" },
       { fr: "Le sponsor", en: 'The sponsor' },
       { fr: "Le responsable fonctionnel", en: 'The functional manager' },
     ],
@@ -191,7 +191,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
       { fr: "Les informations historiques", en: 'Historical information' },
       { fr: "Les leçons apprises", en: 'Lessons learned' },
       { fr: "Le PMIS", en: 'The PMIS' },
-      { fr: "Le jugement d'expert (experts externes ou consultants)", en: 'Expert judgment (external experts or consultants)' },
+      { fr: "Le jugement d'expert (consultants externes)", en: "Expert judgment (external consultants)" },
     ],
     correct: 3,
     explanation: {
@@ -253,7 +253,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
     options: [
       { fr: "L'analyse des causes racines", en: 'Root cause analysis' },
       { fr: "L'analyse des tendances", en: 'Trend analysis' },
-      { fr: "L'analyse FFOM (SWOT : forces, faiblesses, opportunités, menaces)", en: 'SWOT analysis (strengths, weaknesses, opportunities, threats)' },
+      { fr: "L'analyse FFOM (SWOT)", en: "SWOT analysis" },
       { fr: "L'analyse multicritère", en: 'Multicriteria analysis' },
     ],
     correct: 2,
@@ -338,7 +338,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
       { fr: "Retenir A, car sa VAN est la plus élevée", en: 'Select A, because it has the highest NPV' },
       { fr: "Retenir C, car il est remboursé le plus vite", en: 'Select C, because it pays back fastest' },
       { fr: "Écarter A, car il demande le plus de ressources", en: 'Eliminate A, because it needs the most resources' },
-      { fr: "Réaliser une analyse multicritère combinant valeur, ressources et délai de récupération", en: 'Run a multicriteria analysis combining value, resources and payback period' },
+      { fr: "Une analyse multicritère combinant valeur, ressources et payback", en: "A multicriteria analysis combining value, resources and payback" },
     ],
     correct: 3,
     explanation: {
@@ -399,7 +399,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
     },
     options: [
       { fr: "Accepter les fonctionnalités pour maximiser la valeur future", en: 'Accept the features to maximize future value' },
-      { fr: "Évaluer l'impact des demandes sur les objectifs du projet et faciliter une décision éclairée avec les parties prenantes concernées", en: 'Assess the requests’ impact on project objectives and facilitate an informed decision with the relevant stakeholders' },
+      { fr: "Évaluer l'impact sur les objectifs et faciliter une décision éclairée", en: "Assess the impact on objectives and facilitate an informed decision" },
       { fr: "Refuser immédiatement les demandes pour protéger la date réglementaire", en: 'Immediately reject the requests to protect the regulatory date' },
       { fr: "Reporter toutes les demandes après la mise en production pour éviter tout retard", en: 'Defer all requests until after go-live to avoid any delay' },
     ],
@@ -443,7 +443,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
       { fr: "Le lancer immédiatement, la VAN étant le critère de sélection le plus important", en: 'Launch it immediately since NPV is the most important selection criterion' },
       { fr: "Annuler les autres projets pour libérer les ressources", en: 'Cancel the other projects to free the resources' },
       { fr: "Reporter le projet jusqu'à ce que les ressources se libèrent, sans analyse", en: 'Postpone until resources free up, without analysis' },
-      { fr: "Évaluer l'impact sur le portefeuille et analyser les compromis entre valeur créée et capacité disponible", en: 'Assess the portfolio impact and analyze trade-offs between value created and available capacity' },
+      { fr: "Évaluer l'impact portefeuille et les compromis valeur/capacité", en: "Assess portfolio impact and the value/capacity trade-offs" },
     ],
     correct: 3,
     explanation: {

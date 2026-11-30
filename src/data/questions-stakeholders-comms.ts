@@ -146,7 +146,7 @@ export const STAKEHOLDERS_COMMS_QUESTIONS: Question[] = [
       en: 'A team grows from 8 to 15 people during the project. What happens to the number of communication channels, and what is the PM’s appropriate response?',
     },
     options: [
-      { fr: 'Les canaux passent de 28 à 105 ; il faut restructurer la communication (sous-équipes, décisions documentées)', en: 'Channels go from 28 to 105; communication must be restructured (sub-teams, documented decisions)' },
+      { fr: "De 28 à 105 canaux : restructurer la communication (sous-équipes, décisions écrites)", en: "From 28 to 105 channels: restructure communication (sub-teams, written decisions)" },
       { fr: 'Les canaux passent de 28 à 105 ; il suffit de planifier plus de réunions générales', en: 'Channels go from 28 to 105; simply schedule more general meetings' },
       { fr: 'Les canaux restent stables tant que le périmètre ne change pas', en: 'Channels stay stable as long as scope does not change' },
       { fr: 'Les canaux doublent seulement, comme le nombre de personnes', en: 'Channels only double, like the headcount' },
@@ -167,7 +167,7 @@ export const STAKEHOLDERS_COMMS_QUESTIONS: Question[] = [
       en: 'After a sprint demo, the CSAT collected from users is excellent. Yet the quarterly NPS measured among sponsors has been steadily declining for two quarters. How should this be interpreted?',
     },
     options: [
-      { fr: 'La satisfaction ponctuelle sur les livrables ne garantit pas l’adhésion globale et durable : les deux signaux doivent être traités séparément', en: 'Punctual satisfaction with deliverables does not guarantee overall, lasting buy-in: both signals must be addressed separately' },
+      { fr: "Une satisfaction ponctuelle ne garantit pas l'adhésion durable : les traiter séparément", en: "One-off satisfaction does not guarantee lasting buy-in: treat them separately" },
       { fr: 'Le NPS en baisse est une anomalie à ignorer puisque le CSAT est excellent', en: 'The declining NPS is an anomaly to ignore since CSAT is excellent' },
       { fr: 'Il faut cesser de mesurer le CSAT, qui donne un signal contradictoire', en: 'Stop measuring CSAT, since it gives a contradictory signal' },
       { fr: 'Le NPS et le CSAT mesurent la même chose ; l’un des deux résultats est forcément erroné', en: 'NPS and CSAT measure the same thing; one of the two results must be wrong' },
@@ -190,7 +190,7 @@ export const STAKEHOLDERS_COMMS_QUESTIONS: Question[] = [
       en: 'The deliverable approval process requires multiple back-and-forths and sign-offs. Yet each individual deliverable gets a good CSAT. What does a high CES (Customer Effort Score) reveal here, and what is the BEST action?',
     },
     options: [
-      { fr: "Le CES révèle une friction structurelle qui prédit un désengagement futur même si la satisfaction ponctuelle est bonne : simplifier le processus d'approbation", en: 'CES reveals structural friction that predicts future disengagement even though punctual satisfaction is good: simplify the approval process' },
+      { fr: "Le CES révèle une friction qui prédit un désengagement : simplifier l'approbation", en: "CES reveals friction that predicts disengagement: simplify the approval" },
       { fr: 'Un CES élevé est sans conséquence tant que le CSAT reste bon', en: 'A high CES has no consequence as long as CSAT stays good' },
       { fr: "Ignorer le CES, car il ne s'applique qu'aux produits commerciaux, pas aux projets internes", en: 'Ignore CES, since it only applies to commercial products, not internal projects' },
       { fr: 'Augmenter la fréquence des validations pour rassurer les parties prenantes', en: 'Increase sign-off frequency to reassure stakeholders' },
@@ -211,7 +211,7 @@ export const STAKEHOLDERS_COMMS_QUESTIONS: Question[] = [
       en: 'Two stakeholders are both classified as “resistant”. One actively blocks decisions in committee, the other privately voices concerns but blocks nothing publicly. What is the BEST reading of the situation?',
     },
     options: [
-      { fr: "Le niveau d'engagement partagé (résistant) ne suffit pas à choisir la stratégie : le pouvoir, l'influence et le mode d'expression de la résistance doivent aussi être analysés pour adapter l'approche", en: 'The shared engagement level (resistant) is not enough to choose the strategy: power, influence and how the resistance is expressed must also be analyzed to tailor the approach' },
+      { fr: "Le niveau d'engagement ne suffit pas : analyser aussi pouvoir, influence et mode de résistance", en: "Engagement level is not enough: also analyze power, influence and how resistance shows" },
       { fr: "Le même plan d'engagement standard convient aux deux, puisqu'elles partagent le même niveau", en: 'The same standard engagement plan fits both, since they share the same level' },
       { fr: "Seule celle qui bloque publiquement mérite l'attention du chef de projet", en: 'Only the one blocking publicly deserves the PM’s attention' },
       { fr: "Il faut escalader immédiatement les deux cas au sponsor", en: 'Both cases must be immediately escalated to the sponsor' },

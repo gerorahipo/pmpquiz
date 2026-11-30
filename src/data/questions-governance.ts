@@ -18,7 +18,7 @@ export const GOVERNANCE_QUESTIONS: Question[] = [
       en: 'In an agile environment, governance is described as “lightweight and self-governed”. What does that mean?',
     },
     options: [
-      { fr: "La responsabilité de la gouvernance est portée collectivement par l'équipe, pas par un comité formel", en: 'Governance responsibility is carried collectively by the team, not by a formal committee' },
+      { fr: "La responsabilité est portée collectivement par l'équipe, non par un comité", en: "Responsibility is carried collectively by the team, not by a committee" },
       { fr: "Il n'existe aucune forme de gouvernance dans un projet agile", en: 'No form of governance exists in an agile project' },
       { fr: "La gouvernance est entièrement déléguée à un PMO directif", en: 'Governance is entirely delegated to a directive PMO' },
       { fr: "La gouvernance devient obligatoirement plus stricte qu'en prédictif", en: 'Governance necessarily becomes stricter than in a predictive context' },
@@ -81,7 +81,7 @@ export const GOVERNANCE_QUESTIONS: Question[] = [
       en: 'What is the difference between EXPLICIT and TACIT knowledge?',
     },
     options: [
-      { fr: "L'explicite est documentée et facilement partageable ; la tacite est fondée sur l'expérience et difficile à transférer", en: 'Explicit knowledge is documented and easily shared; tacit knowledge is experience-based and hard to transfer' },
+      { fr: "L'explicite est documentée ; la tacite vient de l'expérience, difficile à transférer", en: "Explicit is documented; tacit comes from experience and is hard to transfer" },
       { fr: 'Les deux termes désignent la même chose', en: 'Both terms describe the same thing' },
       { fr: "L'explicite est toujours plus précieuse que la tacite", en: 'Explicit knowledge is always more valuable than tacit knowledge' },
       { fr: 'La tacite se transfère automatiquement à la clôture du projet', en: 'Tacit knowledge automatically transfers at project closure' },
@@ -125,7 +125,7 @@ export const GOVERNANCE_QUESTIONS: Question[] = [
       en: 'What are the three elements effective governance rests on, per the Governance performance domain framework?',
     },
     options: [
-      { fr: "Des indicateurs cibles alignés stratégiquement, des indicateurs avancés donnant des signaux précoces, et des mécanismes de rétroaction", en: 'Strategically aligned target indicators, leading indicators giving early signals, and feedback mechanisms' },
+      { fr: "Des indicateurs cibles alignés, des indicateurs avancés et des mécanismes de rétroaction", en: "Aligned target indicators, leading indicators and feedback mechanisms" },
       { fr: "Un PMO directif, un comité de pilotage et un plan de management des risques", en: 'A directive PMO, a steering committee, and a risk management plan' },
       { fr: "Un business case, une charte de projet et un registre des parties prenantes", en: 'A business case, a project charter, and a stakeholder register' },
       { fr: "Des contrats à prix forfaitaire, une matrice RACI et une revue de code", en: 'Fixed-price contracts, a RACI matrix, and a code review' },
@@ -146,7 +146,7 @@ export const GOVERNANCE_QUESTIONS: Question[] = [
       en: 'An expert holding key, never-documented knowledge is about to leave the project in two weeks. What is the BEST knowledge-governance action?',
     },
     options: [
-      { fr: "Organiser activement le transfert (mentorat, storytelling, documentation) pour convertir cette connaissance tacite en connaissance explicite avant son départ", en: 'Actively organize the transfer (mentoring, storytelling, documentation) to convert this tacit knowledge into explicit knowledge before she leaves' },
+      { fr: "Organiser le transfert (mentorat, récits, documentation) avant son départ", en: "Organize the transfer (mentoring, stories, documentation) before she leaves" },
       { fr: "Ne rien faire : la connaissance tacite n'est de toute façon pas transférable", en: 'Do nothing: tacit knowledge is not transferable anyway' },
       { fr: "Attendre son départ puis reconstituer la connaissance à partir des livrables existants", en: 'Wait until she leaves, then reconstruct the knowledge from existing deliverables' },
       { fr: "Demander un rapport écrit de sa part le dernier jour", en: 'Ask her for a written report on her last day' },
@@ -167,7 +167,7 @@ export const GOVERNANCE_QUESTIONS: Question[] = [
       en: 'An organization already has strong internal expertise on a strategic component requiring significant innovation. Which option does the “make-or-buy” analysis favor, and why?',
     },
     options: [
-      { fr: "Faire (internaliser) : exploite l'expertise disponible, souvent moins coûteux pour une innovation significative, et renforce le contrôle sur un livrable stratégique", en: 'Make (insource): leverages available expertise, often cheaper for significant innovation, and strengthens control over a strategic deliverable' },
+      { fr: "Faire : exploiter l'expertise disponible et garder le contrôle du livrable", en: "Make: leverage the available expertise and keep control of the deliverable" },
       { fr: "Acheter (externaliser) : transfère systématiquement le risque, donc toujours préférable", en: 'Buy (outsource): systematically transfers risk, so always preferable' },
       { fr: "Le choix est indifférent tant que le prix est comparable", en: 'The choice is indifferent as long as the price is comparable' },
       { fr: "Acheter, car cela libère automatiquement des capacités internes quel que soit le contexte", en: 'Buy, because it automatically frees internal capacity regardless of context' },

@@ -60,7 +60,7 @@ export const EXTRA_QUESTIONS: Question[] = [
       en: 'Which forms of a project manager’s power are considered the most effective and durable?',
     },
     options: [
-      { fr: 'Le pouvoir d’expertise et le pouvoir de référence (charisme, respect)', en: 'Expert power and referent power (charisma, respect)' },
+      { fr: "Le pouvoir d'expertise et de référence", en: "Expert and referent power" },
       { fr: 'Le pouvoir de récompense et le pouvoir de sanction', en: 'Reward power and penalty power' },
       { fr: 'Le pouvoir formel lié au poste', en: 'Formal positional power' },
       { fr: 'Le pouvoir de sanction uniquement', en: 'Penalty power alone' },
@@ -105,8 +105,8 @@ export const EXTRA_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: "L'audit = assurance qualité (processus) ; le test des livrables = contrôle qualité (produits)",
-        en: 'The audit = quality assurance (process); testing deliverables = quality control (product)',
+        fr: "L'audit relève de l'assurance qualité ; le test, du contrôle qualité",
+        en: "Auditing is quality assurance; testing is quality control",
       },
       { fr: 'Les deux relèvent du contrôle qualité', en: 'Both are quality control' },
       { fr: 'Les deux relèvent de l’assurance qualité', en: 'Both are quality assurance' },
@@ -128,7 +128,7 @@ export const EXTRA_QUESTIONS: Question[] = [
       en: 'A critical incident has just been detected and three key decision-makers must align on a decision within the hour. Which communication method should be used?',
     },
     options: [
-      { fr: 'Interactive : une réunion ou un appel immédiat avec les trois décideurs', en: 'Interactive: an immediate meeting or call with the three decision-makers' },
+      { fr: "Interactive : une réunion immédiate avec les trois décideurs", en: "Interactive: an immediate meeting with the three decision-makers" },
       { fr: 'Push : un courriel détaillé à chacun', en: 'Push: a detailed email to each of them' },
       { fr: 'Pull : publier l’analyse sur l’intranet du projet', en: 'Pull: publish the analysis on the project intranet' },
       { fr: 'Push : une note dans le rapport hebdomadaire', en: 'Push: a note in the weekly report' },
@@ -171,8 +171,8 @@ export const EXTRA_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: 'La fin du projet est préservée, mais le démarrage au plus tôt de son successeur est retardé',
-        en: 'The project finish is preserved, but its successor’s early start is delayed',
+        fr: "La fin du projet est préservée, mais son successeur démarre plus tard",
+        en: "The project end is preserved, but its successor starts later",
       },
       { fr: 'La fin du projet glisse de 3 jours', en: 'The project finish slips by 3 days' },
       { fr: 'Rien : les marges absorbent tout sans effet', en: 'Nothing: the floats absorb everything with no effect' },
@@ -216,8 +216,8 @@ export const EXTRA_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: 'Sacrifier les « Could have », protéger intégralement les « Must have »',
-        en: 'Sacrifice the “Could haves”, fully protect the “Must haves”',
+        fr: "Sacrifier les « Could have », protéger les « Must have »",
+        en: "Sacrifice the “Could haves”, protect the “Must haves”",
       },
       { fr: 'Réduire proportionnellement toutes les catégories', en: 'Cut all categories proportionally' },
       { fr: 'Demander un délai supplémentaire avant tout arbitrage', en: 'Request a schedule extension before any trade-off' },
@@ -261,8 +261,8 @@ export const EXTRA_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: "Activer le mécanisme convenu dans les accords d'équipe (délégué du PO, canal d'escalade) et traiter la cause de son indisponibilité",
-        en: 'Activate the mechanism agreed in the team’s working agreements (PO delegate, escalation channel) and address the cause of the unavailability',
+        fr: "Activer le mécanisme convenu (délégué du PO) et traiter la cause de l'indisponibilité",
+        en: "Trigger the agreed mechanism (PO delegate) and address the unavailability’s cause",
       },
       { fr: "Laisser l'équipe trancher l'ambiguïté elle-même et continuer", en: 'Let the team resolve the ambiguity itself and keep going' },
       { fr: 'Suspendre le sprint en attendant le retour du PO', en: 'Pause the sprint until the PO returns' },
@@ -285,8 +285,8 @@ export const EXTRA_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: 'Expliquer au directeur que les points sont une échelle propre à chaque équipe, et proposer des mesures de résultat comparables (valeur livrée, délai)',
-        en: 'Explain to the director that points are a team-specific scale, and propose comparable outcome measures (value delivered, lead time)',
+        fr: "Expliquer que les points sont propres à chaque équipe et proposer des mesures comparables",
+        en: "Explain that points are team-specific and propose comparable measures",
       },
       { fr: "Demander à l'équipe A d'augmenter ses estimations", en: 'Ask team A to raise its estimates' },
       { fr: 'Mettre en place un référentiel de points commun aux deux équipes', en: 'Set up a shared point scale across both teams' },
@@ -309,8 +309,8 @@ export const EXTRA_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: "Évaluer l'impact, passer par la maîtrise des changements et faire arbitrer en gouvernance — un lancement non conforme n'est pas une option",
-        en: 'Assess the impact, go through change control and have governance arbitrate — a non-compliant launch is not an option',
+        fr: "Évaluer l'impact et faire arbitrer en gouvernance : lancer non conforme n'est pas une option",
+        en: "Assess the impact and have governance arbitrate: a non-compliant launch is not an option",
       },
       { fr: 'Lancer à la date prévue et se mettre en conformité juste après', en: 'Launch on schedule and become compliant right after' },
       { fr: 'Laisser le marketing assumer la décision de lancement', en: 'Let marketing own the launch decision' },
@@ -356,8 +356,8 @@ export const EXTRA_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: 'La planification à flux tiré (kanban, on-demand) : priorisation continue, limites de WIP, mesure du lead time',
-        en: 'Flow-based (kanban, on-demand) planning: continuous prioritization, WIP limits, lead time measurement',
+        fr: "Un flux tiré (kanban) : priorisation continue, limites de WIP, lead time",
+        en: "A pull flow (kanban): continuous prioritization, WIP limits, lead time",
       },
       { fr: 'Des sprints de deux semaines avec engagement de contenu', en: 'Two-week sprints with a content commitment' },
       { fr: 'Un plan prédictif trimestriel détaillé', en: 'A detailed quarterly predictive plan' },
@@ -380,8 +380,8 @@ export const EXTRA_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: "Un accord-cadre en régie plafonnée financé par itération, avec revue de valeur à chaque incrément et clause de sortie anticipée",
-        en: 'A capped time & materials master agreement funded per iteration, with a value review at each increment and an early-exit clause',
+        fr: "Un accord-cadre en régie plafonnée, financé par itération, avec sortie anticipée",
+        en: "A capped time-and-materials framework, funded per iteration, with early exit",
       },
       { fr: 'Un prix forfaitaire ferme avec cahier des charges détaillé', en: 'A firm fixed price with a detailed specification' },
       { fr: 'Des coûts remboursables sans plafond pour rester flexible', en: 'Uncapped cost-reimbursable to stay flexible' },
@@ -404,8 +404,8 @@ export const EXTRA_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: "(1) = échantillonnage par attributs (binaire) ; (2) = échantillonnage par variables (mesure continue, plus riche pour détecter les dérives)",
-        en: '(1) = attribute sampling (binary); (2) = variable sampling (continuous measurement, richer for detecting drift)',
+        fr: "(1) échantillonnage par attributs ; (2) par variables, plus riche pour les dérives",
+        en: "(1) attribute sampling; (2) variable sampling, richer for detecting drift",
       },
       { fr: 'Les deux sont des échantillonnages par attributs', en: 'Both are attribute sampling' },
       { fr: '(1) = variables ; (2) = attributs', en: '(1) = variable; (2) = attribute' },
@@ -428,8 +428,8 @@ export const EXTRA_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: "Escalader conformément au seuil du plan et documenter la position du sponsor — le seuil de gouvernance n'est pas négociable localement",
-        en: 'Escalate per the plan’s threshold and document the sponsor’s position — a governance threshold is not locally negotiable',
+        fr: "Escalader selon le seuil du plan et documenter la position du sponsor",
+        en: "Escalate per the plan’s threshold and document the sponsor’s position",
       },
       { fr: 'Suivre le sponsor : il assume le risque', en: 'Follow the sponsor: he owns the risk' },
       { fr: "Redécouper le risque en deux risques de 120 k€ chacun", en: 'Split the risk into two $120K risks' },
@@ -452,8 +452,8 @@ export const EXTRA_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: "Lui confier des défis techniques exigeants avec des objectifs mesurables et un feedback rapide sur ses résultats",
-        en: 'Give her demanding technical challenges with measurable goals and fast feedback on her results',
+        fr: "Des défis techniques exigeants, des objectifs mesurables et un feedback rapide",
+        en: "Demanding technical challenges, measurable goals and fast feedback",
       },
       { fr: 'Lui accorder une augmentation significative', en: 'Grant her a significant raise' },
       { fr: "Lui donner de l'autorité formelle sur l'équipe", en: 'Give her formal authority over the team' },
@@ -476,8 +476,8 @@ export const EXTRA_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: "Adopter temporairement un style plus directif (décisions rapides, priorités claires), puis rendre l'autonomie une fois la crise passée",
-        en: 'Temporarily adopt a more directive style (fast decisions, clear priorities), then restore autonomy once the crisis passes',
+        fr: "Un style plus directif temporairement, puis rendre l'autonomie",
+        en: "A temporarily more directive style, then give autonomy back",
       },
       { fr: "Maintenir la délégation : l'équipe doit rester autonome", en: 'Maintain delegation: the team must stay autonomous' },
       { fr: 'Passer définitivement en pilotage directif', en: 'Switch permanently to directive management' },
@@ -500,8 +500,8 @@ export const EXTRA_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: 'Renforcer votre BATNA : qualifier une alternative réelle (autre fournisseur, périmètre replanifié) pour rééquilibrer le rapport de force',
-        en: 'Strengthen your BATNA: qualify a real alternative (another vendor, re-planned scope) to rebalance the power dynamic',
+        fr: "Renforcer votre BATNA avec une alternative réelle",
+        en: "Strengthen your BATNA with a real alternative",
       },
       { fr: 'Accepter les conditions : la date prime', en: 'Accept the terms: the date comes first' },
       { fr: "Menacer de rompre le contrat immédiatement", en: 'Threaten immediate contract termination' },
@@ -524,8 +524,8 @@ export const EXTRA_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: "Des indicateurs avancés (leading) : taux d'adoption, volume traité dans le nouveau processus, abandon de l'ancien circuit",
-        en: 'Leading indicators: adoption rate, volume processed through the new process, abandonment of the old workflow',
+        fr: "Des indicateurs avancés : adoption, volume traité, abandon de l'ancien circuit",
+        en: "Leading indicators: adoption, volume processed, retirement of the old process",
       },
       { fr: 'Des indicateurs retardés (lagging) : économies réalisées cumulées', en: 'Lagging indicators: cumulative realized savings' },
       { fr: "L'avancement du projet : jalons et budget consommé", en: 'Project progress: milestones and budget consumed' },
@@ -548,8 +548,8 @@ export const EXTRA_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: "Présenter la non-conformité à la revue avec un plan de correction daté, et laisser la gouvernance décider (passage conditionnel possible)",
-        en: 'Present the non-conformity at the review with a dated corrective plan, and let governance decide (a conditional pass is possible)',
+        fr: "Présenter la non-conformité avec un plan de correction daté, la gouvernance décide",
+        en: "Present the non-conformity with a dated fix plan; governance decides",
       },
       { fr: "La corriger discrètement après le passage de phase", en: 'Fix it quietly after the gate' },
       { fr: 'Reporter la revue de trois semaines sans en donner la raison', en: 'Postpone the review by three weeks without giving the reason' },

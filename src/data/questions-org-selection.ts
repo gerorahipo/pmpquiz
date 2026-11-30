@@ -104,7 +104,7 @@ export const ORG_SELECTION_QUESTIONS: Question[] = [
       en: 'In a PROJECTIZED structure, what drawback is most often cited at project closure?',
     },
     options: [
-      { fr: "Les compétences de l'équipe se dispersent, faute de département fonctionnel où revenir", en: 'Team skills scatter, with no functional department to return to' },
+      { fr: "Les compétences se dispersent, faute de département fonctionnel d'accueil", en: "Skills scatter, with no functional department to return to" },
       { fr: 'Le chef de projet perd toute autorité dès le lancement', en: 'The project manager loses all authority from kickoff' },
       { fr: "L'équipe reste rattachée à son département d'origine", en: "The team stays attached to its home department" },
       { fr: "Le PMO impose systématiquement sa méthodologie", en: 'The PMO always enforces its own methodology' },
@@ -125,7 +125,7 @@ export const ORG_SELECTION_QUESTIONS: Question[] = [
       en: 'Two projects are compared: P1 (NPV $800K, payback 4 years) and P2 (NPV $500K, payback 18 months). The company is in a severe cash crisis. What is the BEST recommendation?',
     },
     options: [
-      { fr: 'Recommander P2 en explicitant que le contexte de trésorerie fait du délai de récupération un critère de survie prioritaire', en: 'Recommend P2, explaining that the cash context makes payback a priority survival criterion' },
+      { fr: "Recommander P2 en expliquant que le payback prime en crise de trésorerie", en: "Recommend P2, explaining that payback prevails in a cash crunch" },
       { fr: 'Recommander P1 : la VAN est toujours le critère supérieur, quel que soit le contexte', en: 'Recommend P1: NPV is always the superior criterion regardless of context' },
       { fr: "Refuser de recommander sans calculer d'abord le TRI des deux projets", en: 'Refuse to recommend without first computing both projects’ IRR' },
       { fr: "Recommander les deux projets en parallèle pour maximiser la valeur totale", en: 'Recommend both projects in parallel to maximize total value' },
@@ -167,7 +167,7 @@ export const ORG_SELECTION_QUESTIONS: Question[] = [
       en: 'A project manager in a BALANCED matrix has a recurring conflict with a functional manager: each claims authority over the same resource. What does this best illustrate?',
     },
     options: [
-      { fr: "La signature classique de la matricielle équilibrée : autorité partagée et comparable entre les deux rôles", en: 'The classic signature of a balanced matrix: comparable, shared authority between the two roles' },
+      { fr: "Un signe classique de la matricielle équilibrée : une autorité partagée", en: "A classic sign of the balanced matrix: shared authority" },
       { fr: "Une défaillance ponctuelle à corriger en passant en structure par projet", en: 'A one-off failure to fix by switching to a projectized structure' },
       { fr: "La preuve que le PMO doit devenir directif", en: 'Proof that the PMO must become directive' },
       { fr: "Un signe que le chef de projet manque de compétences techniques", en: 'A sign the PM lacks technical skills' },
@@ -211,7 +211,7 @@ export const ORG_SELECTION_QUESTIONS: Question[] = [
       en: 'A CONTROLLING PMO mandates a project charter template and requires a compliance review at each milestone. An experienced PM judges the template unfit for their highly uncertain project and wants to drastically simplify it. What is the BEST action?',
     },
     options: [
-      { fr: "Discuter avec le PMO pour proposer une adaptation justifiée du gabarit à l'incertitude du projet, dans le cadre de la conformité exigée", en: 'Discuss with the PMO to propose a justified adaptation of the template to the project’s uncertainty, within the required compliance framework' },
+      { fr: "Discuter avec le PMO d'une adaptation justifiée du gabarit, dans le cadre exigé", en: "Discuss with the PMO a justified adaptation of the template, within the required framework" },
       { fr: "Utiliser le gabarit simplifié sans en informer le PMO : c'est une décision de mise en œuvre", en: 'Use the simplified template without informing the PMO: this is an implementation decision' },
       { fr: "Refuser toute charte tant que le PMO n'assouplit pas sa politique", en: 'Refuse any charter until the PMO relaxes its policy' },
       { fr: "Escalader immédiatement au sponsor pour contourner le PMO", en: 'Immediately escalate to the sponsor to bypass the PMO' },
@@ -232,7 +232,7 @@ export const ORG_SELECTION_QUESTIONS: Question[] = [
       en: 'A selection committee evaluates three candidate projects. After seeing the proposals, a member suggests changing the criteria weighting to favor their division’s project. What is the BEST response from the PM chairing the committee?',
     },
     options: [
-      { fr: "Refuser : les critères pondérés doivent être fixés avant l'évaluation et rester stables pour préserver l'intégrité de la décision", en: 'Decline: weighted criteria must be set before evaluation and stay stable to preserve the decision’s integrity' },
+      { fr: "Refuser : les critères pondérés se fixent avant l'évaluation et restent stables", en: "Refuse: weighted criteria are set before evaluation and stay stable" },
       { fr: "Accepter si la majorité du comité est d'accord", en: 'Accept if a majority of the committee agrees' },
       { fr: "Proposer un compromis à mi-chemin sur la nouvelle pondération", en: 'Propose a compromise halfway toward the new weighting' },
       { fr: "Reporter la décision à un comité ultérieur sans trancher", en: 'Postpone the decision to a later committee without ruling' },
@@ -253,7 +253,7 @@ export const ORG_SELECTION_QUESTIONS: Question[] = [
       en: 'Six months after a project closes, the designated benefits owner notices the expected benefit (15% reduction in processing time) is not being measured anywhere. What is the most likely root cause?',
     },
     options: [
-      { fr: "Le plan de management des bénéfices n'a pas été correctement établi ou transmis au propriétaire des bénéfices avant la clôture", en: 'The benefits management plan was not properly established or handed off to the benefits owner before closure' },
+      { fr: "Le plan de management des bénéfices n'a pas été établi ou transmis avant la clôture", en: "The benefits management plan was not established or handed over before closure" },
       { fr: "Le chef de projet aurait dû rester en poste après la clôture pour mesurer le bénéfice lui-même", en: 'The project manager should have stayed on after closure to measure the benefit themselves' },
       { fr: "Le bénéfice n'était pas assez ambitieux pour justifier un suivi", en: 'The benefit was not ambitious enough to justify tracking' },
       { fr: "Les bénéfices ne peuvent jamais être mesurés après la clôture du projet", en: 'Benefits can never be measured after project closure' },

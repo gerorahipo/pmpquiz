@@ -12,8 +12,8 @@
         "en": "Escalate the conflict to the project sponsor"
       },
       {
-        "fr": "Rencontrer les deux membres pour comprendre la source du conflit et faciliter une résolution collaborative",
-        "en": "Meet with both team members to understand the source of the conflict and facilitate a collaborative resolution"
+        "fr": "Les rencontrer pour comprendre le conflit et faciliter une solution commune",
+        "en": "Meet them to understand the conflict and facilitate a joint solution"
       },
       {
         "fr": "Imposer sa propre décision technique pour mettre fin au débat",
@@ -41,8 +41,8 @@
     },
     "options": [
       {
-        "fr": "Organiser un entretien individuel pour comprendre la situation et identifier comment le soutenir",
-        "en": "Hold a one-on-one conversation to understand the situation and identify how to support them"
+        "fr": "Avoir un entretien individuel pour comprendre et lui proposer un soutien",
+        "en": "Hold a one-on-one to understand and offer support"
       },
       {
         "fr": "Signaler la baisse de performance au responsable fonctionnel",
@@ -111,8 +111,8 @@
         "en": "Keep making the decisions to save project time"
       },
       {
-        "fr": "Coacher l'équipe, clarifier les limites de délégation et l'encourager à décider progressivement elle-même",
-        "en": "Coach the team, clarify decision boundaries, and progressively encourage them to decide on their own"
+        "fr": "Coacher l'équipe et clarifier ce qu'elle peut décider seule",
+        "en": "Coach the team and clarify what it can decide on its own"
       },
       {
         "fr": "Demander au Scrum Master de prendre toutes les décisions",
@@ -140,8 +140,8 @@
     },
     "options": [
       {
-        "fr": "Adapter les rituels et outils de collaboration pour garantir l'inclusion de tous (horaires tournants, décisions documentées)",
-        "en": "Adapt collaboration rituals and tools to ensure everyone is included (rotating meeting times, documented decisions)"
+        "fr": "Adapter les rituels pour inclure tous (horaires tournants, décisions écrites)",
+        "en": "Adapt rituals to include everyone (rotating times, written decisions)"
       },
       {
         "fr": "Lui demander de s'adapter aux horaires du siège",
@@ -173,8 +173,8 @@
     },
     "options": [
       {
-        "fr": "Rencontrer la partie prenante pour comprendre ses préoccupations et ses attentes",
-        "en": "Meet the stakeholder to understand their concerns and expectations"
+        "fr": "Le rencontrer pour comprendre ses préoccupations",
+        "en": "Meet them to understand their concerns"
       },
       {
         "fr": "Demander au sponsor de la recadrer",
@@ -210,8 +210,8 @@
         "en": "Let the team sort out its differences without intervening"
       },
       {
-        "fr": "Faciliter activement la communication, clarifier rôles et règles, et aider à résoudre les conflits",
-        "en": "Actively facilitate communication, clarify roles and ground rules, and help resolve conflicts"
+        "fr": "Faciliter la communication, clarifier rôles et règles, résoudre les conflits",
+        "en": "Facilitate communication, clarify roles and rules, resolve conflicts"
       },
       {
         "fr": "Recomposer immédiatement l’équipe",
@@ -243,8 +243,8 @@
         "en": "The Gantt chart"
       },
       {
-        "fr": "La matrice RACI (matrice des responsabilités)",
-        "en": "The RACI matrix (responsibility assignment matrix)"
+        "fr": "Une matrice RACI",
+        "en": "A RACI matrix"
       },
       {
         "fr": "Le registre des hypothèses",
@@ -305,8 +305,8 @@
     },
     "options": [
       {
-        "fr": "Recentrer le daily sur son objectif (synchronisation courte) et planifier les discussions techniques juste après avec les personnes concernées",
-        "en": "Refocus the daily on its purpose (short synchronization) and schedule technical discussions right after with only the people involved"
+        "fr": "Recentrer le daily sur la synchronisation, techniques à part",
+        "en": "Refocus the daily on synchronization, technical topics separately"
       },
       {
         "fr": "Supprimer la réunion quotidienne",
@@ -338,8 +338,8 @@
     },
     "options": [
       {
-        "fr": "Présenter au sponsor des données objectives (estimations, vélocité, risques) et négocier périmètre, délai ou ressources",
-        "en": "Present objective data to the sponsor (estimates, velocity, risks) and negotiate scope, schedule or resources"
+        "fr": "Présenter des données objectives (vélocité, risques) et négocier périmètre, délai ou ressources",
+        "en": "Present objective data (velocity, risks) and negotiate scope, schedule or resources"
       },
       {
         "fr": "Accepter la date et demander à l'équipe de faire des heures supplémentaires",
@@ -470,8 +470,8 @@
     },
     "options": [
       {
-        "fr": "La séquence d’activités la plus longue, qui détermine la durée minimale du projet",
-        "en": "The longest sequence of activities, which determines the minimum project duration"
+        "fr": "La séquence la plus longue, qui fixe la durée minimale du projet",
+        "en": "The longest sequence, which sets the project’s minimum duration"
       },
       {
         "fr": "La séquence contenant les activités les plus risquées",
@@ -602,8 +602,8 @@
     },
     "options": [
       {
-        "fr": "La revue d'itération (sprint review)",
-        "en": "The iteration review (sprint review)"
+        "fr": "La revue d'itération",
+        "en": "The iteration review"
       },
       {
         "fr": "La rétrospective",
@@ -668,8 +668,8 @@
     },
     "options": [
       {
-        "fr": "Une collecte des exigences et une gestion des parties prenantes insuffisantes",
-        "en": "Insufficient requirements collection and stakeholder engagement"
+        "fr": "Un recueil des besoins insuffisant",
+        "en": "Insufficient requirements gathering"
       },
       {
         "fr": "Un manque de contrôle qualité",
@@ -767,8 +767,8 @@
     },
     "options": [
       {
-        "fr": "Analyser la cause racine du défaut avant de corriger",
-        "en": "Analyze the root cause of the defect before fixing"
+        "fr": "Chercher la cause racine du défaut",
+        "en": "Find the root cause of the defect"
       },
       {
         "fr": "Livrer quand même et corriger plus tard",
@@ -800,8 +800,8 @@
     },
     "options": [
       {
-        "fr": "Capturer les retours d’expérience et archiver les actifs organisationnels",
-        "en": "Capture lessons learned and archive organizational process assets"
+        "fr": "Capturer les leçons apprises",
+        "en": "Capture lessons learned"
       },
       {
         "fr": "Réaffecter immédiatement toute l’équipe",
@@ -833,8 +833,8 @@
     },
     "options": [
       {
-        "fr": "Le projet est en avance sur le planning mais dépense plus que prévu",
-        "en": "The project is ahead of schedule but spending more than planned"
+        "fr": "En avance sur le planning mais au-dessus du budget",
+        "en": "Ahead of schedule but over budget"
       },
       {
         "fr": "Le projet est en retard mais économise du budget",
@@ -899,8 +899,8 @@
     },
     "options": [
       {
-        "fr": "Évaluer l'impact de la réglementation sur le projet et proposer les changements nécessaires",
-        "en": "Assess the regulation’s impact on the project and propose the necessary changes"
+        "fr": "Évaluer l'impact et proposer les changements",
+        "en": "Assess the impact and propose the changes"
       },
       {
         "fr": "Ignorer la réglementation jusqu’à la prochaine phase",
@@ -932,8 +932,8 @@
     },
     "options": [
       {
-        "fr": "Le bénéfice quantifiable et/ou intangible que le projet apporte à l'organisation et à ses parties prenantes",
-        "en": "The quantifiable and/or intangible benefit the project brings to the organization and its stakeholders"
+        "fr": "Le bénéfice apporté à l'organisation",
+        "en": "The benefit delivered to the organization"
       },
       {
         "fr": "Le budget total du projet",
@@ -965,8 +965,8 @@
     },
     "options": [
       {
-        "fr": "Alerter le sponsor et recommander une réévaluation du projet (poursuite, ajustement ou arrêt)",
-        "en": "Alert the sponsor and recommend re-evaluating the project (continue, adjust or terminate)"
+        "fr": "Alerter le sponsor et recommander de réévaluer le projet",
+        "en": "Alert the sponsor and recommend re-evaluating the project"
       },
       {
         "fr": "Continuer le projet comme prévu, le contrat fait foi",
@@ -1031,8 +1031,8 @@
     },
     "options": [
       {
-        "fr": "Évaluer l'impact avec l'équipe et proposer des mesures de réduction, en toute transparence avec les parties prenantes",
-        "en": "Assess the impact with the team and propose reduction measures, being transparent with stakeholders"
+        "fr": "Évaluer l'impact et proposer des mesures",
+        "en": "Assess the impact and propose measures"
       },
       {
         "fr": "Ne rien faire puisque la loi est respectée",
@@ -1064,8 +1064,8 @@
     },
     "options": [
       {
-        "fr": "Évaluer les impacts sur le projet, adapter les plans et accompagner l'équipe dans le changement organisationnel",
-        "en": "Assess impacts on the project, adapt plans and support the team through the organizational change"
+        "fr": "Évaluer les impacts, adapter les plans, accompagner l'équipe",
+        "en": "Assess impacts, adapt plans, support the team"
       },
       {
         "fr": "Isoler le projet de la transformation pour le protéger",
@@ -1131,8 +1131,8 @@
     },
     "options": [
       {
-        "fr": "Classer les parties prenantes pour adapter leur stratégie d’engagement",
-        "en": "Classify stakeholders to tailor their engagement strategy"
+        "fr": "Adapter l'engagement par partie prenante",
+        "en": "Tailor engagement per stakeholder"
       },
       {
         "fr": "Prioriser les risques du projet",
@@ -1197,8 +1197,8 @@
     },
     "options": [
       {
-        "fr": "Une décomposition hiérarchique de la totalité du périmètre en lots de travaux",
-        "en": "A hierarchical decomposition of the total scope into work packages"
+        "fr": "Une décomposition hiérarchique du périmètre en lots de travaux",
+        "en": "A hierarchical decomposition of the scope into work packages"
       },
       {
         "fr": "La liste des activités ordonnancées dans le temps",
@@ -1329,8 +1329,8 @@
     },
     "options": [
       {
-        "fr": "Il est temporaire et produit un résultat unique",
-        "en": "It is temporary and produces a unique result"
+        "fr": "Temporaire, avec un résultat unique",
+        "en": "Temporary, with a unique result"
       },
       {
         "fr": "Il est répétitif et continu",
@@ -1362,8 +1362,8 @@
     },
     "options": [
       {
-        "fr": "Instaurer des techniques de facilitation (tour de table, temps de parole) pour équilibrer les contributions",
-        "en": "Introduce facilitation techniques (round-robin, timeboxed speaking) to balance contributions"
+        "fr": "Instaurer une facilitation équilibrant les prises de parole",
+        "en": "Introduce facilitation that balances speaking time"
       },
       {
         "fr": "Demander au senior de ne plus parler en réunion",
@@ -1395,8 +1395,8 @@
     },
     "options": [
       {
-        "fr": "Réunir les deux parties prenantes pour aligner les priorités sur la valeur et les objectifs du projet",
-        "en": "Bring both stakeholders together to align priorities on value and project objectives"
+        "fr": "Les réunir pour aligner les priorités sur la valeur et les objectifs",
+        "en": "Bring them together to align priorities on value and objectives"
       },
       {
         "fr": "Laisser l'équipe choisir ce qui lui semble prioritaire",
@@ -1428,8 +1428,8 @@
     },
     "options": [
       {
-        "fr": "Communiquer de façon transparente sur ce qui est connu et relayer les préoccupations à la direction",
-        "en": "Communicate transparently about what is known and relay concerns to leadership"
+        "fr": "Communiquer avec transparence, relayer les craintes",
+        "en": "Communicate transparently, relay concerns"
       },
       {
         "fr": "Promettre que personne ne perdra son poste",
@@ -1461,8 +1461,8 @@
     },
     "options": [
       {
-        "fr": "Contacter directement le fournisseur par un autre canal pour comprendre la situation",
-        "en": "Reach out to the vendor directly through another channel to understand the situation"
+        "fr": "Le contacter par un autre canal pour comprendre la situation",
+        "en": "Contact them through another channel to understand the situation"
       },
       {
         "fr": "Envoyer une mise en demeure contractuelle",
@@ -1494,8 +1494,8 @@
     },
     "options": [
       {
-        "fr": "Établir ensemble des normes de communication explicites et sensibiliser l'équipe aux différences culturelles",
-        "en": "Co-create explicit communication norms and build the team’s cultural awareness"
+        "fr": "Convenir de normes de communication explicites",
+        "en": "Agree on explicit communication norms"
       },
       {
         "fr": "Imposer la culture de travail du pays du siège",
@@ -1527,8 +1527,8 @@
     },
     "options": [
       {
-        "fr": "Les rencontrer en privé, ensemble, pour traiter le différend en face à face",
-        "en": "Meet them privately, together, to address the disagreement face to face"
+        "fr": "Les rencontrer ensemble en privé, face à face",
+        "en": "Meet them together in private, face to face"
       },
       {
         "fr": "Répondre au fil de courriels pour trancher",
@@ -1560,8 +1560,8 @@
     },
     "options": [
       {
-        "fr": "Échanger avec le Scrum Master pour comprendre et convenir de qui lève le blocage",
-        "en": "Talk with the Scrum Master to understand and agree on who removes the blocker"
+        "fr": "En parler au Scrum Master pour lever le blocage",
+        "en": "Talk with the Scrum Master to clear the blocker"
       },
       {
         "fr": "Lever le blocage vous-même sans en parler",
@@ -1593,8 +1593,8 @@
     },
     "options": [
       {
-        "fr": "Rencontrer la partie prenante pour rappeler les canaux convenus et comprendre ses besoins non satisfaits",
-        "en": "Meet the stakeholder to restate the agreed channels and understand their unmet needs"
+        "fr": "Le rencontrer pour rappeler les canaux et comprendre",
+        "en": "Meet them to restate the channels and understand"
       },
       {
         "fr": "Demander à l'équipe d'ignorer ses directives",
@@ -1626,8 +1626,8 @@
     },
     "options": [
       {
-        "fr": "Animer une rétrospective sans blâme centrée sur les apprentissages et les actions d'amélioration",
-        "en": "Run a blameless retrospective focused on learnings and improvement actions"
+        "fr": "Animer une rétrospective sans blâme centrée sur les apprentissages",
+        "en": "Run a blameless retrospective focused on learning"
       },
       {
         "fr": "Identifier publiquement les responsables de l’échec",
@@ -1659,8 +1659,8 @@
     },
     "options": [
       {
-        "fr": "Préparer la négociation : besoins précis, créneaux, bénéfices mutuels et alternatives (BATNA)",
-        "en": "Prepare the negotiation: precise needs, time slots, mutual benefits and alternatives (BATNA)"
+        "fr": "Préparer besoins, bénéfices mutuels et alternatives",
+        "en": "Prepare needs, mutual benefits and alternatives"
       },
       {
         "fr": "Faire imposer l'affectation par le sponsor",
@@ -1692,8 +1692,8 @@
     },
     "options": [
       {
-        "fr": "Vérifier les faits puis traiter le sujet conformément au code de déontologie et aux règles internes",
-        "en": "Verify the facts, then handle it according to the code of ethics and internal policies"
+        "fr": "Vérifier les faits puis suivre le code de déontologie",
+        "en": "Verify the facts, then follow the code of ethics"
       },
       {
         "fr": "Ignorer : cela n'affecte pas les livrables",
@@ -1725,8 +1725,8 @@
     },
     "options": [
       {
-        "fr": "Impliquer toute l'équipe dans les décisions techniques, quel que soit le statut contractuel",
-        "en": "Involve the whole team in technical decisions regardless of contractual status"
+        "fr": "Impliquer toute l'équipe, quel que soit le statut",
+        "en": "Involve the whole team, whatever the status"
       },
       {
         "fr": "Réserver les décisions aux salariés internes",
@@ -1758,8 +1758,8 @@
     },
     "options": [
       {
-        "fr": "Évaluer l'impact et passer par la maîtrise des changements pour mettre à jour les plans",
-        "en": "Assess the impact and go through change control to update the plans"
+        "fr": "Évaluer l'impact puis passer par la maîtrise des changements",
+        "en": "Assess the impact, then go through change control"
       },
       {
         "fr": "L'ajouter discrètement au planning sans le documenter",
@@ -1923,8 +1923,8 @@
     },
     "options": [
       {
-        "fr": "Mettre en œuvre le plan de repli (fallback) ou définir une solution de contournement, puis mettre à jour le registre",
-        "en": "Implement the fallback plan or define a workaround, then update the risk register"
+        "fr": "Appliquer le repli ou un contournement, puis mettre à jour",
+        "en": "Apply the fallback or a workaround, then update"
       },
       {
         "fr": "Attendre de voir si la situation se résorbe",
@@ -1956,8 +1956,8 @@
     },
     "options": [
       {
-        "fr": "Estimer la complexité relative, plus stable et rapide que des heures précises",
-        "en": "Estimate relative complexity, more stable and faster than precise hours"
+        "fr": "Estimer la complexité relative, plus stable",
+        "en": "Estimate relative complexity, which is more stable"
       },
       {
         "fr": "Faciliter la facturation au client",
@@ -1989,8 +1989,8 @@
     },
     "options": [
       {
-        "fr": "Respecter la limite de WIP : arrêter de commencer, aider à terminer les tests",
-        "en": "Respect the WIP limit: stop starting, help finish the testing work"
+        "fr": "Respecter le WIP : finir avant de commencer",
+        "en": "Respect WIP: finish before starting"
       },
       {
         "fr": "Augmenter la limite de WIP de la colonne",
@@ -2022,8 +2022,8 @@
     },
     "options": [
       {
-        "fr": "4 jours : elle peut glisser de 4 jours sans retarder la fin du projet",
-        "en": "4 days: it can slip 4 days without delaying the project finish"
+        "fr": "4 jours : elle peut glisser de 4 jours sans retard",
+        "en": "4 days: it can slip 4 days without delay"
       },
       {
         "fr": "4 jours : elle est sur le chemin critique",
@@ -2121,8 +2121,8 @@
     },
     "options": [
       {
-        "fr": "L'inviter aux revues d'itération pour voir des démonstrations de l'incrément",
-        "en": "Invite them to iteration reviews to see demonstrations of the increment"
+        "fr": "L'inviter aux revues pour des démonstrations",
+        "en": "Invite them to reviews for demonstrations"
       },
       {
         "fr": "Envoyer des rapports plus détaillés",
@@ -2154,8 +2154,8 @@
     },
     "options": [
       {
-        "fr": "Animer des ateliers avec les deux départements pour arbitrer selon les objectifs du projet",
-        "en": "Facilitate workshops with both departments to arbitrate against project objectives"
+        "fr": "Animer des ateliers avec les deux départements pour arbitrer",
+        "en": "Facilitate workshops with both departments to arbitrate"
       },
       {
         "fr": "Inclure les deux exigences pour satisfaire tout le monde",
@@ -2187,8 +2187,8 @@
     },
     "options": [
       {
-        "fr": "Comprendre pourquoi le processus n’est pas suivi et l’adapter ou renforcer son application",
-        "en": "Understand why the process is not followed, then adapt it or reinforce its application"
+        "fr": "Comprendre pourquoi, puis adapter le processus",
+        "en": "Understand why, then adapt the process"
       },
       {
         "fr": "Ignorer : seuls les livrables comptent",
@@ -2220,8 +2220,8 @@
     },
     "options": [
       {
-        "fr": "Expliquer les risques (absence d'autorité et de financement formels) et obtenir au minimum une autorisation écrite",
-        "en": "Explain the risks (no formal authority or funding) and obtain at least a written authorization"
+        "fr": "Expliquer les risques, exiger une autorisation écrite",
+        "en": "Explain the risks, require written authorization"
       },
       {
         "fr": "Refuser catégoriquement toute activité",
@@ -2253,8 +2253,8 @@
     },
     "options": [
       {
-        "fr": "Travailler avec les managers sur un plan de conduite du changement : communication, requalification, bénéfices individuels",
-        "en": "Work with managers on a change management plan: communication, reskilling, individual benefits"
+        "fr": "Bâtir avec les managers un plan de conduite du changement",
+        "en": "Build a change-management plan with the managers"
       },
       {
         "fr": "Accélérer le déploiement avant que la résistance grandisse",
@@ -2286,8 +2286,8 @@
     },
     "options": [
       {
-        "fr": "Analyser l'impact sur la valeur du projet et présenter des options au sponsor (re-périmétrage, pivot, poursuite)",
-        "en": "Analyze the impact on project value and present options to the sponsor (re-scoping, pivot, continue)"
+        "fr": "Analyser l'impact sur la valeur et proposer des options au sponsor",
+        "en": "Analyze the impact on value and present options to the sponsor"
       },
       {
         "fr": "Continuer : le périmètre est contractualisé",
@@ -2319,8 +2319,8 @@
     },
     "options": [
       {
-        "fr": "Évaluer les exigences du pays B, intégrer la certification au plan via la maîtrise des changements",
-        "en": "Assess country B’s requirements and add the certification to the plan through change control"
+        "fr": "Évaluer les exigences du pays B, puis changer les plans",
+        "en": "Assess country B’s requirements, then change the plans"
       },
       {
         "fr": "Déployer d’abord, certifier ensuite",
@@ -2352,8 +2352,8 @@
     },
     "options": [
       {
-        "fr": "Faciliter une discussion PO/équipe pour ancrer la définition de terminé et des critères d'acceptation convenus AVANT le développement",
-        "en": "Facilitate a PO/team discussion to anchor the Definition of Done and acceptance criteria agreed BEFORE development"
+        "fr": "Faire convenir la définition de terminé AVANT le développement",
+        "en": "Agree the Definition of Done BEFORE development"
       },
       {
         "fr": "Escalader le comportement du PO au sponsor",
@@ -2385,8 +2385,8 @@
     },
     "options": [
       {
-        "fr": "Recourir à une médiation structurée avec un tiers neutre et des engagements comportementaux écrits",
-        "en": "Use structured mediation with a neutral third party and written behavioral commitments"
+        "fr": "Recourir à une médiation avec un tiers neutre et des engagements écrits",
+        "en": "Use mediation with a neutral third party and written commitments"
       },
       {
         "fr": "Découper le module pour éliminer toute interface entre eux",
@@ -2418,8 +2418,8 @@
     },
     "options": [
       {
-        "fr": "Respecter la confidentialité tout en préparant la transition : plan de transfert de connaissances et réduction du facteur d'unicité, sans révéler la cause",
-        "en": "Respect confidentiality while preparing the transition: knowledge-transfer plan and reducing the single-point dependency, without revealing the cause"
+        "fr": "Préserver la confidentialité et préparer la transition",
+        "en": "Keep confidentiality and prepare the transition"
       },
       {
         "fr": "Informer immédiatement le sponsor du départ",
@@ -2451,8 +2451,8 @@
     },
     "options": [
       {
-        "fr": "Négocier directement avec le responsable fonctionnel en présentant l'impact chiffré sur le chemin critique et des options de partage",
-        "en": "Negotiate directly with the functional manager, showing the quantified critical-path impact and sharing options"
+        "fr": "Négocier avec lui en chiffrant l'impact sur le chemin critique",
+        "en": "Negotiate with them, quantifying the critical-path impact"
       },
       {
         "fr": "Attendre le retour du sponsor pour trancher",
@@ -2484,8 +2484,8 @@
     },
     "options": [
       {
-        "fr": "Recadrer la rétrospective sur les processus, puis traiter le problème interpersonnel séparément avec les intéressés",
-        "en": "Refocus the retrospective on process, then handle the interpersonal issue separately with those involved"
+        "fr": "Recadrer sur les processus, puis traiter le cas interpersonnel à part",
+        "en": "Refocus on processes, then handle the interpersonal case separately"
       },
       {
         "fr": "Laisser le groupe en débattre puisque le sujet est sorti",
@@ -2517,8 +2517,8 @@
     },
     "options": [
       {
-        "fr": "Formaliser un processus de décision asynchrone (proposition écrite, délai de commentaires, décision tracée)",
-        "en": "Formalize an asynchronous decision process (written proposal, comment window, logged decision)"
+        "fr": "Formaliser une décision asynchrone, tracée et datée",
+        "en": "Formalize an asynchronous, traced, dated decision"
       },
       {
         "fr": "Ajouter une réunion de synchronisation hebdomadaire",
@@ -2550,8 +2550,8 @@
     },
     "options": [
       {
-        "fr": "Le rencontrer en privé : relier les accords aux risques d'équipe (bus factor, qualité) et convenir d'un engagement, sinon en tirer les conséquences",
-        "en": "Meet privately: connect the agreements to team risks (bus factor, quality) and agree on a commitment, otherwise draw the consequences"
+        "fr": "Le rencontrer en privé pour convenir d'un engagement",
+        "en": "Meet privately to agree on a commitment"
       },
       {
         "fr": "Faire une exception : ses résultats justifient l'autonomie",
@@ -2583,8 +2583,8 @@
     },
     "options": [
       {
-        "fr": "Rester sur les critères objectifs : exposer les données, proposer des options (périmètre réduit, livraison progressive) et documenter les risques de chaque scénario",
-        "en": "Stay on objective criteria: show the data, propose options (reduced scope, phased delivery) and document the risks of each scenario"
+        "fr": "S'en tenir aux critères objectifs et proposer des options documentées",
+        "en": "Stay with objective criteria and offer documented options"
       },
       {
         "fr": "Accepter le délai et gérer le dérapage plus tard",
@@ -2616,8 +2616,8 @@
     },
     "options": [
       {
-        "fr": "Une décision fondée sur les données (tendance vélocité, taux de bugs) intégrant la dette technique au backlog priorisé avec le PO",
-        "en": "A data-based decision (velocity trend, bug rate) integrating technical debt into the backlog prioritized with the PO"
+        "fr": "Une décision fondée sur les données, dette technique au backlog avec le PO",
+        "en": "A data-based decision, technical debt added to the backlog with the PO"
       },
       {
         "fr": "Un sprint entièrement dédié à la dette technique imposé",
@@ -2649,8 +2649,8 @@
     },
     "options": [
       {
-        "fr": "Comprendre ses préoccupations de fond en entretien, puis co-définir un format d'information qui y répond à moindre coût (tableau de bord, jalons)",
-        "en": "Understand his underlying concerns in a meeting, then co-design an information format that addresses them at lower cost (dashboard, milestones)"
+        "fr": "Comprendre ses préoccupations, puis co-définir un format léger",
+        "en": "Understand his concerns, then co-define a light format"
       },
       {
         "fr": "Produire les rapports demandés : il est influent",
@@ -2682,8 +2682,8 @@
     },
     "options": [
       {
-        "fr": "Enrichir le travail : responsabilités accrues, reconnaissance, opportunités de développement",
-        "en": "Enrich the work: greater responsibility, recognition, growth opportunities"
+        "fr": "Enrichir le travail : responsabilités et reconnaissance",
+        "en": "Enrich the work: responsibility and recognition"
       },
       {
         "fr": "Augmenter les salaires de 10 %",
@@ -2715,8 +2715,8 @@
     },
     "options": [
       {
-        "fr": "Commencer par un style participatif en déléguant progressivement des décisions cadrées, vers l'autonomie",
-        "en": "Start with a participative style, progressively delegating framed decisions, toward autonomy"
+        "fr": "Un style participatif, avec une délégation progressive",
+        "en": "A participative style, with gradual delegation"
       },
       {
         "fr": "Passer immédiatement à la délégation totale",
@@ -2748,8 +2748,8 @@
     },
     "options": [
       {
-        "fr": "Rétablir les faits avec calme et assumer la responsabilité d'équipe, puis clarifier en privé avec le sponsor",
-        "en": "Calmly correct the facts and take team-level accountability, then clarify privately with the sponsor"
+        "fr": "Rétablir calmement les faits, puis clarifier en privé avec le sponsor",
+        "en": "Calmly restore the facts, then clarify privately with the sponsor"
       },
       {
         "fr": "Laisser passer et corriger par courriel ensuite",
@@ -2781,8 +2781,8 @@
     },
     "options": [
       {
-        "fr": "Une instance de priorisation commune au niveau produit (ex. PO en chef ou synchronisation de backlogs) fondée sur la valeur globale",
-        "en": "A shared product-level prioritization forum (e.g., chief PO or backlog sync) based on overall value"
+        "fr": "Une priorisation commune fondée sur la valeur globale",
+        "en": "A shared prioritization based on overall value"
       },
       {
         "fr": "Fusionner les deux équipes en une seule",
@@ -2814,8 +2814,8 @@
     },
     "options": [
       {
-        "fr": "Rééquilibrer la charge de travail immédiatement (ce qui relève de votre rôle) et l'orienter vers les dispositifs d'aide, sans divulguer la confidence",
-        "en": "Rebalance the workload immediately (which is within your role) and point them to support resources, without disclosing the confidence"
+        "fr": "Rééquilibrer la charge et orienter vers l'aide, sans divulguer",
+        "en": "Rebalance the workload and point to support, without disclosing"
       },
       {
         "fr": "Informer les RH malgré sa demande",
@@ -2847,8 +2847,8 @@
     },
     "options": [
       {
-        "fr": "Objectiver le besoin par une matrice de compétences et explorer avec lui un rôle où son expert apporterait une vraie valeur",
-        "en": "Objectify the need with a skills matrix and explore with him a role where his expert would add real value"
+        "fr": "Objectiver le besoin par une matrice de compétences",
+        "en": "Objectify the need with a skills matrix"
       },
       {
         "fr": "Accepter l'expert pour préserver l'alliance",
@@ -2880,8 +2880,8 @@
     },
     "options": [
       {
-        "fr": "Un défaut de sécurité psychologique : vos réactions passées aux mauvaises nouvelles ont dissuadé la transparence",
-        "en": "A psychological safety gap: your past reactions to bad news discouraged transparency"
+        "fr": "Un manque de sécurité psychologique de votre part",
+        "en": "A lack of psychological safety on your part"
       },
       {
         "fr": "Un manque de compétence de l'équipe en estimation",
@@ -2913,8 +2913,8 @@
     },
     "options": [
       {
-        "fr": "Diversifier les canaux de contribution (écrit asynchrone, préparation en amont) et sensibiliser l'équipe aux styles de travail différents",
-        "en": "Diversify contribution channels (async writing, advance preparation) and raise team awareness of different working styles"
+        "fr": "Diversifier les canaux de contribution de l'équipe",
+        "en": "Diversify the team’s contribution channels"
       },
       {
         "fr": "Le coacher pour qu'il participe davantage à l'oral",
@@ -2946,8 +2946,8 @@
     },
     "options": [
       {
-        "fr": "Réorganiser les affectations de revue pour éliminer le conflit d'intérêts, avec discrétion et sans jugement",
-        "en": "Reorganize review assignments to remove the conflict of interest, discreetly and without judgment"
+        "fr": "Réorganiser les revues pour supprimer le conflit d'intérêts",
+        "en": "Reorganize the reviews to remove the conflict of interest"
       },
       {
         "fr": "Ne rien faire tant que la qualité ne baisse pas",
@@ -2979,8 +2979,8 @@
     },
     "options": [
       {
-        "fr": "Redéfinir son rôle : passer de veto à conseil, avec obligation d'options gradées (risque/coût) pour chaque objection",
-        "en": "Reframe his role: from veto to advisory, requiring graded options (risk/cost) with every objection"
+        "fr": "Remplacer son veto par des options gradées",
+        "en": "Replace his veto with graded options"
       },
       {
         "fr": "Le retirer des revues d'architecture",
@@ -3012,8 +3012,8 @@
     },
     "options": [
       {
-        "fr": "Documenter l'impact projet de leur départ et travailler avec RH/sponsor sur les marges de manœuvre (exceptions, hybride, transition)",
-        "en": "Document the project impact of their departure and work with HR/sponsor on room to maneuver (exceptions, hybrid, transition)"
+        "fr": "Documenter l'impact et chercher avec RH/sponsor des marges de manœuvre",
+        "en": "Document the impact and seek room to maneuver with HR/the sponsor"
       },
       {
         "fr": "Leur promettre une exception que vous négocierez ensuite",
@@ -3045,8 +3045,8 @@
     },
     "options": [
       {
-        "fr": "Intervenir immédiatement pour protéger le junior et l'intégrité des données, puis traiter le comportement par les canaux appropriés",
-        "en": "Intervene immediately to protect the junior and data integrity, then address the behavior through proper channels"
+        "fr": "Protéger le junior et les données, puis traiter le comportement",
+        "en": "Protect the junior and the data, then address the behavior"
       },
       {
         "fr": "Conseiller au junior de céder pour éviter les représailles",
@@ -3078,8 +3078,8 @@
     },
     "options": [
       {
-        "fr": "Scinder en deux équipes alignées sur les flux de valeur, avec une synchronisation inter-équipes légère (ex. Scrum of Scrums)",
-        "en": "Split into two teams aligned to the value streams, with light cross-team sync (e.g., Scrum of Scrums)"
+        "fr": "Scinder en deux équipes, avec un Scrum of Scrums",
+        "en": "Split into two teams, with a Scrum of Scrums"
       },
       {
         "fr": "Limiter le daily à 15 minutes chronométrées",
@@ -3111,8 +3111,8 @@
     },
     "options": [
       {
-        "fr": "Convenir avec lui d'un aménagement temporaire réaliste (charge, horaires) avec des points réguliers, tout en sécurisant le jalon par du soutien d'équipe",
-        "en": "Agree with them on a realistic temporary accommodation (load, hours) with regular check-ins, while securing the milestone through team support"
+        "fr": "Convenir d'un aménagement temporaire réaliste avec des points réguliers",
+        "en": "Agree a realistic temporary arrangement with regular check-ins"
       },
       {
         "fr": "Accepter son retrait : le jalon prime",
@@ -3144,8 +3144,8 @@
     },
     "options": [
       {
-        "fr": "Vérifier les faits auprès de la direction pour pouvoir communiquer une information exacte à l'équipe",
-        "en": "Verify the facts with leadership so you can give the team accurate information"
+        "fr": "Vérifier les faits auprès de la direction avant de communiquer",
+        "en": "Verify the facts with management before communicating"
       },
       {
         "fr": "Démentir la rumeur immédiatement pour rassurer",
@@ -3177,8 +3177,8 @@
     },
     "options": [
       {
-        "fr": "Une voie de progression experte (technique) valorisée, alignée sur ses forces et sa motivation intrinsèque",
-        "en": "A valued expert (technical) growth track aligned with her strengths and intrinsic motivation"
+        "fr": "Une voie d'expertise technique valorisée et alignée sur sa motivation",
+        "en": "A valued technical expertise path aligned with her motivation"
       },
       {
         "fr": "La convaincre d'accepter : refuser bloquerait sa carrière",
@@ -3210,8 +3210,8 @@
     },
     "options": [
       {
-        "fr": "Reconnaître publiquement les points valides, l'associer à l'amélioration, et convenir en privé des règles de communication",
-        "en": "Publicly acknowledge the valid points, involve him in improvement, and privately agree on communication ground rules"
+        "fr": "Reconnaître les points valides et l'associer à l'amélioration",
+        "en": "Acknowledge valid points and involve them in improvement"
       },
       {
         "fr": "Défendre systématiquement vos choix pour garder la face",
@@ -3243,8 +3243,8 @@
     },
     "options": [
       {
-        "fr": "Proposer au PMO des prévisions probabilistes fondées sur les données de flux (throughput, cycle time), qui répondent au même besoin",
-        "en": "Offer the PMO probabilistic forecasts based on flow data (throughput, cycle time), which meet the same need"
+        "fr": "Proposer des prévisions probabilistes basées sur le flux",
+        "en": "Offer probabilistic forecasts based on flow"
       },
       {
         "fr": "Imposer le retour aux points : le PMO prime",
@@ -3276,8 +3276,8 @@
     },
     "options": [
       {
-        "fr": "Des estimations anonymes et simultanées (planning poker silencieux, Delphi) qui neutralisent l'effet hiérarchique",
-        "en": "Anonymous, simultaneous estimation (silent planning poker, Delphi) that neutralizes the hierarchy effect"
+        "fr": "Des estimations anonymes et simultanées qui neutralisent la hiérarchie",
+        "en": "Anonymous, simultaneous estimates that neutralize hierarchy"
       },
       {
         "fr": "Demander au directeur de ne plus assister aux sessions",
@@ -3309,8 +3309,8 @@
     },
     "options": [
       {
-        "fr": "Intégrer ces rôles à part entière dans les rituels, les décisions de planification et la reconnaissance des résultats",
-        "en": "Fully integrate these roles into ceremonies, planning decisions and results recognition"
+        "fr": "Les intégrer pleinement aux rituels, décisions et reconnaissance",
+        "en": "Fully include them in rituals, decisions and recognition"
       },
       {
         "fr": "Organiser un événement de cohésion pour ressouder",
@@ -3342,8 +3342,8 @@
     },
     "options": [
       {
-        "fr": "Refuser d'agir sans motif objectif et documenté, et rediriger vers le processus RH légitime si un problème réel existe",
-        "en": "Refuse to act without objective, documented grounds, and redirect to the legitimate HR process if a real issue exists"
+        "fr": "Refuser sans motif objectif et rediriger vers le processus RH",
+        "en": "Refuse without objective grounds and redirect to the HR process"
       },
       {
         "fr": "Exécuter la demande : le sponsor est l'autorité du projet",
@@ -3375,8 +3375,8 @@
     },
     "options": [
       {
-        "fr": "Reconnaître la transition : célébrer les accomplissements, aider chacun sur la suite (visibilité, recommandations) tout en sécurisant les livrables finaux",
-        "en": "Acknowledge the transition: celebrate achievements, help each person with next steps (visibility, referrals) while securing the final deliverables"
+        "fr": "Reconnaître la transition, aider chacun et sécuriser les livrables",
+        "en": "Acknowledge the transition, help each person and secure the deliverables"
       },
       {
         "fr": "Cacher les informations sur les réaffectations jusqu'à la fin",
@@ -3408,8 +3408,8 @@
     },
     "options": [
       {
-        "fr": "Refuser : les usages locaux ne priment jamais sur les lois anticorruption et le code de déontologie ; consulter la conformité pour la suite",
-        "en": "Refuse: local customs never override anti-corruption laws and the code of ethics; consult compliance on next steps"
+        "fr": "Refuser : les usages locaux ne priment pas sur les lois anticorruption",
+        "en": "Refuse: local customs do not override anti-corruption laws"
       },
       {
         "fr": "Accepter : le respect des usages locaux est culturellement correct",
@@ -3441,8 +3441,8 @@
     },
     "options": [
       {
-        "fr": "Respecter la décision, partager votre point de vue comme donnée d'entrée, et convenir de critères de réévaluation si des signaux négatifs apparaissent",
-        "en": "Respect the decision, share your view as input, and agree on re-evaluation triggers if negative signals appear"
+        "fr": "Respecter la décision et convenir de critères de réévaluation",
+        "en": "Respect the decision and agree on re-evaluation criteria"
       },
       {
         "fr": "Annuler la décision : votre expérience prime",
@@ -3474,8 +3474,8 @@
     },
     "options": [
       {
-        "fr": "Co-construire avec l'équipe des options (préparation anticipée, rotation, report partiel) et chiffrer chaque scénario avant de trancher",
-        "en": "Co-build options with the team (early preparation, rotation, partial postponement) and cost each scenario before deciding"
+        "fr": "Co-construire des options avec l'équipe et chiffrer chaque scénario",
+        "en": "Co-build options with the team and cost each scenario"
       },
       {
         "fr": "Maintenir la date : le coût de 40 k€ est objectif",
@@ -3507,8 +3507,8 @@
     },
     "options": [
       {
-        "fr": "Traiter les faits professionnels : confronter les engagements de disponibilité non tenus et impliquer RH selon la politique applicable",
-        "en": "Address the professional facts: confront the unmet availability commitments and involve HR per applicable policy"
+        "fr": "Traiter les faits professionnels, impliquer RH",
+        "en": "Address the professional facts, involve HR"
       },
       {
         "fr": "Fermer les yeux : les livrables sont corrects",
@@ -3540,8 +3540,8 @@
     },
     "options": [
       {
-        "fr": "Reconnaître le coût temporaire (retour en storming), co-planifier l'intégration avec l'équipe (mentorat, échelonnement) et ajuster les prévisions",
-        "en": "Acknowledge the temporary cost (regression to storming), co-plan the onboarding with the team (mentoring, staggering) and adjust forecasts"
+        "fr": "Co-planifier l'intégration et ajuster les prévisions",
+        "en": "Co-plan the integration and adjust forecasts"
       },
       {
         "fr": "Refuser les juniors pour protéger la performance",
@@ -3573,8 +3573,8 @@
     },
     "options": [
       {
-        "fr": "Accepter de le pré-informer (pas de surprise), mais défendre l'intégrité du contenu : un statut se rapporte, il ne se négocie pas",
-        "en": "Agree to pre-brief him (no surprises), but defend content integrity: a status is reported, not negotiated"
+        "fr": "Pré-informer sans surprise, mais défendre l'intégrité du statut",
+        "en": "Pre-inform with no surprises, but defend the status’s integrity"
       },
       {
         "fr": "Accepter la validation préalable pour préserver la relation",
@@ -3606,8 +3606,8 @@
     },
     "options": [
       {
-        "fr": "Escalader l'urgence de la décision de renouvellement en chiffrant le risque projet, et être transparent avec les prestataires sur le calendrier de décision",
-        "en": "Escalate the urgency of the renewal decision by quantifying the project risk, and be transparent with contractors about the decision timeline"
+        "fr": "Escalader l'urgence en chiffrant le risque et informer les prestataires",
+        "en": "Escalate the urgency by quantifying the risk and inform the contractors"
       },
       {
         "fr": "Les rassurer en laissant entendre un renouvellement probable",
@@ -3639,8 +3639,8 @@
     },
     "options": [
       {
-        "fr": "Séquencer : d'abord restaurer le service (qui fait quoi maintenant), ensuite un post-mortem sans blâme pour les causes",
-        "en": "Sequence it: first restore service (who does what now), then a blameless post-mortem for causes"
+        "fr": "D'abord restaurer le service, puis un post-mortem sans blâme",
+        "en": "First restore service, then a blameless post-mortem"
       },
       {
         "fr": "Laisser le débat des responsabilités se vider d’abord",
@@ -3672,8 +3672,8 @@
     },
     "options": [
       {
-        "fr": "Co-construire un plan de développement : identifier d'autres mentors pertinents, du shadowing et des missions apprenantes, avec des points réguliers avec vous",
-        "en": "Co-create a development plan: identify other relevant mentors, shadowing and stretch assignments, with regular check-ins with you"
+        "fr": "Co-construire un plan avec d'autres mentors",
+        "en": "Co-build a plan with other mentors"
       },
       {
         "fr": "Accepter et réduire le temps consacré aux deux autres",
@@ -3705,8 +3705,8 @@
     },
     "options": [
       {
-        "fr": "Recadrer la démarche autour de SA valorisation : transmission par binômage et ateliers où elle est reconnue comme référente, en expliquant le risque d'équipe",
-        "en": "Reframe the effort around HER value: knowledge transfer through pairing and workshops where she is recognized as the authority, while explaining the team risk"
+        "fr": "La valoriser : binômage et ateliers où elle est référente",
+        "en": "Value her: pairing and workshops where she is the reference"
       },
       {
         "fr": "Exiger la documentation comme condition de maintien",
@@ -3738,8 +3738,8 @@
     },
     "options": [
       {
-        "fr": "L'écoute active et le questionnement : reformuler, explorer les contradictions et faire émerger le besoin réel derrière les demandes",
-        "en": "Active listening and questioning: paraphrase, probe the contradictions and surface the real need behind the requests"
+        "fr": "L'écoute active : reformuler et explorer les contradictions",
+        "en": "Active listening: restate and explore the contradictions"
       },
       {
         "fr": "Documenter les exigences telles quelles et faire signer",
@@ -3771,8 +3771,8 @@
     },
     "options": [
       {
-        "fr": "Plaider pour la reconnaissance des trois contributeurs, en expliquant l'effet destructeur d'une reconnaissance sélective inexacte",
-        "en": "Advocate recognition for all three contributors, explaining the destructive effect of inaccurately selective recognition"
+        "fr": "Plaider pour reconnaître les trois contributeurs",
+        "en": "Advocate for recognizing all three contributors"
       },
       {
         "fr": "Accepter : un représentant suffit",
@@ -3804,8 +3804,8 @@
     },
     "options": [
       {
-        "fr": "Refuser d'en faire une habitude : traiter la cause systémique (charge vs capacité) et réserver l'effort exceptionnel aux vraies exceptions",
-        "en": "Refuse to normalize it: address the systemic cause (load vs capacity) and reserve exceptional effort for true exceptions"
+        "fr": "Ne pas en faire une habitude et traiter la charge de fond",
+        "en": "Do not make it a habit and address the underlying workload"
       },
       {
         "fr": "Accepter avec gratitude : l'initiative vient d'eux",
@@ -3837,8 +3837,8 @@
     },
     "options": [
       {
-        "fr": "Écouter d'abord : entretiens individuels, comprendre l'histoire et les irritants, victoires rapides sur LEURS problèmes avant tout changement majeur",
-        "en": "Listen first: one-on-ones, understand the history and pain points, quick wins on THEIR problems before any major change"
+        "fr": "Écouter d'abord : entretiens, irritants, victoires rapides",
+        "en": "Listen first: interviews, pain points, quick wins"
       },
       {
         "fr": "Marquer votre autorité par des changements immédiats",
@@ -3870,8 +3870,8 @@
     },
     "options": [
       {
-        "fr": "Appliquer honnêtement l'obligation tout en portant au PMO un retour argumenté (coût, effets pervers) et en proposant une alternative répondant à son besoin réel",
-        "en": "Honestly comply with the mandate while giving the PMO an evidence-based case (cost, perverse effects) and proposing an alternative that meets its real need"
+        "fr": "Appliquer l'obligation, tout en remontant un retour argumenté au PMO",
+        "en": "Comply, while giving the PMO reasoned feedback"
       },
       {
         "fr": "Laisser l'équipe saisir des données approximatives",
@@ -3903,8 +3903,8 @@
     },
     "options": [
       {
-        "fr": "Un feedback individuel structuré sur les comportements observés et leurs effets, avec un accord explicite sur le processus de décision d'architecture",
-        "en": "Structured one-on-one feedback on the observed behaviors and their effects, with an explicit agreement on the architecture decision process"
+        "fr": "Un feedback individuel structuré et un accord sur la décision",
+        "en": "Structured individual feedback and an agreement on decision-making"
       },
       {
         "fr": "Faire valider tous ses courriels par vous",
@@ -3936,8 +3936,8 @@
     },
     "options": [
       {
-        "fr": "Priorité aux personnes : flexibilité et soutien, plan de continuité réaliste (transferts de savoir, redondance) construit avec eux, transparence avec le sponsor",
-        "en": "People first: flexibility and support, a realistic continuity plan (knowledge transfer, redundancy) built with them, transparency with the sponsor"
+        "fr": "Les personnes d'abord : flexibilité et plan de continuité co-construit",
+        "en": "People first: flexibility and a co-built continuity plan"
       },
       {
         "fr": "Maintenir les exigences de délais : le projet prime",
@@ -3969,8 +3969,8 @@
     },
     "options": [
       {
-        "fr": "Demander un arbitrage de portefeuille transparent, fondé sur la valeur relative des deux projets et incluant le chef de projet concerné",
-        "en": "Request a transparent portfolio-level trade-off based on the relative value of both projects, including the affected project manager"
+        "fr": "Demander un arbitrage de portefeuille transparent",
+        "en": "Request a transparent portfolio arbitration"
       },
       {
         "fr": "Accepter : votre projet est prioritaire",
@@ -4035,8 +4035,8 @@
     },
     "options": [
       {
-        "fr": "TCPI = 1,2 : il faut produire 20 % plus efficacement que prévu — objectif probablement irréaliste sans changement majeur",
-        "en": "TCPI = 1.2: work must be 20% more efficient than planned — probably unrealistic without major change"
+        "fr": "TCPI = 1,2 : 20 % d'efficacité en plus, sans doute irréaliste",
+        "en": "TCPI = 1.2: 20% more efficiency, probably unrealistic"
       },
       {
         "fr": "TCPI = 0,8 : le budget sera tenu sans effort",
@@ -4134,8 +4134,8 @@
     },
     "options": [
       {
-        "fr": "Oui : elle réduit l’EMV de −60 k€ à −45 k€ (−20 k€ de risque + 25 k€ de coût), gain net de 15 k€",
-        "en": "Yes: it improves EMV from −$60K to −$45K (−$20K risk + $25K cost), a net gain of $15K"
+        "fr": "Oui : l'EMV passe de −60 k€ à −45 k€, gain net de 15 k€",
+        "en": "Yes: EMV goes from −€60k to −€45k, a net gain of €15k"
       },
       {
         "fr": "Non : 25 k€ de coût certain est pire qu’un risque incertain",
@@ -4167,8 +4167,8 @@
     },
     "options": [
       {
-        "fr": "Règle des sept : le processus est probablement hors contrôle (cause assignable) et doit être investigué",
-        "en": "Rule of seven: the process is likely out of control (assignable cause) and must be investigated"
+        "fr": "Règle des sept : processus probablement hors contrôle, à investiguer",
+        "en": "Rule of seven: process likely out of control, investigate"
       },
       {
         "fr": "Tout va bien : les mesures restent dans les limites",
@@ -4200,8 +4200,8 @@
     },
     "options": [
       {
-        "fr": "Un risque secondaire, à analyser et traiter comme tout risque",
-        "en": "A secondary risk, to be analyzed and treated like any risk"
+        "fr": "Un risque secondaire, à traiter comme les autres",
+        "en": "A secondary risk, to be handled like any other"
       },
       {
         "fr": "Un risque résiduel accepté par définition",
@@ -4233,8 +4233,8 @@
     },
     "options": [
       {
-        "fr": "Le travail en cours explose et le débit chute : trop de tâches commencées, temps de cycle en hausse — il faut limiter le WIP",
-        "en": "WIP is ballooning and throughput is falling: too much started work, rising cycle time — WIP must be limited"
+        "fr": "Trop de travail en cours et un débit en baisse : limiter le WIP",
+        "en": "Too much work in progress and falling throughput: limit WIP"
       },
       {
         "fr": "L'équipe accélère : plus de travail est engagé",
@@ -4266,8 +4266,8 @@
     },
     "options": [
       {
-        "fr": "Une fourchette : ~9 à 12 sprints (18–24 semaines) selon la vélocité pessimiste/optimiste, affinée à chaque sprint",
-        "en": "A range: ~9 to 12 sprints (18–24 weeks) using pessimistic/optimistic velocity, refined every sprint"
+        "fr": "Une fourchette d'environ 9 à 12 sprints, affinée à chaque sprint",
+        "en": "A range of about 9 to 12 sprints, refined every sprint"
       },
       {
         "fr": "Une date unique : 400/40 = 10 sprints exactement",
@@ -4299,8 +4299,8 @@
     },
     "options": [
       {
-        "fr": "Analyse d'impact intégrée puis décision coordonnée : passage au CCB pour le volet prédictif ET re-priorisation du backlog pour le volet agile",
-        "en": "Integrated impact analysis, then a coordinated decision: CCB for the predictive stream AND backlog reprioritization for the agile stream"
+        "fr": "Analyse d'impact intégrée, puis décision coordonnée CCB + backlog",
+        "en": "Integrated impact analysis, then a coordinated CCB + backlog decision"
       },
       {
         "fr": "Le CCB décide seul pour tout le projet",
@@ -4332,8 +4332,8 @@
     },
     "options": [
       {
-        "fr": "Maintenir la DoD actuelle (la vélocité doit refléter le vrai coût), et n'en débattre l'évolution qu'en rétrospective avec toutes les parties",
-        "en": "Uphold the current DoD (velocity must reflect true cost), and debate changes only in retrospective with all parties"
+        "fr": "Maintenir la DoD ; en débattre l'évolution en rétrospective",
+        "en": "Keep the DoD; debate its evolution in the retrospective"
       },
       {
         "fr": "Assouplir la DoD immédiatement pour tenir la vélocité",
@@ -4365,8 +4365,8 @@
     },
     "options": [
       {
-        "fr": "Revenir à la référence de base du périmètre et aux exigences signées, chercher une solution négociée, et suivre le processus contractuel de différend si le désaccord persiste",
-        "en": "Return to the scope baseline and signed requirements, seek a negotiated solution, and follow the contractual dispute process if disagreement persists"
+        "fr": "Revenir à la baseline signée et négocier, puis suivre le processus de différend",
+        "en": "Return to the signed baseline and negotiate, then follow the dispute process"
       },
       {
         "fr": "Réaliser la fonctionnalité pour préserver la relation",
@@ -4398,8 +4398,8 @@
     },
     "options": [
       {
-        "fr": "Des répétitions générales complètes (dry runs) chronométrées avec critères go/no-go et procédure de retour arrière testée",
-        "en": "Full timed dress rehearsals (dry runs) with go/no-go criteria and a tested rollback procedure"
+        "fr": "Des répétitions chronométrées avec go/no-go et retour arrière testé",
+        "en": "Timed rehearsals with go/no-go and a tested rollback"
       },
       {
         "fr": "Une équipe renforcée le jour J",
@@ -4426,13 +4426,13 @@
     "domain": "process",
     "difficulty": "hard",
     "question": {
-      "fr": "Trois fournisseurs pour un composant critique. Pondération : technique 50 %, coût 30 %, délais 20 %. Notes (T/C/D) — A : 9/5/6 ; B : 7/8/8 ; C : 6/9/9. Qui gagne au modèle de notation pondérée ?",
-      "en": "Three vendors for a critical component. Weights: technical 50%, cost 30%, schedule 20%. Scores (T/C/S) — A: 9/5/6; B: 7/8/8; C: 6/9/9. Who wins the weighted scoring model?"
+      "fr": "Trois fournisseurs pour un composant critique. Pondération : technique 50 %, coût 30 %, délais 20 %. Notes (T/C/D) — A : 9/5/6 ; B : 7/8/8 ; C : 6/9/8. Qui gagne au modèle de notation pondérée ?",
+      "en": "Three vendors for a critical component. Weights: technical 50%, cost 30%, schedule 20%. Scores (T/C/S) — A: 9/5/6; B: 7/8/8; C: 6/9/8. Who wins the weighted scoring model?"
     },
     "options": [
       {
-        "fr": "B avec 7,5 (A = 7,2 ; C = 7,5 mais technique plus faible… vérifiez le calcul !) — B et C à égalité, B retenu sur le critère majeur",
-        "en": "B with 7.5 (A = 7.2; C = 7.5 but weaker technically… check the math!) — B and C tied, B wins on the top-weighted criterion"
+        "fr": "B (7,5 ; A = 7,2 ; C = 7,3)",
+        "en": "B (7.5; A = 7.2; C = 7.3)"
       },
       {
         "fr": "A : la meilleure note technique doit l’emporter",
@@ -4449,8 +4449,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "fr": "A = 9(0,5)+5(0,3)+6(0,2) = 7,2. B = 3,5+2,4+1,6 = 7,5. C = 3+2,7+1,8 = 7,5. Égalité B/C : le départage documenté se fait sur le critère le plus pondéré (technique : B 7 > C 6). La méthode et sa règle de départage doivent être définies AVANT l'évaluation.",
-      "en": "A = 9(0.5)+5(0.3)+6(0.2) = 7.2. B = 3.5+2.4+1.6 = 7.5. C = 3+2.7+1.8 = 7.5. B/C tie: the documented tie-breaker uses the highest-weighted criterion (technical: B 7 > C 6). The method and tie-breaker must be defined BEFORE evaluation."
+      "fr": "A = 9(0,5)+5(0,3)+6(0,2) = 7,2. B = 3,5+2,4+1,6 = 7,5. C = 3+2,7+1,6 = 7,3. B l’emporte : la note pondérée additionne chaque note multipliée par le poids de son critère. Le modèle (critères, poids, échelles) doit être défini AVANT l’évaluation des offres pour rester objectif.",
+      "en": "A = 9(0.5)+5(0.3)+6(0.2) = 7.2. B = 3.5+2.4+1.6 = 7.5. C = 3+2.7+1.6 = 7.3. B wins: the weighted score adds each score multiplied by its criterion weight. The model (criteria, weights, scales) must be defined BEFORE the bids are evaluated to stay objective."
     },
     "ecoTask": "process-11"
   },
@@ -4464,8 +4464,8 @@
     },
     "options": [
       {
-        "fr": "Un spike time-boxé : prototype jetable avec critères de décision définis à l’avance",
-        "en": "A time-boxed spike: throwaway prototype with decision criteria defined upfront"
+        "fr": "Un spike time-boxé avec critères de décision préalables",
+        "en": "A time-boxed spike with decision criteria set in advance"
       },
       {
         "fr": "Poursuivre le débat avec un panel élargi",
@@ -4497,8 +4497,8 @@
     },
     "options": [
       {
-        "fr": "Le processus est devenu un rituel documentaire : pas de réévaluation vivante ni de détection des risques émergents",
-        "en": "The process has become a documentation ritual: no living reassessment and no detection of emerging risks"
+        "fr": "Un rituel documentaire, sans réévaluation vivante des risques",
+        "en": "A paperwork ritual, with no live reassessment of risks"
       },
       {
         "fr": "Le registre contient trop de risques",
@@ -4563,8 +4563,8 @@
     },
     "options": [
       {
-        "fr": "La référence n'est modifiée que par changement approuvé — le vrai sujet est la volatilité du périmètre, à traiter en amont (cadrage, gouvernance des demandes)",
-        "en": "The baseline changes only through approved changes — the real issue is scope volatility, to be addressed upstream (framing, demand governance)"
+        "fr": "Seule une demande approuvée change la baseline ; traiter la volatilité du périmètre en amont",
+        "en": "Only an approved change alters the baseline; address scope volatility upstream"
       },
       {
         "fr": "Promettre de ne plus jamais re-baseliner",
@@ -4596,8 +4596,8 @@
     },
     "options": [
       {
-        "fr": "Sur 5 ans : achat = 800 k€ vs build = 600 k€ ; mais la décision doit intégrer le time-to-value (6 mois d'écart), le risque et la stratégie — pas seulement le coût total",
-        "en": "Over 5 years: buy = $800K vs build = $600K; but the decision must weigh time-to-value (6-month gap), risk and strategy — not just total cost"
+        "fr": "Sur 5 ans achat = 800 k€ vs build = 600 k€, mais en tenant compte du time-to-value et du risque",
+        "en": "Over 5 years buy = €800k vs build = €600k, but factor in time-to-value and risk"
       },
       {
         "fr": "Acheter : moins cher à l'acquisition",
@@ -4629,8 +4629,8 @@
     },
     "options": [
       {
-        "fr": "Négocier le contenu du sprint avec le PO : intégrer l'urgence en sortant un volume équivalent, en préservant l'objectif de sprint si possible",
-        "en": "Negotiate sprint content with the PO: absorb the urgency by removing an equivalent amount, preserving the sprint goal if possible"
+        "fr": "Négocier avec le PO : intégrer l'urgence en sortant un volume équivalent",
+        "en": "Negotiate with the PO: add the urgent story by removing equivalent volume"
       },
       {
         "fr": "Refuser : le sprint backlog est intouchable",
@@ -4662,8 +4662,8 @@
     },
     "options": [
       {
-        "fr": "Le risque quantifié : ~50-80 % de chance de manquer la date légale sans action — avec des options de compression, dé-périmétrage ou réserves",
-        "en": "The quantified risk: roughly a significant probability of missing the legal date without action — with crashing, de-scoping or reserve options"
+        "fr": "Le risque quantifié : 50 à 80 % de manquer la date, avec des options de réduction",
+        "en": "The quantified risk: 50-80% chance of missing the date, with mitigation options"
       },
       {
         "fr": "La P50 : le projet livrera le 15 février",
@@ -4695,8 +4695,8 @@
     },
     "options": [
       {
-        "fr": "Cela dépend du contrat (garanties, clauses de spécification) : traiter comme un différend contractuel factuel, pas comme un débat de bonne volonté",
-        "en": "It depends on the contract (warranties, specification clauses): handle it as a factual contractual matter, not a goodwill debate"
+        "fr": "Cela dépend du contrat : un différend contractuel factuel",
+        "en": "It depends on the contract: a factual contractual dispute"
       },
       {
         "fr": "Le fournisseur : la qualité est sa responsabilité absolue",
@@ -4728,8 +4728,8 @@
     },
     "options": [
       {
-        "fr": "Le travail réel n'est jamais parfaitement régulier : une courbe trop lisse suggère des mises à jour de complaisance plutôt qu'un suivi honnête",
-        "en": "Real work is never perfectly regular: a too-smooth curve suggests courtesy updates rather than honest tracking"
+        "fr": "Une courbe trop lisse suggère des mises à jour de complaisance",
+        "en": "An overly smooth curve suggests complacent updates"
       },
       {
         "fr": "Une burndown linéaire signale un manque d'ambition",
@@ -4761,8 +4761,8 @@
     },
     "options": [
       {
-        "fr": "Que le décalage de Y (≤ 4j) ne consomme pas toute sa marge ni ne crée un nouveau chemin critique en aval",
-        "en": "That shifting Y (≤ 4d) does not consume all its float or create a new downstream critical path"
+        "fr": "Que le décalage de Y ne consomme pas toute sa marge ni ne crée un chemin critique",
+        "en": "That delaying Y does not use up all its float nor create a new critical path"
       },
       {
         "fr": "Que X pourrait plutôt être décalée",
@@ -4794,8 +4794,8 @@
     },
     "options": [
       {
-        "fr": "La gestion de configuration (et son couplage avec la maîtrise des changements)",
-        "en": "Configuration management (and its coupling with change control)"
+        "fr": "La gestion de configuration",
+        "en": "Configuration management"
       },
       {
         "fr": "La planification des tests",
@@ -4827,8 +4827,8 @@
     },
     "options": [
       {
-        "fr": "Agir maintenant sur la tendance (analyse de cause, actions correctives) et informer la gouvernance de la trajectoire, sans attendre le franchissement du seuil",
-        "en": "Act on the trend now (root cause analysis, corrective actions) and inform governance of the trajectory, without waiting for the threshold breach"
+        "fr": "Agir sur la tendance et informer la gouvernance sans attendre le seuil",
+        "en": "Act on the trend and inform governance without waiting for the threshold"
       },
       {
         "fr": "Attendre le franchissement des 10 % : le seuil fait foi",
@@ -4860,8 +4860,8 @@
     },
     "options": [
       {
-        "fr": "La planification par vagues : détailler le proche, garder le lointain en macro et affiner à mesure que l’information arrive",
-        "en": "Rolling wave planning: detail the near term, keep the far term high-level and refine as information arrives"
+        "fr": "La planification par vagues successives",
+        "en": "Rolling-wave planning"
       },
       {
         "fr": "Le manque de temps de planification",
@@ -4893,8 +4893,8 @@
     },
     "options": [
       {
-        "fr": "Clôturer le projet conformément au contrat et proposer de formaliser le besoin réel (support, garantie) dans un cadre distinct et chiffré",
-        "en": "Close the project per the contract and offer to formalize the real need (support, warranty) in a separate, costed arrangement"
+        "fr": "Clôturer selon le contrat et chiffrer le besoin à part",
+        "en": "Close per the contract and cost the need separately"
       },
       {
         "fr": "Garder l'équipe : la relation client prime",
@@ -4926,8 +4926,8 @@
     },
     "options": [
       {
-        "fr": "Ré-estimer avec les données réelles (estimation paramétrique recalée) et ajouter une découverte de dépendances en amont de chaque lot",
-        "en": "Re-estimate using actuals (recalibrated parametric estimating) and add upfront dependency discovery to each batch"
+        "fr": "Ré-estimer avec les données réelles et ajouter une découverte des dépendances",
+        "en": "Re-estimate with actual data and add dependency discovery"
       },
       {
         "fr": "Appliquer +30 % uniformément et continuer",
@@ -4959,8 +4959,8 @@
     },
     "options": [
       {
-        "fr": "Un passage conditionnel documenté : autoriser la phase suivante avec un plan daté de complétion des livrables manquants et les risques associés explicites",
-        "en": "A documented conditional pass: authorize the next phase with a dated completion plan for the missing deliverables and the associated risks made explicit"
+        "fr": "Un passage conditionnel avec plan daté pour les livrables manquants",
+        "en": "A conditional pass with a dated plan for the missing deliverables"
       },
       {
         "fr": "Bloquer le passage : les critères sont les critères",
@@ -4992,8 +4992,8 @@
     },
     "options": [
       {
-        "fr": "Compresser B puis A (13 k€) : seules les activités critiques raccourcissent le projet",
-        "en": "Crash B then A ($13K): only critical activities shorten the project"
+        "fr": "Compresser B puis A (13 k€) : seules les activités critiques comptent",
+        "en": "Crash B then A (€13k): only critical activities count"
       },
       {
         "fr": "Compresser C : c’est la moins chère",
@@ -5058,8 +5058,8 @@
     },
     "options": [
       {
-        "fr": "Basculer en communication de crise : messages proactifs, fréquents et coordonnés avec la communication d'entreprise — le plan mensuel est inadapté à la situation",
-        "en": "Switch to crisis communication: proactive, frequent messaging coordinated with corporate communications — the monthly plan does not fit the situation"
+        "fr": "Passer en communication de crise, coordonnée et proactive",
+        "en": "Switch to crisis communication, coordinated and proactive"
       },
       {
         "fr": "Respecter le plan : le prochain rapport est dans 3 semaines",
@@ -5091,8 +5091,8 @@
     },
     "options": [
       {
-        "fr": "C'est du gold plating tant que le PO n'a pas arbitré : proposer l'optimisation comme élément de backlog que le PO priorise selon la valeur",
-        "en": "It is gold plating until the PO arbitrates: propose the optimization as a backlog item for the PO to prioritize on value"
+        "fr": "Du gold plating : la proposer au PO via le backlog",
+        "en": "Gold plating: propose it to the PO via the backlog"
       },
       {
         "fr": "L'implémenter : la capacité est disponible",
@@ -5124,8 +5124,8 @@
     },
     "options": [
       {
-        "fr": "Le périmètre croît plus vite que la livraison : à ce rythme la release ne convergera jamais — il faut maîtriser l'ajout de périmètre ou re-négocier la cible",
-        "en": "Scope is growing faster than delivery: at this rate the release will never converge — scope additions must be controlled or the target renegotiated"
+        "fr": "Le périmètre croît plus vite que la livraison : le maîtriser ou renégocier",
+        "en": "Scope grows faster than delivery: control it or renegotiate"
       },
       {
         "fr": "L'équipe ralentit : il faut la renforcer",
@@ -5157,8 +5157,8 @@
     },
     "options": [
       {
-        "fr": "Exiger l'application des clauses de suivi : jalons de contrôle, justification des heures, audits — et lier la suite du travail à des critères de performance mesurables",
-        "en": "Enforce the monitoring clauses: control milestones, hours justification, audits — and tie further work to measurable performance criteria"
+        "fr": "Exiger les clauses de suivi : justification des heures, audits, critères de performance",
+        "en": "Enforce monitoring clauses: hours justification, audits, performance criteria"
       },
       {
         "fr": "Résilier immédiatement le contrat",
@@ -5190,8 +5190,8 @@
     },
     "options": [
       {
-        "fr": "Traiter la dépendance comme un risque actif : escalade coordonnée, plan B technique (bouchon/simulateur pour avancer), et suivi rapproché avec B",
-        "en": "Treat the dependency as an active risk: coordinated escalation, a technical plan B (stub/simulator to keep moving), and close tracking with B"
+        "fr": "Traiter la dépendance comme un risque actif, avec plan B technique",
+        "en": "Treat the dependency as an active risk, with a technical plan B"
       },
       {
         "fr": "Attendre : B a promis la date",
@@ -5223,8 +5223,8 @@
     },
     "options": [
       {
-        "fr": "Une capture continue : rétrospectives régulières, registre des leçons vivant, et intégration des enseignements dans les plans au fil de l'eau",
-        "en": "Continuous capture: regular retrospectives, a living lessons register, and integrating insights into plans as you go"
+        "fr": "Une capture continue : rétrospectives et registre vivant",
+        "en": "Continuous capture: retrospectives and a living register"
       },
       {
         "fr": "Un atelier leçons apprises plus long en fin de projet",
@@ -5256,8 +5256,8 @@
     },
     "options": [
       {
-        "fr": "La DoR est devenue une barrière au flux : alléger au « suffisamment prêt » et investir dans le raffinement collaboratif plutôt que dans un contrôle d'entrée rigide",
-        "en": "The DoR has become a flow barrier: relax it to “ready enough” and invest in collaborative refinement rather than a rigid entry gate"
+        "fr": "La DoR freine le flux : l'alléger et affiner collaborativement",
+        "en": "The DoR slows flow: lighten it and refine collaboratively"
       },
       {
         "fr": "Il faut renforcer la DoR pour forcer la préparation",
@@ -5289,8 +5289,8 @@
     },
     "options": [
       {
-        "fr": "Décision explicite avec le PO/parties prenantes : option R possible SI la dette créée est tracée, priorisée et planifiée — sinon option P avec impact sur la release",
-        "en": "Explicit decision with the PO/stakeholders: option Q acceptable IF the created debt is logged, prioritized and scheduled — otherwise option C with its release impact"
+        "fr": "Option R seulement si la dette est tracée et planifiée, sinon option P",
+        "en": "Option R only if the debt is tracked and planned, otherwise option P"
       },
       {
         "fr": "Option R systématiquement : la date prime",
@@ -5322,8 +5322,8 @@
     },
     "options": [
       {
-        "fr": "Analyser la consommation : quels risques ont tiré la réserve, sont-ils récurrents, et la réserve restante couvre-t-elle l'exposition résiduelle quantifiée ?",
-        "en": "Analyze the drawdown: which risks consumed the reserve, are they recurring, and does the remaining reserve cover the quantified residual exposure?"
+        "fr": "Analyser quels risques ont consommé la réserve et si le solde suffit",
+        "en": "Analyze which risks consumed the reserve and whether the balance suffices"
       },
       {
         "fr": "Demander immédiatement une rallonge de réserve",
@@ -5355,8 +5355,8 @@
     },
     "options": [
       {
-        "fr": "Offrir au client des canaux de transparence adaptés (revues, tableau de bord, points dédiés) et rendre le daily à l'équipe",
-        "en": "Give the customer suitable transparency channels (reviews, dashboard, dedicated syncs) and return the daily to the team"
+        "fr": "Offrir d'autres canaux de transparence et rendre le daily à l'équipe",
+        "en": "Offer other transparency channels and give the daily back to the team"
       },
       {
         "fr": "Maintenir sa présence : la transparence est une valeur agile",
@@ -5388,8 +5388,8 @@
     },
     "options": [
       {
-        "fr": "PERT = (4 + 4×6 + 14)/6 = 7 j ; la moyenne simple (8 j) surpondère le pessimiste — la distribution est asymétrique vers le risque",
-        "en": "PERT = (4 + 4×6 + 14)/6 = 7d; the simple average (8d) overweights the pessimistic — the distribution is risk-skewed"
+        "fr": "PERT = 7 j : la moyenne simple (8 j) surpondère le pessimiste",
+        "en": "PERT = 7 d: the simple average (8 d) overweights the pessimistic value"
       },
       {
         "fr": "PERT = 8 j : la moyenne des trois valeurs",
@@ -5421,8 +5421,8 @@
     },
     "options": [
       {
-        "fr": "Des classes de service : une voie « expedite » à capacité limitée avec règles explicites, sans détruire le flux standard",
-        "en": "Classes of service: a capacity-limited “expedite” lane with explicit policies, without destroying the standard flow"
+        "fr": "Des classes de service : une voie expedite à capacité limitée",
+        "en": "Classes of service: an expedite lane with limited capacity"
       },
       {
         "fr": "Traiter les urgences en dehors du tableau",
@@ -5454,8 +5454,8 @@
     },
     "options": [
       {
-        "fr": "La valeur d'apprentissage du pilote : les tests valident le produit, le pilote valide l'ADOPTION — proposer au pire un pilote raccourci sur le contexte le plus risqué",
-        "en": "The pilot’s learning value: tests validate the product, the pilot validates ADOPTION — at worst propose a shortened pilot on the riskiest context"
+        "fr": "La valeur d'apprentissage du pilote : il valide l'ADOPTION, pas seulement le produit",
+        "en": "The pilot’s learning value: it validates ADOPTION, not just the product"
       },
       {
         "fr": "Accepter : les tests suffisent",
@@ -5487,8 +5487,8 @@
     },
     "options": [
       {
-        "fr": "Traiter les deux volets : notifier formellement l'écart au fournisseur (réserves, plan de complétion) et recadrer en interne la délégation de validation",
-        "en": "Address both sides: formally notify the vendor of the gap (reservations, completion plan) and internally reset the sign-off delegation"
+        "fr": "Notifier formellement l'écart au fournisseur et recadrer la délégation interne",
+        "en": "Formally notify the vendor of the gap and reframe internal delegation"
       },
       {
         "fr": "Annuler rétroactivement le paiement du fournisseur",
@@ -5520,8 +5520,8 @@
     },
     "options": [
       {
-        "fr": "Des jalons binaires à granularité fine (terminé/non terminé, règle 0/100 ou 50/50) fondés sur des livrables vérifiables — le « % ressenti » est invérifiable",
-        "en": "Fine-grained binary milestones (done/not done, 0/100 or 50/50 rule) based on verifiable deliverables — “felt %” is unverifiable"
+        "fr": "Des jalons binaires fins, fondés sur des livrables vérifiables",
+        "en": "Fine-grained binary milestones based on verifiable deliverables"
       },
       {
         "fr": "Demander des % plus précis (à la décimale)",
@@ -5553,8 +5553,8 @@
     },
     "options": [
       {
-        "fr": "Une clôture complète et formelle : inventorier et transférer les livrables partiels réutilisables, documenter l'état, archiver, capturer les leçons et libérer les ressources proprement",
-        "en": "A full formal closure: inventory and hand over reusable partial deliverables, document the state, archive, capture lessons and release resources cleanly"
+        "fr": "Une clôture formelle complète : transférer les livrables, archiver, capturer les leçons",
+        "en": "A full formal closure: transfer deliverables, archive, capture lessons"
       },
       {
         "fr": "Rien : le projet annulé n’a plus de valeur",
@@ -5586,8 +5586,8 @@
     },
     "options": [
       {
-        "fr": "La coordination inter-trains (rôles et événements de synchronisation) pour ré-arbitrer périmètre, dépendances et date au niveau de la solution",
-        "en": "Cross-train coordination (sync roles and events) to re-arbitrate scope, dependencies and date at the solution level"
+        "fr": "La coordination inter-trains pour ré-arbitrer au niveau solution",
+        "en": "Cross-train coordination to re-arbitrate at solution level"
       },
       {
         "fr": "Ajouter des équipes au train A",
@@ -5619,8 +5619,8 @@
     },
     "options": [
       {
-        "fr": "Mettre le plan à jour formellement pour refléter la pratique supérieure (avec preuves d'efficacité), via le processus de changement du plan",
-        "en": "Formally update the plan to reflect the superior practice (with effectiveness evidence), through the plan change process"
+        "fr": "Mettre le plan à jour formellement avec preuves d'efficacité",
+        "en": "Formally update the plan with evidence of effectiveness"
       },
       {
         "fr": "Réimposer les inspections prévues au plan",
@@ -5652,8 +5652,8 @@
     },
     "options": [
       {
-        "fr": "Limiter le travail en cours et « swarmer » : finir les stories une à une (flux) plutôt que toutes les commencer en parallèle",
-        "en": "Limit WIP and swarm: finish stories one by one (flow) rather than starting them all in parallel"
+        "fr": "Limiter le WIP et « swarmer » pour finir les stories une à une",
+        "en": "Limit WIP and swarm to finish stories one by one"
       },
       {
         "fr": "Allonger la durée des itérations",
@@ -5685,8 +5685,8 @@
     },
     "options": [
       {
-        "fr": "Traiter comme risque de financement critique : compression ciblée du chemin du jalon, dialogue anticipé avec le financeur sur les conditions, et plan de trésorerie de secours",
-        "en": "Treat it as a critical funding risk: targeted compression of the milestone path, early dialogue with the funder about conditions, and a backup cash plan"
+        "fr": "Un risque de financement critique : compresser le chemin du jalon, dialoguer avec le financeur, prévoir la trésorerie",
+        "en": "A critical funding risk: compress the milestone path, talk to the funder, plan cash"
       },
       {
         "fr": "Attendre le jalon et négocier ensuite",
@@ -5718,8 +5718,8 @@
     },
     "options": [
       {
-        "fr": "La réserve couvre les risques RESTANTS, pas la performance passée : elle ne se libère qu'à mesure que les risques associés expirent ou se referment",
-        "en": "The reserve covers REMAINING risks, not past performance: it is released only as the associated risks expire or close"
+        "fr": "La réserve couvre les risques RESTANTS, pas la performance passée",
+        "en": "The reserve covers REMAINING risks, not past performance"
       },
       {
         "fr": "Ce n'est pas prématuré : la performance justifie la libération",
@@ -5751,8 +5751,8 @@
     },
     "options": [
       {
-        "fr": "Appliquer le processus d'exception du gel : évaluation d'impact expresse et décision par l'autorité désignée — pas de contournement informel, même « micro »",
-        "en": "Apply the freeze exception process: expedited impact assessment and decision by the designated authority — no informal bypass, even “micro”"
+        "fr": "Suivre le processus d'exception du gel, avec évaluation d'impact expresse",
+        "en": "Follow the freeze exception process, with an express impact assessment"
       },
       {
         "fr": "Accepter : un texte ne casse rien",
@@ -5784,8 +5784,8 @@
     },
     "options": [
       {
-        "fr": "Une priorisation par sévérité×impact avec SLA par classe de sévérité, et un indicateur suivi sur les critiques (pas le volume brut)",
-        "en": "Severity×impact prioritization with per-severity SLAs, and a tracked metric on criticals (not raw volume)"
+        "fr": "Prioriser par sévérité × impact, avec SLA, et suivre les critiques",
+        "en": "Prioritize by severity × impact, with SLAs, and track the critical ones"
       },
       {
         "fr": "Un objectif de réduction du nombre total",
@@ -5817,8 +5817,8 @@
     },
     "options": [
       {
-        "fr": "Collaborer avec le juridique sur le flux : modèles pré-approuvés, seuils de délégation, lots de revue — et anticiper les demandes dans le planning",
-        "en": "Work with legal on the flow: pre-approved templates, delegation thresholds, batched reviews — and front-load requests in the schedule"
+        "fr": "Collaborer avec le juridique : modèles pré-approuvés, seuils, lots de revue",
+        "en": "Collaborate with legal: pre-approved templates, thresholds, review batches"
       },
       {
         "fr": "Contourner le juridique pour les petits contrats",
@@ -5850,8 +5850,8 @@
     },
     "options": [
       {
-        "fr": "Un jalon de ré-estimation financé : 1-2 sprints d'exploration qui réduisent l'incertitude, puis un engagement fondé sur des données réelles",
-        "en": "A funded re-estimation milestone: 1-2 exploration sprints that reduce uncertainty, then a commitment based on real data"
+        "fr": "Un jalon de ré-estimation financé : explorer 1-2 sprints puis s'engager",
+        "en": "A funded re-estimation milestone: explore 1-2 sprints, then commit"
       },
       {
         "fr": "S'engager sur 8 sprints (le pire cas)",
@@ -5883,8 +5883,8 @@
     },
     "options": [
       {
-        "fr": "Des options chiffrées avec risques : lancement limité (volume plafonné/progressif), report, ou lancement à risque documenté — avec votre recommandation",
-        "en": "Costed options with risks: limited launch (capped/progressive volume), postponement, or documented at-risk launch — with your recommendation"
+        "fr": "Des options chiffrées et risquées (lancement limité, report, risque assumé) avec recommandation",
+        "en": "Costed, risk-rated options (limited launch, delay, accepted risk) with a recommendation"
       },
       {
         "fr": "Le maintien du lancement : la date est publique",
@@ -5916,8 +5916,8 @@
     },
     "options": [
       {
-        "fr": "Rétablir la boucle information → décision : estimations par ceux qui font, revues de risques AVEC actions et propriétaires, reporting factuel protégé",
-        "en": "Restore the information → decision loop: estimates by those who do the work, risk reviews WITH actions and owners, protected factual reporting"
+        "fr": "Rétablir la boucle information → décision, avec reporting factuel protégé",
+        "en": "Restore the information → decision loop, with protected factual reporting"
       },
       {
         "fr": "Changer l’équipe pour repartir à neuf",
@@ -5949,8 +5949,8 @@
     },
     "options": [
       {
-        "fr": "Un planning d'intégration maître partagé : jalons d'interface contractualisés, environnement d'intégration continue et instance de coordination récurrente",
-        "en": "A shared master integration schedule: contracted interface milestones, a continuous integration environment and a recurring coordination forum"
+        "fr": "Un planning d'intégration maître avec jalons d'interface contractualisés",
+        "en": "A master integration schedule with contractualized interface milestones"
       },
       {
         "fr": "Des pénalités de retard plus sévères pour chacun",
@@ -5982,8 +5982,8 @@
     },
     "options": [
       {
-        "fr": "Négocier avec le client une acceptation avec réserves : liste des anomalies classées, plan de correction daté post-livraison, et avenant formalisant l'accord",
-        "en": "Negotiate acceptance with reservations: a classified defect list, a dated post-delivery fix plan, and an amendment formalizing the agreement"
+        "fr": "Négocier une acceptation avec réserves : liste classée, correction datée, avenant",
+        "en": "Negotiate acceptance with reservations: ranked list, dated fix, amendment"
       },
       {
         "fr": "Livrer en masquant les anomalies connues",
@@ -6015,8 +6015,8 @@
     },
     "options": [
       {
-        "fr": "Ce qui n'est PAS dans les documents : dynamiques des parties prenantes, risques sensibles, engagements informels, historique des décisions — et des introductions en personne",
-        "en": "What is NOT in the documents: stakeholder dynamics, sensitive risks, informal commitments, decision history — plus in-person introductions"
+        "fr": "Ce qui n'est PAS écrit : dynamiques, risques sensibles, engagements informels",
+        "en": "What is NOT written: dynamics, sensitive risks, informal commitments"
       },
       {
         "fr": "La relecture ensemble de tout le plan de management",
@@ -6048,8 +6048,8 @@
     },
     "options": [
       {
-        "fr": "P2 peut primer : en crise de trésorerie, le délai de récupération devient un critère de survie qui peut supplanter la VAN — la recommandation doit expliciter ce compromis",
-        "en": "P2 can prevail: in a cash crisis, payback becomes a survival criterion that may outweigh NPV — the recommendation must make this trade-off explicit"
+        "fr": "P2 : en crise de trésorerie, le payback peut primer sur la VAN, à expliciter",
+        "en": "P2: in a cash crunch, payback can outweigh NPV, to be made explicit"
       },
       {
         "fr": "P1 toujours : la VAN est le critère supérieur",
@@ -6081,8 +6081,8 @@
     },
     "options": [
       {
-        "fr": "Le biais des coûts irrécupérables : la décision ne doit comparer que le coût RESTANT (1 M€) aux bénéfices résiduels — les 2 M€ sont dépensés quelle que soit la décision",
-        "en": "The sunk cost fallacy: the decision must compare only the REMAINING cost ($1M) to residual benefits — the $2M is spent regardless of the decision"
+        "fr": "Le biais des coûts irrécupérables : comparer seulement le coût restant aux bénéfices",
+        "en": "The sunk-cost bias: compare only the remaining cost to benefits"
       },
       {
         "fr": "Rien : terminer ce qu'on commence est une règle saine",
@@ -6114,8 +6114,8 @@
     },
     "options": [
       {
-        "fr": "Une stratégie d'anticipation modulée : implémenter maintenant les exigences déjà certaines, isoler architecturalement les zones incertaines, et suivre activement les décrets",
-        "en": "A modulated anticipation strategy: implement the already-certain requirements now, architecturally isolate the uncertain areas, and actively track the implementing rules"
+        "fr": "Une anticipation modulée : implémenter le certain, isoler l'incertain, suivre les décrets",
+        "en": "Modulated anticipation: implement the certain, isolate the uncertain, track decrees"
       },
       {
         "fr": "Tout adapter immédiatement aux exigences supposées",
@@ -6147,8 +6147,8 @@
     },
     "options": [
       {
-        "fr": "La réalisation des bénéfices exige un plan de transition avec extinction de l'ancien processus, des mesures d'adoption et un propriétaire des bénéfices actif APRÈS la livraison",
-        "en": "Benefits realization requires a transition plan with retirement of the old process, adoption metrics and an active benefits owner AFTER delivery"
+        "fr": "Un plan de transition, des mesures d'adoption et un propriétaire des bénéfices après la livraison",
+        "en": "A transition plan, adoption measures and a benefits owner after delivery"
       },
       {
         "fr": "Les utilisateurs étaient simplement réfractaires",
@@ -6180,8 +6180,8 @@
     },
     "options": [
       {
-        "fr": "Détruire de la valeur en continuant d'investir dans un objectif potentiellement caduc — il faut forcer une décision rapide avec des options chiffrées (pivot, arrêt, poursuite)",
-        "en": "Destroying value by continuing to invest in a possibly obsolete objective — force a rapid decision with costed options (pivot, stop, continue)"
+        "fr": "Investir dans un objectif peut-être caduc : forcer une décision avec options chiffrées",
+        "en": "Investing in a possibly obsolete goal: force a decision with costed options"
       },
       {
         "fr": "Démotiver l'équipe par l'incertitude",
@@ -6213,8 +6213,8 @@
     },
     "options": [
       {
-        "fr": "Une analyse de valeur élargie : scénarios de taxe carbone, exigences clients futures, risque d'actif échoué et image — le surcoût de 12,5 % s'évalue contre ces flux, pas seulement contre le CAPEX",
-        "en": "An extended value analysis: carbon tax scenarios, future customer requirements, stranded asset risk and reputation — the 12.5% premium is weighed against those flows, not just CAPEX"
+        "fr": "Une analyse de valeur élargie : taxe carbone, exigences clients, actif échoué",
+        "en": "A broader value analysis: carbon tax, customer requirements, stranded asset"
       },
       {
         "fr": "Le standard : 1,5 M€ d’économie certaine prime",
@@ -6246,8 +6246,8 @@
     },
     "options": [
       {
-        "fr": "L'inaction laisse l'opposition se structurer (recours, blocages) : engager les riverains et l'élue maintenant — mesures d'atténuation, canal de plaintes, communication de chantier",
-        "en": "Inaction lets opposition organize (appeals, blockades): engage residents and the councillor now — mitigation measures, a complaints channel, construction communication"
+        "fr": "L'inaction laisse l'opposition se structurer : engager riverains et élue maintenant",
+        "en": "Inaction lets opposition build: engage residents and the official now"
       },
       {
         "fr": "Aucun risque : le permis protège juridiquement le projet",
@@ -6279,8 +6279,8 @@
     },
     "options": [
       {
-        "fr": "Corriger et faire remonter le calcul complet à la gouvernance : la décision de poursuivre doit reposer sur des données exactes, même si elle vous est défavorable",
-        "en": "Correct the figures and raise the complete calculation to governance: the continue decision must rest on accurate data, even if unfavorable to you"
+        "fr": "Corriger et remonter le calcul complet à la gouvernance, même défavorable",
+        "en": "Correct it and escalate the full calculation to governance, even if unfavorable"
       },
       {
         "fr": "Ne rien dire : l'approbation est acquise",
@@ -6411,8 +6411,8 @@
     },
     "options": [
       {
-        "fr": "Demander à la partie prenante de soumettre sa demande via le processus de contrôle des changements ou en parler au Product Owner.",
-        "en": "Ask the stakeholder to submit their request through the change control process or discuss it with the Product Owner."
+        "fr": "Lui demander de passer par le contrôle des changements ou le Product Owner",
+        "en": "Ask them to go through change control or the Product Owner"
       },
       {
         "fr": "Demander à l'équipe d'implémenter la demande pour conserver de bonnes relations.",
@@ -6444,8 +6444,8 @@
     },
     "options": [
       {
-        "fr": "Rencontrer le client pour comprendre ses réticences à signer formellement et documenter ses réserves éventuelles.",
-        "en": "Meet with the client to understand their reluctance to sign formally and document any potential reservations."
+        "fr": "Rencontrer le client pour comprendre ses réticences et noter ses réserves",
+        "en": "Meet the client to understand their reluctance and note their reservations"
       },
       {
         "fr": "Considérer le projet comme clos unilatéralement puisque les livrables fonctionnent.",
@@ -6477,8 +6477,8 @@
     },
     "options": [
       {
-        "fr": "Une rétrospective d'équipe dédiée ou une cartographie de flux de valeur (Value Stream Mapping).",
-        "en": "A dedicated team retrospective or a Value Stream Mapping workshop."
+        "fr": "Une rétrospective dédiée ou une cartographie de flux de valeur",
+        "en": "A dedicated retrospective or a value stream map"
       },
       {
         "fr": "Une revue des performances individuelles des membres de l'équipe.",
@@ -6577,8 +6577,8 @@
     },
     "options": [
       {
-        "fr": "Le pouvoir d’expertise et le pouvoir de référence (charisme, respect)",
-        "en": "Expert power and referent power (charisma, respect)"
+        "fr": "Le pouvoir d'expertise et de référence",
+        "en": "Expert and referent power"
       },
       {
         "fr": "Le pouvoir de récompense et le pouvoir de sanction",
@@ -6643,8 +6643,8 @@
     },
     "options": [
       {
-        "fr": "L'audit = assurance qualité (processus) ; le test des livrables = contrôle qualité (produits)",
-        "en": "The audit = quality assurance (process); testing deliverables = quality control (product)"
+        "fr": "L'audit relève de l'assurance qualité ; le test, du contrôle qualité",
+        "en": "Auditing is quality assurance; testing is quality control"
       },
       {
         "fr": "Les deux relèvent du contrôle qualité",
@@ -6676,8 +6676,8 @@
     },
     "options": [
       {
-        "fr": "Interactive : une réunion ou un appel immédiat avec les trois décideurs",
-        "en": "Interactive: an immediate meeting or call with the three decision-makers"
+        "fr": "Interactive : une réunion immédiate avec les trois décideurs",
+        "en": "Interactive: an immediate meeting with the three decision-makers"
       },
       {
         "fr": "Push : un courriel détaillé à chacun",
@@ -6742,8 +6742,8 @@
     },
     "options": [
       {
-        "fr": "La fin du projet est préservée, mais le démarrage au plus tôt de son successeur est retardé",
-        "en": "The project finish is preserved, but its successor’s early start is delayed"
+        "fr": "La fin du projet est préservée, mais son successeur démarre plus tard",
+        "en": "The project end is preserved, but its successor starts later"
       },
       {
         "fr": "La fin du projet glisse de 3 jours",
@@ -6808,8 +6808,8 @@
     },
     "options": [
       {
-        "fr": "Sacrifier les « Could have », protéger intégralement les « Must have »",
-        "en": "Sacrifice the “Could haves”, fully protect the “Must haves”"
+        "fr": "Sacrifier les « Could have », protéger les « Must have »",
+        "en": "Sacrifice the “Could haves”, protect the “Must haves”"
       },
       {
         "fr": "Réduire proportionnellement toutes les catégories",
@@ -6874,8 +6874,8 @@
     },
     "options": [
       {
-        "fr": "Activer le mécanisme convenu dans les accords d'équipe (délégué du PO, canal d'escalade) et traiter la cause de son indisponibilité",
-        "en": "Activate the mechanism agreed in the team’s working agreements (PO delegate, escalation channel) and address the cause of the unavailability"
+        "fr": "Activer le mécanisme convenu (délégué du PO) et traiter la cause de l'indisponibilité",
+        "en": "Trigger the agreed mechanism (PO delegate) and address the unavailability’s cause"
       },
       {
         "fr": "Laisser l'équipe trancher l'ambiguïté elle-même et continuer",
@@ -6907,8 +6907,8 @@
     },
     "options": [
       {
-        "fr": "Expliquer au directeur que les points sont une échelle propre à chaque équipe, et proposer des mesures de résultat comparables (valeur livrée, délai)",
-        "en": "Explain to the director that points are a team-specific scale, and propose comparable outcome measures (value delivered, lead time)"
+        "fr": "Expliquer que les points sont propres à chaque équipe et proposer des mesures comparables",
+        "en": "Explain that points are team-specific and propose comparable measures"
       },
       {
         "fr": "Demander à l'équipe A d'augmenter ses estimations",
@@ -6940,8 +6940,8 @@
     },
     "options": [
       {
-        "fr": "Évaluer l'impact, passer par la maîtrise des changements et faire arbitrer en gouvernance — un lancement non conforme n'est pas une option",
-        "en": "Assess the impact, go through change control and have governance arbitrate — a non-compliant launch is not an option"
+        "fr": "Évaluer l'impact et faire arbitrer en gouvernance : lancer non conforme n'est pas une option",
+        "en": "Assess the impact and have governance arbitrate: a non-compliant launch is not an option"
       },
       {
         "fr": "Lancer à la date prévue et se mettre en conformité juste après",
@@ -7006,8 +7006,8 @@
     },
     "options": [
       {
-        "fr": "La planification à flux tiré (kanban, on-demand) : priorisation continue, limites de WIP, mesure du lead time",
-        "en": "Flow-based (kanban, on-demand) planning: continuous prioritization, WIP limits, lead time measurement"
+        "fr": "Un flux tiré (kanban) : priorisation continue, limites de WIP, lead time",
+        "en": "A pull flow (kanban): continuous prioritization, WIP limits, lead time"
       },
       {
         "fr": "Des sprints de deux semaines avec engagement de contenu",
@@ -7039,8 +7039,8 @@
     },
     "options": [
       {
-        "fr": "Un accord-cadre en régie plafonnée financé par itération, avec revue de valeur à chaque incrément et clause de sortie anticipée",
-        "en": "A capped time & materials master agreement funded per iteration, with a value review at each increment and an early-exit clause"
+        "fr": "Un accord-cadre en régie plafonnée, financé par itération, avec sortie anticipée",
+        "en": "A capped time-and-materials framework, funded per iteration, with early exit"
       },
       {
         "fr": "Un prix forfaitaire ferme avec cahier des charges détaillé",
@@ -7072,8 +7072,8 @@
     },
     "options": [
       {
-        "fr": "(1) = échantillonnage par attributs (binaire) ; (2) = échantillonnage par variables (mesure continue, plus riche pour détecter les dérives)",
-        "en": "(1) = attribute sampling (binary); (2) = variable sampling (continuous measurement, richer for detecting drift)"
+        "fr": "(1) échantillonnage par attributs ; (2) par variables, plus riche pour les dérives",
+        "en": "(1) attribute sampling; (2) variable sampling, richer for detecting drift"
       },
       {
         "fr": "Les deux sont des échantillonnages par attributs",
@@ -7105,8 +7105,8 @@
     },
     "options": [
       {
-        "fr": "Escalader conformément au seuil du plan et documenter la position du sponsor — le seuil de gouvernance n'est pas négociable localement",
-        "en": "Escalate per the plan’s threshold and document the sponsor’s position — a governance threshold is not locally negotiable"
+        "fr": "Escalader selon le seuil du plan et documenter la position du sponsor",
+        "en": "Escalate per the plan’s threshold and document the sponsor’s position"
       },
       {
         "fr": "Suivre le sponsor : il assume le risque",
@@ -7138,8 +7138,8 @@
     },
     "options": [
       {
-        "fr": "Lui confier des défis techniques exigeants avec des objectifs mesurables et un feedback rapide sur ses résultats",
-        "en": "Give her demanding technical challenges with measurable goals and fast feedback on her results"
+        "fr": "Des défis techniques exigeants, des objectifs mesurables et un feedback rapide",
+        "en": "Demanding technical challenges, measurable goals and fast feedback"
       },
       {
         "fr": "Lui accorder une augmentation significative",
@@ -7171,8 +7171,8 @@
     },
     "options": [
       {
-        "fr": "Adopter temporairement un style plus directif (décisions rapides, priorités claires), puis rendre l'autonomie une fois la crise passée",
-        "en": "Temporarily adopt a more directive style (fast decisions, clear priorities), then restore autonomy once the crisis passes"
+        "fr": "Un style plus directif temporairement, puis rendre l'autonomie",
+        "en": "A temporarily more directive style, then give autonomy back"
       },
       {
         "fr": "Maintenir la délégation : l'équipe doit rester autonome",
@@ -7204,8 +7204,8 @@
     },
     "options": [
       {
-        "fr": "Renforcer votre BATNA : qualifier une alternative réelle (autre fournisseur, périmètre replanifié) pour rééquilibrer le rapport de force",
-        "en": "Strengthen your BATNA: qualify a real alternative (another vendor, re-planned scope) to rebalance the power dynamic"
+        "fr": "Renforcer votre BATNA avec une alternative réelle",
+        "en": "Strengthen your BATNA with a real alternative"
       },
       {
         "fr": "Accepter les conditions : la date prime",
@@ -7237,8 +7237,8 @@
     },
     "options": [
       {
-        "fr": "Des indicateurs avancés (leading) : taux d'adoption, volume traité dans le nouveau processus, abandon de l'ancien circuit",
-        "en": "Leading indicators: adoption rate, volume processed through the new process, abandonment of the old workflow"
+        "fr": "Des indicateurs avancés : adoption, volume traité, abandon de l'ancien circuit",
+        "en": "Leading indicators: adoption, volume processed, retirement of the old process"
       },
       {
         "fr": "Des indicateurs retardés (lagging) : économies réalisées cumulées",
@@ -7270,8 +7270,8 @@
     },
     "options": [
       {
-        "fr": "Présenter la non-conformité à la revue avec un plan de correction daté, et laisser la gouvernance décider (passage conditionnel possible)",
-        "en": "Present the non-conformity at the review with a dated corrective plan, and let governance decide (a conditional pass is possible)"
+        "fr": "Présenter la non-conformité avec un plan de correction daté, la gouvernance décide",
+        "en": "Present the non-conformity with a dated fix plan; governance decides"
       },
       {
         "fr": "La corriger discrètement après le passage de phase",
@@ -8128,8 +8128,8 @@
     },
     "options": [
       {
-        "fr": "Les compétences de l'équipe se dispersent, faute de département fonctionnel où revenir",
-        "en": "Team skills scatter, with no functional department to return to"
+        "fr": "Les compétences se dispersent, faute de département fonctionnel d'accueil",
+        "en": "Skills scatter, with no functional department to return to"
       },
       {
         "fr": "Le chef de projet perd toute autorité dès le lancement",
@@ -8161,8 +8161,8 @@
     },
     "options": [
       {
-        "fr": "Recommander P2 en explicitant que le contexte de trésorerie fait du délai de récupération un critère de survie prioritaire",
-        "en": "Recommend P2, explaining that the cash context makes payback a priority survival criterion"
+        "fr": "Recommander P2 en expliquant que le payback prime en crise de trésorerie",
+        "en": "Recommend P2, explaining that payback prevails in a cash crunch"
       },
       {
         "fr": "Recommander P1 : la VAN est toujours le critère supérieur, quel que soit le contexte",
@@ -8227,8 +8227,8 @@
     },
     "options": [
       {
-        "fr": "La signature classique de la matricielle équilibrée : autorité partagée et comparable entre les deux rôles",
-        "en": "The classic signature of a balanced matrix: comparable, shared authority between the two roles"
+        "fr": "Un signe classique de la matricielle équilibrée : une autorité partagée",
+        "en": "A classic sign of the balanced matrix: shared authority"
       },
       {
         "fr": "Une défaillance ponctuelle à corriger en passant en structure par projet",
@@ -8293,8 +8293,8 @@
     },
     "options": [
       {
-        "fr": "Discuter avec le PMO pour proposer une adaptation justifiée du gabarit à l'incertitude du projet, dans le cadre de la conformité exigée",
-        "en": "Discuss with the PMO to propose a justified adaptation of the template to the project’s uncertainty, within the required compliance framework"
+        "fr": "Discuter avec le PMO d'une adaptation justifiée du gabarit, dans le cadre exigé",
+        "en": "Discuss with the PMO a justified adaptation of the template, within the required framework"
       },
       {
         "fr": "Utiliser le gabarit simplifié sans en informer le PMO : c'est une décision de mise en œuvre",
@@ -8326,8 +8326,8 @@
     },
     "options": [
       {
-        "fr": "Refuser : les critères pondérés doivent être fixés avant l'évaluation et rester stables pour préserver l'intégrité de la décision",
-        "en": "Decline: weighted criteria must be set before evaluation and stay stable to preserve the decision’s integrity"
+        "fr": "Refuser : les critères pondérés se fixent avant l'évaluation et restent stables",
+        "en": "Refuse: weighted criteria are set before evaluation and stay stable"
       },
       {
         "fr": "Accepter si la majorité du comité est d'accord",
@@ -8359,8 +8359,8 @@
     },
     "options": [
       {
-        "fr": "Le plan de management des bénéfices n'a pas été correctement établi ou transmis au propriétaire des bénéfices avant la clôture",
-        "en": "The benefits management plan was not properly established or handed off to the benefits owner before closure"
+        "fr": "Le plan de management des bénéfices n'a pas été établi ou transmis avant la clôture",
+        "en": "The benefits management plan was not established or handed over before closure"
       },
       {
         "fr": "Le chef de projet aurait dû rester en poste après la clôture pour mesurer le bénéfice lui-même",
@@ -8664,8 +8664,8 @@
     },
     "options": [
       {
-        "fr": "Les canaux passent de 28 à 105 ; il faut restructurer la communication (sous-équipes, décisions documentées)",
-        "en": "Channels go from 28 to 105; communication must be restructured (sub-teams, documented decisions)"
+        "fr": "De 28 à 105 canaux : restructurer la communication (sous-équipes, décisions écrites)",
+        "en": "From 28 to 105 channels: restructure communication (sub-teams, written decisions)"
       },
       {
         "fr": "Les canaux passent de 28 à 105 ; il suffit de planifier plus de réunions générales",
@@ -8697,8 +8697,8 @@
     },
     "options": [
       {
-        "fr": "La satisfaction ponctuelle sur les livrables ne garantit pas l’adhésion globale et durable : les deux signaux doivent être traités séparément",
-        "en": "Punctual satisfaction with deliverables does not guarantee overall, lasting buy-in: both signals must be addressed separately"
+        "fr": "Une satisfaction ponctuelle ne garantit pas l'adhésion durable : les traiter séparément",
+        "en": "One-off satisfaction does not guarantee lasting buy-in: treat them separately"
       },
       {
         "fr": "Le NPS en baisse est une anomalie à ignorer puisque le CSAT est excellent",
@@ -8730,8 +8730,8 @@
     },
     "options": [
       {
-        "fr": "Le CES révèle une friction structurelle qui prédit un désengagement futur même si la satisfaction ponctuelle est bonne : simplifier le processus d'approbation",
-        "en": "CES reveals structural friction that predicts future disengagement even though punctual satisfaction is good: simplify the approval process"
+        "fr": "Le CES révèle une friction qui prédit un désengagement : simplifier l'approbation",
+        "en": "CES reveals friction that predicts disengagement: simplify the approval"
       },
       {
         "fr": "Un CES élevé est sans conséquence tant que le CSAT reste bon",
@@ -8763,8 +8763,8 @@
     },
     "options": [
       {
-        "fr": "Le niveau d'engagement partagé (résistant) ne suffit pas à choisir la stratégie : le pouvoir, l'influence et le mode d'expression de la résistance doivent aussi être analysés pour adapter l'approche",
-        "en": "The shared engagement level (resistant) is not enough to choose the strategy: power, influence and how the resistance is expressed must also be analyzed to tailor the approach"
+        "fr": "Le niveau d'engagement ne suffit pas : analyser aussi pouvoir, influence et mode de résistance",
+        "en": "Engagement level is not enough: also analyze power, influence and how resistance shows"
       },
       {
         "fr": "Le même plan d'engagement standard convient aux deux, puisqu'elles partagent le même niveau",
@@ -8870,8 +8870,8 @@
     },
     "options": [
       {
-        "fr": "La responsabilité de la gouvernance est portée collectivement par l'équipe, pas par un comité formel",
-        "en": "Governance responsibility is carried collectively by the team, not by a formal committee"
+        "fr": "La responsabilité est portée collectivement par l'équipe, non par un comité",
+        "en": "Responsibility is carried collectively by the team, not by a committee"
       },
       {
         "fr": "Il n'existe aucune forme de gouvernance dans un projet agile",
@@ -8969,8 +8969,8 @@
     },
     "options": [
       {
-        "fr": "L'explicite est documentée et facilement partageable ; la tacite est fondée sur l'expérience et difficile à transférer",
-        "en": "Explicit knowledge is documented and easily shared; tacit knowledge is experience-based and hard to transfer"
+        "fr": "L'explicite est documentée ; la tacite vient de l'expérience, difficile à transférer",
+        "en": "Explicit is documented; tacit comes from experience and is hard to transfer"
       },
       {
         "fr": "Les deux termes désignent la même chose",
@@ -9035,8 +9035,8 @@
     },
     "options": [
       {
-        "fr": "Des indicateurs cibles alignés stratégiquement, des indicateurs avancés donnant des signaux précoces, et des mécanismes de rétroaction",
-        "en": "Strategically aligned target indicators, leading indicators giving early signals, and feedback mechanisms"
+        "fr": "Des indicateurs cibles alignés, des indicateurs avancés et des mécanismes de rétroaction",
+        "en": "Aligned target indicators, leading indicators and feedback mechanisms"
       },
       {
         "fr": "Un PMO directif, un comité de pilotage et un plan de management des risques",
@@ -9068,8 +9068,8 @@
     },
     "options": [
       {
-        "fr": "Organiser activement le transfert (mentorat, storytelling, documentation) pour convertir cette connaissance tacite en connaissance explicite avant son départ",
-        "en": "Actively organize the transfer (mentoring, storytelling, documentation) to convert this tacit knowledge into explicit knowledge before she leaves"
+        "fr": "Organiser le transfert (mentorat, récits, documentation) avant son départ",
+        "en": "Organize the transfer (mentoring, stories, documentation) before she leaves"
       },
       {
         "fr": "Ne rien faire : la connaissance tacite n'est de toute façon pas transférable",
@@ -9101,8 +9101,8 @@
     },
     "options": [
       {
-        "fr": "Faire (internaliser) : exploite l'expertise disponible, souvent moins coûteux pour une innovation significative, et renforce le contrôle sur un livrable stratégique",
-        "en": "Make (insource): leverages available expertise, often cheaper for significant innovation, and strengthens control over a strategic deliverable"
+        "fr": "Faire : exploiter l'expertise disponible et garder le contrôle du livrable",
+        "en": "Make: leverage the available expertise and keep control of the deliverable"
       },
       {
         "fr": "Acheter (externaliser) : transfère systématiquement le risque, donc toujours préférable",
@@ -9340,8 +9340,8 @@
     },
     "options": [
       {
-        "fr": "Le responsable, l'estimation de durée et de coût, les exigences qualité et une description détaillée du travail",
-        "en": "The owner, duration and cost estimates, quality requirements, and a detailed work description"
+        "fr": "Responsable, durée, coût, qualité et description détaillée du lot",
+        "en": "Owner, duration, cost, quality and a detailed description of the package"
       },
       {
         "fr": "Uniquement le nom du livrable, sans autre détail",
@@ -9439,8 +9439,8 @@
     },
     "options": [
       {
-        "fr": "Mesurer la performance et l'intégration coût-échéancier à un niveau de gestion intermédiaire",
-        "en": "Measuring cost-schedule performance and integration at an intermediate management level"
+        "fr": "Mesurer la performance coût-échéancier à un niveau intermédiaire",
+        "en": "Measure cost-schedule performance at an intermediate level"
       },
       {
         "fr": "Remplacer entièrement le dictionnaire de la WBS",
@@ -9472,8 +9472,8 @@
     },
     "options": [
       {
-        "fr": "Une hiérarchie qui relie les livrables à la valeur attendue, permettant une priorisation basée sur la valeur",
-        "en": "A hierarchy linking deliverables to expected value, enabling value-based prioritization"
+        "fr": "Une hiérarchie reliant livrables et valeur attendue, pour prioriser",
+        "en": "A hierarchy linking deliverables to expected value, for prioritization"
       },
       {
         "fr": "Un synonyme strict de la WBS, sans différence de fond",
@@ -9575,8 +9575,8 @@
     },
     "options": [
       {
-        "fr": "Le PMO surveille la conformité au niveau organisationnel, et l'équipe projet reste responsable de la conformité de ses propres activités",
-        "en": "The PMO monitors compliance at the organizational level, and the project team remains responsible for compliance in its own activities"
+        "fr": "Le PMO surveille au niveau organisationnel, l'équipe reste responsable",
+        "en": "The PMO oversees at the organizational level, the team remains accountable"
       },
       {
         "fr": "Uniquement le PMO, l'équipe projet n'a pas à s'en soucier",
@@ -9674,8 +9674,8 @@
     },
     "options": [
       {
-        "fr": "À différentes étapes du projet, de manière continue, et avant la fin du projet",
-        "en": "At different stages of the project, continuously, and before the project ends"
+        "fr": "À plusieurs étapes, en continu, et avant la fin du projet",
+        "en": "At several stages, continuously, and before project end"
       },
       {
         "fr": "Uniquement à la toute fin du projet, lors de la clôture",
@@ -9773,8 +9773,8 @@
     },
     "options": [
       {
-        "fr": "Non : les achats et travaux réalisés par des fournisseurs font explicitement partie du périmètre de responsabilité de conformité de l'équipe projet",
-        "en": "No: procurement and vendor-performed work explicitly fall within the project team’s compliance responsibility"
+        "fr": "Non : les travaux des fournisseurs relèvent de la conformité de l'équipe",
+        "en": "No: suppliers’ work falls within the team’s compliance responsibility"
       },
       {
         "fr": "Oui : la responsabilité de conformité d'un tiers relève uniquement du fournisseur lui-même",
@@ -9806,8 +9806,8 @@
     },
     "options": [
       {
-        "fr": "Résoudre le problème de conformité avant la clôture, quitte à décaler la date de fin, plutôt que de transférer le problème en aval",
-        "en": "Resolve the compliance issue before closure, even if it pushes the end date, rather than transferring the problem downstream"
+        "fr": "Résoudre le problème avant la clôture, quitte à décaler la fin",
+        "en": "Resolve the issue before closure, even if the end date slips"
       },
       {
         "fr": "Clore le projet à la date prévue et transférer la correction aux opérations après transition",
@@ -9979,8 +9979,8 @@
     },
     "options": [
       {
-        "fr": "Le Centre d'Excellence Agile",
-        "en": "The Agile Center of Excellence"
+        "fr": "Le Centre d'Excellence Agile (CoE)",
+        "en": "The Agile Center of Excellence (CoE)"
       },
       {
         "fr": "Le PMO directif",
@@ -10144,8 +10144,8 @@
     },
     "options": [
       {
-        "fr": "Faire appel à une expertise externe ou former l'équipe sur cette technologie : la situation est COMPLIQUÉE, pas complexe",
-        "en": "Bring in outside expertise or train the team on this technology: the situation is COMPLICATED, not complex"
+        "fr": "Une expertise externe ou une formation : la situation est COMPLIQUÉE",
+        "en": "External expertise or training: the situation is COMPLICATED"
       },
       {
         "fr": "Basculer immédiatement vers des itérations courtes façon approche adaptative",
@@ -10210,8 +10210,8 @@
     },
     "options": [
       {
-        "fr": "Le respect des contraintes (processus) n'a pas empêché un échec du résultat : aucune valeur durable n'a été créée, ce qui rend la réussite du processus sans objet",
-        "en": "Meeting the constraints (process) did not prevent an outcome failure: no lasting value was created, rendering the process success moot"
+        "fr": "Respecter les contraintes n'a pas évité l'échec : aucune valeur durable n'a été créée",
+        "en": "Meeting constraints did not avoid failure: no lasting value was created"
       },
       {
         "fr": "Le respect du budget garantit automatiquement la réussite du résultat",
@@ -10243,8 +10243,8 @@
     },
     "options": [
       {
-        "fr": "La partie prenante a raison : les écarts dans la tolérance doivent être résolus au niveau de l'équipe, l'escalade est réservée au franchissement du seuil",
-        "en": "The stakeholder is right: variances within tolerance should be resolved at the team level, escalation is reserved for crossing the threshold"
+        "fr": "La partie prenante a raison : l'escalade se limite au franchissement du seuil",
+        "en": "The stakeholder is right: escalation is limited to threshold breaches"
       },
       {
         "fr": "Le chef de projet a raison : plus de transparence est toujours préférable, quel que soit le volume d'escalades",
@@ -10383,8 +10383,8 @@
     },
     "options": [
       {
-        "fr": "Un risque est orienté vers l'avenir et peut être positif ou négatif ; un point à traiter est présent et toujours négatif",
-        "en": "A risk is future-oriented and can be positive or negative; an issue is present and always negative"
+        "fr": "Un risque est futur et peut être positif ; un point à traiter est présent et négatif",
+        "en": "A risk is future and may be positive; an issue is present and negative"
       },
       {
         "fr": "Les deux termes sont strictement synonymes",
@@ -10416,8 +10416,8 @@
     },
     "options": [
       {
-        "fr": "La récompense est un élément tangible pour un résultat précis ; la reconnaissance est immatérielle et valorise le comportement",
-        "en": "A reward is a tangible item for a specific outcome; recognition is intangible and values the behavior"
+        "fr": "La récompense est tangible pour un résultat ; la reconnaissance valorise le comportement",
+        "en": "A reward is tangible for a result; recognition values the behavior"
       },
       {
         "fr": "Les deux termes désignent la même chose",
@@ -10482,8 +10482,8 @@
     },
     "options": [
       {
-        "fr": "Faciliter une session de collaboration légère entre les deux personnes, sans intervention formelle disproportionnée",
-        "en": "Facilitate a light collaboration session between the two people, without disproportionate formal intervention"
+        "fr": "Une session de collaboration légère entre les deux personnes",
+        "en": "A light collaboration session between the two people"
       },
       {
         "fr": "Escalader immédiatement au sponsor pour trancher",
@@ -10614,8 +10614,8 @@
     },
     "options": [
       {
-        "fr": "L'AMDEC / FMEA (analyse des modes de défaillance et de leurs effets)",
-        "en": "FMEA (Failure Mode and Effects Analysis)"
+        "fr": "L'AMDEC (FMEA)",
+        "en": "FMEA"
       },
       {
         "fr": "La simulation de Monte-Carlo",
@@ -10647,8 +10647,8 @@
     },
     "options": [
       {
-        "fr": "Reconnaître que le niveau d'escalade dépasse la facilitation informelle habituelle et engager une intervention formelle adaptée à ce niveau",
-        "en": "Recognize that the escalation level exceeds the team’s usual informal facilitation and engage a formal intervention fit for that level"
+        "fr": "Reconnaître que le niveau d'escalade exige une intervention formelle",
+        "en": "Recognize that the escalation level calls for a formal intervention"
       },
       {
         "fr": "Continuer avec la même facilitation informelle qui avait fonctionné pour les désaccords précédents",
@@ -10820,8 +10820,8 @@
     },
     "options": [
       {
-        "fr": "Un support renforcé post-implémentation, immédiatement après la mise en service",
-        "en": "Intensified post-implementation support, immediately after go-live"
+        "fr": "Un support renforcé juste après la mise en service",
+        "en": "Reinforced support right after go-live"
       },
       {
         "fr": "Un type de contrat à coûts remboursables",
@@ -10886,8 +10886,8 @@
     },
     "options": [
       {
-        "fr": "C'est prématuré : il reste à consolider l'élan et à ancrer durablement le changement dans la culture organisationnelle (étapes 7 et 8)",
-        "en": "It is premature: momentum still needs consolidating and the change durably anchoring in the organizational culture (steps 7 and 8)"
+        "fr": "Prématuré : il faut consolider l'élan et ancrer le changement (étapes 7 et 8)",
+        "en": "Premature: consolidate momentum and anchor the change (steps 7 and 8)"
       },
       {
         "fr": "C'est correct : une victoire à court terme marque la fin du processus de changement",
@@ -10919,8 +10919,8 @@
     },
     "options": [
       {
-        "fr": "Le responsable des bénéfices (benefits owner), désigné dans le plan de gestion des bénéfices, qui survit à la clôture du projet",
-        "en": "The benefits owner, designated in the benefits management plan, who outlives the project closure"
+        "fr": "Le responsable des bénéfices, désigné dans le plan de gestion des bénéfices",
+        "en": "The benefits owner named in the benefits management plan"
       },
       {
         "fr": "Le chef de projet, qui reste en poste indéfiniment après la clôture",
@@ -10985,8 +10985,8 @@
     },
     "options": [
       {
-        "fr": "Les deux premières étapes (urgence, coalition) ont été sautées : sans adhésion préalable, l'action rencontre une résistance qui aurait pu être anticipée et atténuée",
-        "en": "The first two steps (urgency, coalition) were skipped: without prior buy-in, the action meets resistance that could have been anticipated and mitigated"
+        "fr": "Les étapes 1 et 2 (urgence, coalition) ont été sautées : l'adhésion manque",
+        "en": "Steps 1 and 2 (urgency, coalition) were skipped: buy-in is missing"
       },
       {
         "fr": "La vision était mal formulée, c'est la seule cause possible de résistance selon le modèle",
@@ -11289,8 +11289,8 @@
     },
     "options": [
       {
-        "fr": "Divulguer immédiatement ce conflit d’intérêts avant toute décision d’attribution",
-        "en": "Immediately disclose this conflict of interest before any award decision"
+        "fr": "Divulguer immédiatement ce conflit d'intérêts avant toute attribution",
+        "en": "Disclose this conflict of interest immediately, before any award"
       },
       {
         "fr": "Rester discret puisqu’on se sait capable de rester impartial",
@@ -11420,8 +11420,8 @@
     },
     "options": [
       {
-        "fr": "Éliminer les options qui mentent, cachent, contournent ou favorisent ; garder celle qui protège, respecte, est transparente et agit avec intégrité",
-        "en": "Eliminate options that lie, hide, bypass, or favor; keep the one that protects, respects, is transparent, and acts with integrity"
+        "fr": "Éliminer ce qui ment, cache ou favorise ; garder ce qui protège et est transparent",
+        "en": "Eliminate what lies, hides or favors; keep what protects and is transparent"
       },
       {
         "fr": "Choisir toujours l’option la plus rapide à mettre en œuvre",
@@ -11452,8 +11452,8 @@
     },
     "options": [
       {
-        "fr": "Ces chiffres datent de l’ECO 2021 et ne sont plus valides depuis la mise à jour de juillet 2026",
-        "en": "These figures are from the 2021 ECO and are no longer valid since the July 2026 update"
+        "fr": "Ces chiffres datent de l'ECO 2021 et ne sont plus valides",
+        "en": "These figures date from ECO 2021 and are no longer valid"
       },
       {
         "fr": "Aucun risque, les deux versions de l’ECO sont interchangeables",
@@ -11530,8 +11530,8 @@
         "en": "Break the next phase down into work packages"
       },
       {
-        "fr": "Décider, au vu des résultats, si le projet continue, est modifié ou est arrêté",
-        "en": "Decide, based on results, whether the project continues, is modified, or is stopped"
+        "fr": "Décider si le projet continue, est modifié ou arrêté",
+        "en": "Decide whether the project continues, is modified or stopped"
       }
     ],
     "correct": 3,
@@ -11559,8 +11559,8 @@
         "en": "As a lesson learned, because it will inform future projects"
       },
       {
-        "fr": "Comme un facteur environnemental de l'entreprise, car elle provient de l'extérieur de l'organisation",
-        "en": "As an enterprise environmental factor, because it originates outside the organization"
+        "fr": "Un facteur environnemental de l'entreprise, car externe à l'organisation",
+        "en": "An enterprise environmental factor, being external to the organization"
       },
       {
         "fr": "Comme une base de connaissances de l'organisation",
@@ -11761,8 +11761,8 @@
         "en": "The PMIS"
       },
       {
-        "fr": "Le jugement d'expert (experts externes ou consultants)",
-        "en": "Expert judgment (external experts or consultants)"
+        "fr": "Le jugement d'expert (consultants externes)",
+        "en": "Expert judgment (external consultants)"
       }
     ],
     "correct": 3,
@@ -11856,8 +11856,8 @@
         "en": "Trend analysis"
       },
       {
-        "fr": "L'analyse FFOM (SWOT : forces, faiblesses, opportunités, menaces)",
-        "en": "SWOT analysis (strengths, weaknesses, opportunities, threats)"
+        "fr": "L'analyse FFOM (SWOT)",
+        "en": "SWOT analysis"
       },
       {
         "fr": "L'analyse multicritère",
@@ -11992,8 +11992,8 @@
         "en": "Eliminate A, because it needs the most resources"
       },
       {
-        "fr": "Réaliser une analyse multicritère combinant valeur, ressources et délai de récupération",
-        "en": "Run a multicriteria analysis combining value, resources and payback period"
+        "fr": "Une analyse multicritère combinant valeur, ressources et payback",
+        "en": "A multicriteria analysis combining value, resources and payback"
       }
     ],
     "correct": 3,
@@ -12083,8 +12083,8 @@
         "en": "Accept the features to maximize future value"
       },
       {
-        "fr": "Évaluer l'impact des demandes sur les objectifs du projet et faciliter une décision éclairée avec les parties prenantes concernées",
-        "en": "Assess the requests’ impact on project objectives and facilitate an informed decision with the relevant stakeholders"
+        "fr": "Évaluer l'impact sur les objectifs et faciliter une décision éclairée",
+        "en": "Assess the impact on objectives and facilitate an informed decision"
       },
       {
         "fr": "Refuser immédiatement les demandes pour protéger la date réglementaire",
@@ -12157,8 +12157,8 @@
         "en": "Postpone until resources free up, without analysis"
       },
       {
-        "fr": "Évaluer l'impact sur le portefeuille et analyser les compromis entre valeur créée et capacité disponible",
-        "en": "Assess the portfolio impact and analyze trade-offs between value created and available capacity"
+        "fr": "Évaluer l'impact portefeuille et les compromis valeur/capacité",
+        "en": "Assess portfolio impact and the value/capacity trade-offs"
       }
     ],
     "correct": 3,

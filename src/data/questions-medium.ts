@@ -13,8 +13,8 @@ export const MEDIUM_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: 'Instaurer des techniques de facilitation (tour de table, temps de parole) pour équilibrer les contributions',
-        en: 'Introduce facilitation techniques (round-robin, timeboxed speaking) to balance contributions',
+        fr: "Instaurer une facilitation équilibrant les prises de parole",
+        en: "Introduce facilitation that balances speaking time",
       },
       { fr: 'Demander au senior de ne plus parler en réunion', en: 'Ask the senior member to stop talking in meetings' },
       { fr: 'Organiser des réunions séparées pour les juniors', en: 'Hold separate meetings for junior members' },
@@ -36,8 +36,8 @@ export const MEDIUM_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: 'Réunir les deux parties prenantes pour aligner les priorités sur la valeur et les objectifs du projet',
-        en: 'Bring both stakeholders together to align priorities on value and project objectives',
+        fr: "Les réunir pour aligner les priorités sur la valeur et les objectifs",
+        en: "Bring them together to align priorities on value and objectives",
       },
       { fr: "Laisser l'équipe choisir ce qui lui semble prioritaire", en: 'Let the team pick what seems most important' },
       { fr: 'Suivre la priorité de la partie prenante la plus haut placée', en: 'Follow the priority of the most senior stakeholder' },
@@ -59,8 +59,8 @@ export const MEDIUM_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: 'Communiquer de façon transparente sur ce qui est connu et relayer les préoccupations à la direction',
-        en: 'Communicate transparently about what is known and relay concerns to leadership',
+        fr: "Communiquer avec transparence, relayer les craintes",
+        en: "Communicate transparently, relay concerns",
       },
       { fr: 'Promettre que personne ne perdra son poste', en: 'Promise that nobody will lose their job' },
       { fr: 'Ignorer le sujet : ce n’est pas du ressort du projet', en: 'Ignore the topic: it is outside the project’s scope' },
@@ -82,8 +82,8 @@ export const MEDIUM_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: 'Contacter directement le fournisseur par un autre canal pour comprendre la situation',
-        en: 'Reach out to the vendor directly through another channel to understand the situation',
+        fr: "Le contacter par un autre canal pour comprendre la situation",
+        en: "Contact them through another channel to understand the situation",
       },
       { fr: 'Envoyer une mise en demeure contractuelle', en: 'Send a formal contractual notice' },
       { fr: 'Chercher immédiatement un fournisseur de remplacement', en: 'Immediately look for a replacement vendor' },
@@ -105,8 +105,8 @@ export const MEDIUM_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: "Établir ensemble des normes de communication explicites et sensibiliser l'équipe aux différences culturelles",
-        en: 'Co-create explicit communication norms and build the team’s cultural awareness',
+        fr: "Convenir de normes de communication explicites",
+        en: "Agree on explicit communication norms",
       },
       { fr: 'Imposer la culture de travail du pays du siège', en: 'Impose the head office country’s work culture' },
       { fr: 'Limiter la communication aux courriels formels', en: 'Restrict communication to formal emails' },
@@ -128,8 +128,8 @@ export const MEDIUM_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: 'Les rencontrer en privé, ensemble, pour traiter le différend en face à face',
-        en: 'Meet them privately, together, to address the disagreement face to face',
+        fr: "Les rencontrer ensemble en privé, face à face",
+        en: "Meet them together in private, face to face",
       },
       { fr: 'Répondre au fil de courriels pour trancher', en: 'Reply to the email thread to settle it' },
       { fr: "Interdire l'usage du courriel dans l'équipe", en: 'Ban email use within the team' },
@@ -151,8 +151,8 @@ export const MEDIUM_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: 'Échanger avec le Scrum Master pour comprendre et convenir de qui lève le blocage',
-        en: 'Talk with the Scrum Master to understand and agree on who removes the blocker',
+        fr: "En parler au Scrum Master pour lever le blocage",
+        en: "Talk with the Scrum Master to clear the blocker",
       },
       { fr: 'Lever le blocage vous-même sans en parler', en: 'Remove the blocker yourself without a word' },
       { fr: 'Signaler le Scrum Master à sa hiérarchie', en: 'Report the Scrum Master to their manager' },
@@ -174,8 +174,8 @@ export const MEDIUM_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: 'Rencontrer la partie prenante pour rappeler les canaux convenus et comprendre ses besoins non satisfaits',
-        en: 'Meet the stakeholder to restate the agreed channels and understand their unmet needs',
+        fr: "Le rencontrer pour rappeler les canaux et comprendre",
+        en: "Meet them to restate the channels and understand",
       },
       { fr: "Demander à l'équipe d'ignorer ses directives", en: 'Tell the team to ignore their instructions' },
       { fr: 'Escalader immédiatement au sponsor', en: 'Escalate immediately to the sponsor' },
@@ -197,8 +197,8 @@ export const MEDIUM_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: "Animer une rétrospective sans blâme centrée sur les apprentissages et les actions d'amélioration",
-        en: 'Run a blameless retrospective focused on learnings and improvement actions',
+        fr: "Animer une rétrospective sans blâme centrée sur les apprentissages",
+        en: "Run a blameless retrospective focused on learning",
       },
       { fr: 'Identifier publiquement les responsables de l’échec', en: 'Publicly identify who caused the failure' },
       { fr: "Éviter d'en parler pour ne pas raviver la déception", en: 'Avoid the topic so as not to reopen the wound' },
@@ -220,8 +220,8 @@ export const MEDIUM_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: "Préparer la négociation : besoins précis, créneaux, bénéfices mutuels et alternatives (BATNA)",
-        en: 'Prepare the negotiation: precise needs, time slots, mutual benefits and alternatives (BATNA)',
+        fr: "Préparer besoins, bénéfices mutuels et alternatives",
+        en: "Prepare needs, mutual benefits and alternatives",
       },
       { fr: "Faire imposer l'affectation par le sponsor", en: 'Have the sponsor force the assignment' },
       { fr: "Réserver l'expert à 100 % « au cas où »", en: 'Book the expert 100% “just in case”' },
@@ -243,8 +243,8 @@ export const MEDIUM_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: 'Vérifier les faits puis traiter le sujet conformément au code de déontologie et aux règles internes',
-        en: 'Verify the facts, then handle it according to the code of ethics and internal policies',
+        fr: "Vérifier les faits puis suivre le code de déontologie",
+        en: "Verify the facts, then follow the code of ethics",
       },
       { fr: "Ignorer : cela n'affecte pas les livrables", en: 'Ignore it: deliverables are not affected' },
       { fr: 'Confronter publiquement le collègue en réunion', en: 'Confront the colleague publicly in a meeting' },
@@ -266,8 +266,8 @@ export const MEDIUM_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: "Impliquer toute l'équipe dans les décisions techniques, quel que soit le statut contractuel",
-        en: 'Involve the whole team in technical decisions regardless of contractual status',
+        fr: "Impliquer toute l'équipe, quel que soit le statut",
+        en: "Involve the whole team, whatever the status",
       },
       { fr: 'Réserver les décisions aux salariés internes', en: 'Reserve decisions for internal employees' },
       { fr: 'Créer deux équipes distinctes', en: 'Create two separate teams' },
@@ -291,8 +291,8 @@ export const MEDIUM_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: "Évaluer l'impact et passer par la maîtrise des changements pour mettre à jour les plans",
-        en: 'Assess the impact and go through change control to update the plans',
+        fr: "Évaluer l'impact puis passer par la maîtrise des changements",
+        en: "Assess the impact, then go through change control",
       },
       { fr: "L'ajouter discrètement au planning sans le documenter", en: 'Quietly add it to the schedule without documenting' },
       { fr: "La retirer du périmètre pour éviter le retard", en: 'Drop it from scope to avoid delay' },
@@ -394,8 +394,8 @@ export const MEDIUM_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: 'Mettre en œuvre le plan de repli (fallback) ou définir une solution de contournement, puis mettre à jour le registre',
-        en: 'Implement the fallback plan or define a workaround, then update the risk register',
+        fr: "Appliquer le repli ou un contournement, puis mettre à jour",
+        en: "Apply the fallback or a workaround, then update",
       },
       { fr: 'Attendre de voir si la situation se résorbe', en: 'Wait and see if the situation resolves itself' },
       { fr: 'Clôturer le risque puisqu’il est advenu', en: 'Close the risk since it has occurred' },
@@ -417,8 +417,8 @@ export const MEDIUM_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: "Estimer la complexité relative, plus stable et rapide que des heures précises",
-        en: 'Estimate relative complexity, more stable and faster than precise hours',
+        fr: "Estimer la complexité relative, plus stable",
+        en: "Estimate relative complexity, which is more stable",
       },
       { fr: 'Faciliter la facturation au client', en: 'Make customer billing easier' },
       { fr: 'Comparer la productivité entre équipes', en: 'Compare productivity across teams' },
@@ -440,8 +440,8 @@ export const MEDIUM_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: 'Respecter la limite de WIP : arrêter de commencer, aider à terminer les tests',
-        en: 'Respect the WIP limit: stop starting, help finish the testing work',
+        fr: "Respecter le WIP : finir avant de commencer",
+        en: "Respect WIP: finish before starting",
       },
       { fr: 'Augmenter la limite de WIP de la colonne', en: 'Raise the column’s WIP limit' },
       { fr: 'Créer une colonne « En attente de test »', en: 'Add a “Waiting for test” column' },
@@ -463,8 +463,8 @@ export const MEDIUM_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: '4 jours : elle peut glisser de 4 jours sans retarder la fin du projet',
-        en: '4 days: it can slip 4 days without delaying the project finish',
+        fr: "4 jours : elle peut glisser de 4 jours sans retard",
+        en: "4 days: it can slip 4 days without delay",
       },
       { fr: '4 jours : elle est sur le chemin critique', en: '4 days: it is on the critical path' },
       { fr: '24 jours : la somme des deux dates', en: '24 days: the sum of both dates' },
@@ -526,8 +526,8 @@ export const MEDIUM_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: "L'inviter aux revues d'itération pour voir des démonstrations de l'incrément",
-        en: 'Invite them to iteration reviews to see demonstrations of the increment',
+        fr: "L'inviter aux revues pour des démonstrations",
+        en: "Invite them to reviews for demonstrations",
       },
       { fr: 'Envoyer des rapports plus détaillés', en: 'Send more detailed reports' },
       { fr: "Lui donner accès au code source", en: 'Give them access to the source code' },
@@ -549,8 +549,8 @@ export const MEDIUM_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: 'Animer des ateliers avec les deux départements pour arbitrer selon les objectifs du projet',
-        en: 'Facilitate workshops with both departments to arbitrate against project objectives',
+        fr: "Animer des ateliers avec les deux départements pour arbitrer",
+        en: "Facilitate workshops with both departments to arbitrate",
       },
       { fr: 'Inclure les deux exigences pour satisfaire tout le monde', en: 'Include both requirements to satisfy everyone' },
       { fr: 'Choisir l’exigence la moins coûteuse', en: 'Pick the cheaper requirement' },
@@ -572,8 +572,8 @@ export const MEDIUM_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: 'Comprendre pourquoi le processus n’est pas suivi et l’adapter ou renforcer son application',
-        en: 'Understand why the process is not followed, then adapt it or reinforce its application',
+        fr: "Comprendre pourquoi, puis adapter le processus",
+        en: "Understand why, then adapt the process",
       },
       { fr: 'Ignorer : seuls les livrables comptent', en: 'Ignore it: only deliverables matter' },
       { fr: 'Sanctionner les développeurs concernés', en: 'Sanction the developers involved' },
@@ -597,8 +597,8 @@ export const MEDIUM_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: "Expliquer les risques (absence d'autorité et de financement formels) et obtenir au minimum une autorisation écrite",
-        en: 'Explain the risks (no formal authority or funding) and obtain at least a written authorization',
+        fr: "Expliquer les risques, exiger une autorisation écrite",
+        en: "Explain the risks, require written authorization",
       },
       { fr: 'Refuser catégoriquement toute activité', en: 'Categorically refuse any activity' },
       { fr: 'Démarrer sans rien dire', en: 'Start without saying anything' },
@@ -620,8 +620,8 @@ export const MEDIUM_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: "Travailler avec les managers sur un plan de conduite du changement : communication, requalification, bénéfices individuels",
-        en: 'Work with managers on a change management plan: communication, reskilling, individual benefits',
+        fr: "Bâtir avec les managers un plan de conduite du changement",
+        en: "Build a change-management plan with the managers",
       },
       { fr: 'Accélérer le déploiement avant que la résistance grandisse', en: 'Speed up rollout before resistance grows' },
       { fr: "Minimiser publiquement l'impact du projet", en: 'Publicly downplay the project’s impact' },
@@ -643,8 +643,8 @@ export const MEDIUM_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: "Analyser l'impact sur la valeur du projet et présenter des options au sponsor (re-périmétrage, pivot, poursuite)",
-        en: 'Analyze the impact on project value and present options to the sponsor (re-scoping, pivot, continue)',
+        fr: "Analyser l'impact sur la valeur et proposer des options au sponsor",
+        en: "Analyze the impact on value and present options to the sponsor",
       },
       { fr: 'Continuer : le périmètre est contractualisé', en: 'Continue: the scope is contractual' },
       { fr: "Copier immédiatement le produit concurrent", en: 'Immediately copy the competitor’s product' },
@@ -666,8 +666,8 @@ export const MEDIUM_QUESTIONS: Question[] = [
     },
     options: [
       {
-        fr: "Évaluer les exigences du pays B, intégrer la certification au plan via la maîtrise des changements",
-        en: 'Assess country B’s requirements and add the certification to the plan through change control',
+        fr: "Évaluer les exigences du pays B, puis changer les plans",
+        en: "Assess country B’s requirements, then change the plans",
       },
       { fr: 'Déployer d’abord, certifier ensuite', en: 'Roll out first, certify later' },
       { fr: 'Annuler le déploiement au pays B', en: 'Cancel the country B rollout' },

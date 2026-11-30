@@ -12,8 +12,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: "Co-construire un plan de développement : identifier d'autres mentors pertinents, du shadowing et des missions apprenantes, avec des points réguliers avec vous",
-        en: 'Co-create a development plan: identify other relevant mentors, shadowing and stretch assignments, with regular check-ins with you',
+        fr: "Co-construire un plan avec d'autres mentors",
+        en: "Co-build a plan with other mentors",
       },
       { fr: 'Accepter et réduire le temps consacré aux deux autres', en: 'Accept and cut time from the other two mentees' },
       { fr: "Refuser en expliquant votre manque de temps", en: 'Decline, explaining your lack of time' },
@@ -35,8 +35,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: "Recadrer la démarche autour de SA valorisation : transmission par binômage et ateliers où elle est reconnue comme référente, en expliquant le risque d'équipe",
-        en: 'Reframe the effort around HER value: knowledge transfer through pairing and workshops where she is recognized as the authority, while explaining the team risk',
+        fr: "La valoriser : binômage et ateliers où elle est référente",
+        en: "Value her: pairing and workshops where she is the reference",
       },
       { fr: 'Exiger la documentation comme condition de maintien', en: 'Demand documentation as a condition to stay' },
       { fr: "Faire documenter son domaine par quelqu'un d'autre", en: 'Have someone else document her domain' },
@@ -58,8 +58,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: "L'écoute active et le questionnement : reformuler, explorer les contradictions et faire émerger le besoin réel derrière les demandes",
-        en: 'Active listening and questioning: paraphrase, probe the contradictions and surface the real need behind the requests',
+        fr: "L'écoute active : reformuler et explorer les contradictions",
+        en: "Active listening: restate and explore the contradictions",
       },
       { fr: 'Documenter les exigences telles quelles et faire signer', en: 'Document the requirements as-is and get sign-off' },
       { fr: 'Proposer directement une solution simple', en: 'Directly propose a simple solution' },
@@ -81,8 +81,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: "Plaider pour la reconnaissance des trois contributeurs, en expliquant l'effet destructeur d'une reconnaissance sélective inexacte",
-        en: 'Advocate recognition for all three contributors, explaining the destructive effect of inaccurately selective recognition',
+        fr: "Plaider pour reconnaître les trois contributeurs",
+        en: "Advocate for recognizing all three contributors",
       },
       { fr: "Accepter : un représentant suffit", en: 'Accept: one representative is enough' },
       { fr: 'Laisser le lead décider s’il partage le mérite', en: 'Let the lead decide whether to share the credit' },
@@ -104,8 +104,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: "Refuser d'en faire une habitude : traiter la cause systémique (charge vs capacité) et réserver l'effort exceptionnel aux vraies exceptions",
-        en: 'Refuse to normalize it: address the systemic cause (load vs capacity) and reserve exceptional effort for true exceptions',
+        fr: "Ne pas en faire une habitude et traiter la charge de fond",
+        en: "Do not make it a habit and address the underlying workload",
       },
       { fr: "Accepter avec gratitude : l'initiative vient d'eux", en: 'Accept gratefully: the initiative is theirs' },
       { fr: 'Accepter et prévoir une compensation financière', en: 'Accept and plan financial compensation' },
@@ -127,8 +127,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: "Écouter d'abord : entretiens individuels, comprendre l'histoire et les irritants, victoires rapides sur LEURS problèmes avant tout changement majeur",
-        en: 'Listen first: one-on-ones, understand the history and pain points, quick wins on THEIR problems before any major change',
+        fr: "Écouter d'abord : entretiens, irritants, victoires rapides",
+        en: "Listen first: interviews, pain points, quick wins",
       },
       { fr: 'Marquer votre autorité par des changements immédiats', en: 'Assert authority through immediate changes' },
       { fr: "Rassurer en promettant de ne rien changer", en: 'Reassure by promising to change nothing' },
@@ -150,8 +150,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: "Appliquer honnêtement l'obligation tout en portant au PMO un retour argumenté (coût, effets pervers) et en proposant une alternative répondant à son besoin réel",
-        en: 'Honestly comply with the mandate while giving the PMO an evidence-based case (cost, perverse effects) and proposing an alternative that meets its real need',
+        fr: "Appliquer l'obligation, tout en remontant un retour argumenté au PMO",
+        en: "Comply, while giving the PMO reasoned feedback",
       },
       { fr: "Laisser l'équipe saisir des données approximatives", en: 'Let the team enter approximate data' },
       { fr: "Remplir l'outil vous-même à leur place", en: 'Fill in the tool yourself on their behalf' },
@@ -173,8 +173,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: "Un feedback individuel structuré sur les comportements observés et leurs effets, avec un accord explicite sur le processus de décision d'architecture",
-        en: 'Structured one-on-one feedback on the observed behaviors and their effects, with an explicit agreement on the architecture decision process',
+        fr: "Un feedback individuel structuré et un accord sur la décision",
+        en: "Structured individual feedback and an agreement on decision-making",
       },
       { fr: 'Faire valider tous ses courriels par vous', en: 'Have all his emails approved by you' },
       { fr: "Encourager l'équipe à répondre aux courriels", en: 'Encourage the team to push back on the emails' },
@@ -196,8 +196,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: "Priorité aux personnes : flexibilité et soutien, plan de continuité réaliste (transferts de savoir, redondance) construit avec eux, transparence avec le sponsor",
-        en: 'People first: flexibility and support, a realistic continuity plan (knowledge transfer, redundancy) built with them, transparency with the sponsor',
+        fr: "Les personnes d'abord : flexibilité et plan de continuité co-construit",
+        en: "People first: flexibility and a co-built continuity plan",
       },
       { fr: 'Maintenir les exigences de délais : le projet prime', en: 'Hold the schedule demands: the project comes first' },
       { fr: 'Transférer immédiatement tout le travail ailleurs', en: 'Immediately transfer all the work elsewhere' },
@@ -219,8 +219,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: "Demander un arbitrage de portefeuille transparent, fondé sur la valeur relative des deux projets et incluant le chef de projet concerné",
-        en: 'Request a transparent portfolio-level trade-off based on the relative value of both projects, including the affected project manager',
+        fr: "Demander un arbitrage de portefeuille transparent",
+        en: "Request a transparent portfolio arbitration",
       },
       { fr: "Accepter : votre projet est prioritaire", en: 'Accept: your project has priority' },
       { fr: 'Refuser par solidarité entre chefs de projet', en: 'Refuse out of solidarity between project managers' },
@@ -264,8 +264,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: 'TCPI = 1,2 : il faut produire 20 % plus efficacement que prévu — objectif probablement irréaliste sans changement majeur',
-        en: 'TCPI = 1.2: work must be 20% more efficient than planned — probably unrealistic without major change',
+        fr: "TCPI = 1,2 : 20 % d'efficacité en plus, sans doute irréaliste",
+        en: "TCPI = 1.2: 20% more efficiency, probably unrealistic",
       },
       { fr: 'TCPI = 0,8 : le budget sera tenu sans effort', en: 'TCPI = 0.8: the budget will be met effortlessly' },
       { fr: 'TCPI = 1,0 : la performance actuelle suffit', en: 'TCPI = 1.0: current performance is sufficient' },
@@ -327,8 +327,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: 'Oui : elle réduit l’EMV de −60 k€ à −45 k€ (−20 k€ de risque + 25 k€ de coût), gain net de 15 k€',
-        en: 'Yes: it improves EMV from −$60K to −$45K (−$20K risk + $25K cost), a net gain of $15K',
+        fr: "Oui : l'EMV passe de −60 k€ à −45 k€, gain net de 15 k€",
+        en: "Yes: EMV goes from −€60k to −€45k, a net gain of €15k",
       },
       { fr: 'Non : 25 k€ de coût certain est pire qu’un risque incertain', en: 'No: a certain $25K cost is worse than an uncertain risk' },
       { fr: 'Non : l’EMV après atténuation est identique', en: 'No: post-mitigation EMV is identical' },
@@ -350,8 +350,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: 'Règle des sept : le processus est probablement hors contrôle (cause assignable) et doit être investigué',
-        en: 'Rule of seven: the process is likely out of control (assignable cause) and must be investigated',
+        fr: "Règle des sept : processus probablement hors contrôle, à investiguer",
+        en: "Rule of seven: process likely out of control, investigate",
       },
       { fr: 'Tout va bien : les mesures restent dans les limites', en: 'All is well: measurements stay within limits' },
       { fr: 'Il faut élargir les limites de contrôle', en: 'The control limits should be widened' },
@@ -372,7 +372,7 @@ export const HARD_QUESTIONS_2: Question[] = [
       en: 'After implementing a “transfer” response on a major risk (outsourcing), the team identifies that the subcontractor could default. How is this new risk classified?',
     },
     options: [
-      { fr: 'Un risque secondaire, à analyser et traiter comme tout risque', en: 'A secondary risk, to be analyzed and treated like any risk' },
+      { fr: "Un risque secondaire, à traiter comme les autres", en: "A secondary risk, to be handled like any other" },
       { fr: 'Un risque résiduel accepté par définition', en: 'A residual risk, accepted by definition' },
       { fr: 'Un problème (issue) à consigner', en: 'An issue to be logged' },
       { fr: 'Une contrainte contractuelle', en: 'A contractual constraint' },
@@ -393,8 +393,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: 'Le travail en cours explose et le débit chute : trop de tâches commencées, temps de cycle en hausse — il faut limiter le WIP',
-        en: 'WIP is ballooning and throughput is falling: too much started work, rising cycle time — WIP must be limited',
+        fr: "Trop de travail en cours et un débit en baisse : limiter le WIP",
+        en: "Too much work in progress and falling throughput: limit WIP",
       },
       { fr: "L'équipe accélère : plus de travail est engagé", en: 'The team is speeding up: more work is engaged' },
       { fr: 'Le backlog est trop petit', en: 'The backlog is too small' },
@@ -416,8 +416,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: 'Une fourchette : ~9 à 12 sprints (18–24 semaines) selon la vélocité pessimiste/optimiste, affinée à chaque sprint',
-        en: 'A range: ~9 to 12 sprints (18–24 weeks) using pessimistic/optimistic velocity, refined every sprint',
+        fr: "Une fourchette d'environ 9 à 12 sprints, affinée à chaque sprint",
+        en: "A range of about 9 to 12 sprints, refined every sprint",
       },
       { fr: 'Une date unique : 400/40 = 10 sprints exactement', en: 'A single date: 400/40 = exactly 10 sprints' },
       { fr: "Refuser de s'engager : l'agile ne prédit pas", en: 'Refuse to commit: agile does not predict' },
@@ -439,8 +439,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: "Analyse d'impact intégrée puis décision coordonnée : passage au CCB pour le volet prédictif ET re-priorisation du backlog pour le volet agile",
-        en: 'Integrated impact analysis, then a coordinated decision: CCB for the predictive stream AND backlog reprioritization for the agile stream',
+        fr: "Analyse d'impact intégrée, puis décision coordonnée CCB + backlog",
+        en: "Integrated impact analysis, then a coordinated CCB + backlog decision",
       },
       { fr: 'Le CCB décide seul pour tout le projet', en: 'The CCB alone decides for the whole project' },
       { fr: 'Le Product Owner décide seul pour tout', en: 'The Product Owner alone decides for everything' },
@@ -462,8 +462,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: "Maintenir la DoD actuelle (la vélocité doit refléter le vrai coût), et n'en débattre l'évolution qu'en rétrospective avec toutes les parties",
-        en: 'Uphold the current DoD (velocity must reflect true cost), and debate changes only in retrospective with all parties',
+        fr: "Maintenir la DoD ; en débattre l'évolution en rétrospective",
+        en: "Keep the DoD; debate its evolution in the retrospective",
       },
       { fr: 'Assouplir la DoD immédiatement pour tenir la vélocité', en: 'Relax the DoD immediately to protect velocity' },
       { fr: 'Créer une story séparée « finition » pour plus tard', en: 'Create a separate “finishing” story for later' },
@@ -485,8 +485,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: "Revenir à la référence de base du périmètre et aux exigences signées, chercher une solution négociée, et suivre le processus contractuel de différend si le désaccord persiste",
-        en: 'Return to the scope baseline and signed requirements, seek a negotiated solution, and follow the contractual dispute process if disagreement persists',
+        fr: "Revenir à la baseline signée et négocier, puis suivre le processus de différend",
+        en: "Return to the signed baseline and negotiate, then follow the dispute process",
       },
       { fr: 'Réaliser la fonctionnalité pour préserver la relation', en: 'Build the feature to preserve the relationship' },
       { fr: 'Refuser sèchement en citant le contrat', en: 'Flatly refuse, citing the contract' },
@@ -508,8 +508,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: 'Des répétitions générales complètes (dry runs) chronométrées avec critères go/no-go et procédure de retour arrière testée',
-        en: 'Full timed dress rehearsals (dry runs) with go/no-go criteria and a tested rollback procedure',
+        fr: "Des répétitions chronométrées avec go/no-go et retour arrière testé",
+        en: "Timed rehearsals with go/no-go and a tested rollback",
       },
       { fr: "Une équipe renforcée le jour J", en: 'A reinforced team on the day' },
       { fr: 'Un planning de bascule détaillé validé en comité', en: 'A detailed cutover plan approved in committee' },
@@ -526,19 +526,19 @@ export const HARD_QUESTIONS_2: Question[] = [
     domain: 'process',
     difficulty: 'hard',
     question: {
-      fr: "Trois fournisseurs pour un composant critique. Pondération : technique 50 %, coût 30 %, délais 20 %. Notes (T/C/D) — A : 9/5/6 ; B : 7/8/8 ; C : 6/9/9. Qui gagne au modèle de notation pondérée ?",
-      en: 'Three vendors for a critical component. Weights: technical 50%, cost 30%, schedule 20%. Scores (T/C/S) — A: 9/5/6; B: 7/8/8; C: 6/9/9. Who wins the weighted scoring model?',
+      fr: "Trois fournisseurs pour un composant critique. Pondération : technique 50 %, coût 30 %, délais 20 %. Notes (T/C/D) — A : 9/5/6 ; B : 7/8/8 ; C : 6/9/8. Qui gagne au modèle de notation pondérée ?",
+      en: 'Three vendors for a critical component. Weights: technical 50%, cost 30%, schedule 20%. Scores (T/C/S) — A: 9/5/6; B: 7/8/8; C: 6/9/8. Who wins the weighted scoring model?',
     },
     options: [
-      { fr: 'B avec 7,5 (A = 7,2 ; C = 7,5 mais technique plus faible… vérifiez le calcul !) — B et C à égalité, B retenu sur le critère majeur', en: 'B with 7.5 (A = 7.2; C = 7.5 but weaker technically… check the math!) — B and C tied, B wins on the top-weighted criterion' },
+      { fr: 'B (7,5 ; A = 7,2 ; C = 7,3)', en: 'B (7.5; A = 7.2; C = 7.3)' },
       { fr: 'A : la meilleure note technique doit l’emporter', en: 'A: the best technical score must win' },
       { fr: 'C : le moins cher et le plus rapide', en: 'C: cheapest and fastest' },
       { fr: 'Aucun : il faut relancer l’appel d’offres', en: 'None: the tender must be re-run' },
     ],
     correct: 0,
     explanation: {
-      fr: "A = 9(0,5)+5(0,3)+6(0,2) = 7,2. B = 3,5+2,4+1,6 = 7,5. C = 3+2,7+1,8 = 7,5. Égalité B/C : le départage documenté se fait sur le critère le plus pondéré (technique : B 7 > C 6). La méthode et sa règle de départage doivent être définies AVANT l'évaluation.",
-      en: 'A = 9(0.5)+5(0.3)+6(0.2) = 7.2. B = 3.5+2.4+1.6 = 7.5. C = 3+2.7+1.8 = 7.5. B/C tie: the documented tie-breaker uses the highest-weighted criterion (technical: B 7 > C 6). The method and tie-breaker must be defined BEFORE evaluation.',
+      fr: "A = 9(0,5)+5(0,3)+6(0,2) = 7,2. B = 3,5+2,4+1,6 = 7,5. C = 3+2,7+1,6 = 7,3. B l’emporte : la note pondérée additionne chaque note multipliée par le poids de son critère. Le modèle (critères, poids, échelles) doit être défini AVANT l’évaluation des offres pour rester objectif.",
+      en: 'A = 9(0.5)+5(0.3)+6(0.2) = 7.2. B = 3.5+2.4+1.6 = 7.5. C = 3+2.7+1.6 = 7.3. B wins: the weighted score adds each score multiplied by its criterion weight. The model (criteria, weights, scales) must be defined BEFORE the bids are evaluated to stay objective.',
     },
   },
   {
@@ -551,8 +551,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: 'Un spike time-boxé : prototype jetable avec critères de décision définis à l’avance',
-        en: 'A time-boxed spike: throwaway prototype with decision criteria defined upfront',
+        fr: "Un spike time-boxé avec critères de décision préalables",
+        en: "A time-boxed spike with decision criteria set in advance",
       },
       { fr: 'Poursuivre le débat avec un panel élargi', en: 'Continue the debate with a wider panel' },
       { fr: "Choisir la technologie la plus répandue", en: 'Pick the most widespread technology' },
@@ -574,8 +574,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: "Le processus est devenu un rituel documentaire : pas de réévaluation vivante ni de détection des risques émergents",
-        en: 'The process has become a documentation ritual: no living reassessment and no detection of emerging risks',
+        fr: "Un rituel documentaire, sans réévaluation vivante des risques",
+        en: "A paperwork ritual, with no live reassessment of risks",
       },
       { fr: 'Le registre contient trop de risques', en: 'The register contains too many risks' },
       { fr: "L'échelle de cotation est mal calibrée", en: 'The scoring scale is miscalibrated' },
@@ -617,8 +617,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: "La référence n'est modifiée que par changement approuvé — le vrai sujet est la volatilité du périmètre, à traiter en amont (cadrage, gouvernance des demandes)",
-        en: 'The baseline changes only through approved changes — the real issue is scope volatility, to be addressed upstream (framing, demand governance)',
+        fr: "Seule une demande approuvée change la baseline ; traiter la volatilité du périmètre en amont",
+        en: "Only an approved change alters the baseline; address scope volatility upstream",
       },
       { fr: 'Promettre de ne plus jamais re-baseliner', en: 'Promise never to rebaseline again' },
       { fr: 'Cesser de faire approuver les re-baselines', en: 'Stop seeking approval for rebaselines' },
@@ -640,8 +640,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: "Sur 5 ans : achat = 800 k€ vs build = 600 k€ ; mais la décision doit intégrer le time-to-value (6 mois d'écart), le risque et la stratégie — pas seulement le coût total",
-        en: 'Over 5 years: buy = $800K vs build = $600K; but the decision must weigh time-to-value (6-month gap), risk and strategy — not just total cost',
+        fr: "Sur 5 ans achat = 800 k€ vs build = 600 k€, mais en tenant compte du time-to-value et du risque",
+        en: "Over 5 years buy = €800k vs build = €600k, but factor in time-to-value and risk",
       },
       { fr: "Acheter : moins cher à l'acquisition", en: 'Buy: cheaper upfront' },
       { fr: 'Développer : toujours préférable en interne', en: 'Build: in-house is always preferable' },
@@ -663,8 +663,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: "Négocier le contenu du sprint avec le PO : intégrer l'urgence en sortant un volume équivalent, en préservant l'objectif de sprint si possible",
-        en: 'Negotiate sprint content with the PO: absorb the urgency by removing an equivalent amount, preserving the sprint goal if possible',
+        fr: "Négocier avec le PO : intégrer l'urgence en sortant un volume équivalent",
+        en: "Negotiate with the PO: add the urgent story by removing equivalent volume",
       },
       { fr: 'Refuser : le sprint backlog est intouchable', en: 'Refuse: the sprint backlog is untouchable' },
       { fr: "Tout accepter : l'urgence prime toujours", en: 'Accept everything: urgency always prevails' },
@@ -686,8 +686,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: "Le risque quantifié : ~50-80 % de chance de manquer la date légale sans action — avec des options de compression, dé-périmétrage ou réserves",
-        en: 'The quantified risk: roughly a significant probability of missing the legal date without action — with crashing, de-scoping or reserve options',
+        fr: "Le risque quantifié : 50 à 80 % de manquer la date, avec des options de réduction",
+        en: "The quantified risk: 50-80% chance of missing the date, with mitigation options",
       },
       { fr: 'La P50 : le projet livrera le 15 février', en: 'The P50: the project will deliver February 15' },
       { fr: 'La P80 pour être prudent, sans autre analyse', en: 'The P80 to be safe, with no further analysis' },
@@ -709,8 +709,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: "Cela dépend du contrat (garanties, clauses de spécification) : traiter comme un différend contractuel factuel, pas comme un débat de bonne volonté",
-        en: 'It depends on the contract (warranties, specification clauses): handle it as a factual contractual matter, not a goodwill debate',
+        fr: "Cela dépend du contrat : un différend contractuel factuel",
+        en: "It depends on the contract: a factual contractual dispute",
       },
       { fr: 'Le fournisseur : la qualité est sa responsabilité absolue', en: 'The seller: quality is their absolute responsibility' },
       { fr: 'Le client : il a accepté le livrable', en: 'The customer: they accepted the deliverable' },
@@ -732,8 +732,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: "Le travail réel n'est jamais parfaitement régulier : une courbe trop lisse suggère des mises à jour de complaisance plutôt qu'un suivi honnête",
-        en: 'Real work is never perfectly regular: a too-smooth curve suggests courtesy updates rather than honest tracking',
+        fr: "Une courbe trop lisse suggère des mises à jour de complaisance",
+        en: "An overly smooth curve suggests complacent updates",
       },
       { fr: "Une burndown linéaire signale un manque d'ambition", en: 'A linear burndown signals lack of ambition' },
       { fr: 'La vélocité devrait accélérer en fin de sprint', en: 'Velocity should accelerate late in the sprint' },
@@ -755,8 +755,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: "Que le décalage de Y (≤ 4j) ne consomme pas toute sa marge ni ne crée un nouveau chemin critique en aval",
-        en: 'That shifting Y (≤ 4d) does not consume all its float or create a new downstream critical path',
+        fr: "Que le décalage de Y ne consomme pas toute sa marge ni ne crée un chemin critique",
+        en: "That delaying Y does not use up all its float nor create a new critical path",
       },
       { fr: 'Que X pourrait plutôt être décalée', en: 'Whether X could be shifted instead' },
       { fr: "Le coût de location d'un second banc de test", en: 'The cost of renting a second test rig' },
@@ -778,8 +778,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: 'La gestion de configuration (et son couplage avec la maîtrise des changements)',
-        en: 'Configuration management (and its coupling with change control)',
+        fr: "La gestion de configuration",
+        en: "Configuration management",
       },
       { fr: 'La planification des tests', en: 'Test planning' },
       { fr: "L'estimation des charges", en: 'Effort estimation' },
@@ -801,8 +801,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: "Agir maintenant sur la tendance (analyse de cause, actions correctives) et informer la gouvernance de la trajectoire, sans attendre le franchissement du seuil",
-        en: 'Act on the trend now (root cause analysis, corrective actions) and inform governance of the trajectory, without waiting for the threshold breach',
+        fr: "Agir sur la tendance et informer la gouvernance sans attendre le seuil",
+        en: "Act on the trend and inform governance without waiting for the threshold",
       },
       { fr: 'Attendre le franchissement des 10 % : le seuil fait foi', en: 'Wait for the 10% breach: the threshold rules' },
       { fr: 'Relever le seuil à 15 % pour éviter l’escalade', en: 'Raise the threshold to 15% to avoid escalation' },
@@ -824,8 +824,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: 'La planification par vagues : détailler le proche, garder le lointain en macro et affiner à mesure que l’information arrive',
-        en: 'Rolling wave planning: detail the near term, keep the far term high-level and refine as information arrives',
+        fr: "La planification par vagues successives",
+        en: "Rolling-wave planning",
       },
       { fr: 'Le manque de temps de planification', en: 'A lack of planning time' },
       { fr: "Une planification agile déguisée", en: 'Disguised agile planning' },
@@ -847,8 +847,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: "Clôturer le projet conformément au contrat et proposer de formaliser le besoin réel (support, garantie) dans un cadre distinct et chiffré",
-        en: 'Close the project per the contract and offer to formalize the real need (support, warranty) in a separate, costed arrangement',
+        fr: "Clôturer selon le contrat et chiffrer le besoin à part",
+        en: "Close per the contract and cost the need separately",
       },
       { fr: "Garder l'équipe : la relation client prime", en: 'Keep the team: the customer relationship prevails' },
       { fr: 'Refuser et couper tout contact après clôture', en: 'Refuse and cut all contact after closure' },
@@ -870,8 +870,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: "Ré-estimer avec les données réelles (estimation paramétrique recalée) et ajouter une découverte de dépendances en amont de chaque lot",
-        en: 'Re-estimate using actuals (recalibrated parametric estimating) and add upfront dependency discovery to each batch',
+        fr: "Ré-estimer avec les données réelles et ajouter une découverte des dépendances",
+        en: "Re-estimate with actual data and add dependency discovery",
       },
       { fr: 'Appliquer +30 % uniformément et continuer', en: 'Apply a flat +30% and carry on' },
       { fr: 'Garder les estimations : les premières étaient atypiques', en: 'Keep the estimates: the first ones were atypical' },
@@ -893,8 +893,8 @@ export const HARD_QUESTIONS_2: Question[] = [
     },
     options: [
       {
-        fr: "Un passage conditionnel documenté : autoriser la phase suivante avec un plan daté de complétion des livrables manquants et les risques associés explicites",
-        en: 'A documented conditional pass: authorize the next phase with a dated completion plan for the missing deliverables and the associated risks made explicit',
+        fr: "Un passage conditionnel avec plan daté pour les livrables manquants",
+        en: "A conditional pass with a dated plan for the missing deliverables",
       },
       { fr: 'Bloquer le passage : les critères sont les critères', en: 'Block the gate: criteria are criteria' },
       { fr: 'Passer sans condition et oublier les livrables', en: 'Pass unconditionally and forget the deliverables' },

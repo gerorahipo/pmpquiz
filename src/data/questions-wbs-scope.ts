@@ -60,7 +60,7 @@ export const WBS_SCOPE_QUESTIONS: Question[] = [
       en: 'What does the WBS dictionary mainly contain for a given work package?',
     },
     options: [
-      { fr: "Le responsable, l'estimation de durée et de coût, les exigences qualité et une description détaillée du travail", en: 'The owner, duration and cost estimates, quality requirements, and a detailed work description' },
+      { fr: "Responsable, durée, coût, qualité et description détaillée du lot", en: "Owner, duration, cost, quality and a detailed description of the package" },
       { fr: "Uniquement le nom du livrable, sans autre détail", en: 'Only the deliverable’s name, with no other detail' },
       { fr: "La liste des réunions prévues pour ce lot de travail", en: 'The list of meetings planned for that work package' },
       { fr: "Le code source associé au lot de travail", en: 'The source code associated with the work package' },
@@ -125,7 +125,7 @@ export const WBS_SCOPE_QUESTIONS: Question[] = [
       en: 'A control account groups several work packages of the WBS. What is it mainly used for?',
     },
     options: [
-      { fr: "Mesurer la performance et l'intégration coût-échéancier à un niveau de gestion intermédiaire", en: 'Measuring cost-schedule performance and integration at an intermediate management level' },
+      { fr: "Mesurer la performance coût-échéancier à un niveau intermédiaire", en: "Measure cost-schedule performance at an intermediate level" },
       { fr: "Remplacer entièrement le dictionnaire de la WBS", en: 'Fully replacing the WBS dictionary' },
       { fr: "Documenter uniquement les risques du projet", en: 'Documenting only the project’s risks' },
       { fr: "Servir de registre des parties prenantes", en: 'Serving as the stakeholder register' },
@@ -146,7 +146,7 @@ export const WBS_SCOPE_QUESTIONS: Question[] = [
       en: 'What is the value breakdown structure (VBS), compared to a classic WBS?',
     },
     options: [
-      { fr: "Une hiérarchie qui relie les livrables à la valeur attendue, permettant une priorisation basée sur la valeur", en: 'A hierarchy linking deliverables to expected value, enabling value-based prioritization' },
+      { fr: "Une hiérarchie reliant livrables et valeur attendue, pour prioriser", en: "A hierarchy linking deliverables to expected value, for prioritization" },
       { fr: "Un synonyme strict de la WBS, sans différence de fond", en: 'A strict synonym for the WBS, with no substantive difference' },
       { fr: "Un document réservé exclusivement aux projets prédictifs", en: 'A document reserved exclusively for predictive projects' },
       { fr: "Une liste des risques classés par probabilité", en: 'A list of risks ranked by probability' },

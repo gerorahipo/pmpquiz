@@ -2103,3 +2103,87 @@ select:focus-visible {
   .danger-item { flex-direction: column; align-items: stretch; }
   .danger-item .btn-danger { white-space: normal; }
 }
+
+/* ───────── readiness ───────── */
+.readiness-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.readiness h2,
+.readiness h3 {
+  margin: 0 0 0.25rem;
+}
+
+.readiness-level {
+  margin: 0;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.readiness-ready .readiness-level { color: #166534; }
+.readiness-almostReady .readiness-level { color: #15803d; }
+.readiness-progressing .readiness-level { color: #b45309; }
+.readiness-notReady .readiness-level { color: var(--danger); }
+
+.readiness-score {
+  display: flex;
+  align-items: baseline;
+  gap: 0.15rem;
+  white-space: nowrap;
+  color: var(--primary-dark);
+}
+
+.readiness-score strong {
+  font-size: 2.4rem;
+  line-height: 1;
+}
+
+.readiness-domains {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin: 1rem 0;
+}
+
+.readiness-track {
+  overflow: visible;
+  position: relative;
+}
+
+.readiness-target {
+  position: absolute;
+  top: -3px;
+  bottom: -3px;
+  width: 2px;
+  background: var(--text);
+  opacity: 0.55;
+}
+
+.readiness-facts {
+  margin: 0.5rem 0 0;
+  padding-left: 1.1rem;
+}
+
+.readiness-focus ul {
+  list-style: none;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.readiness-focus li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.readiness-disclaimer {
+  margin-bottom: 0;
+}

@@ -19,7 +19,7 @@ export const COMPLIANCE_REQUIREMENTS_QUESTIONS: Question[] = [
       en: "Who is responsible for a project's compliance with legal and regulatory requirements?",
     },
     options: [
-      { fr: "Le PMO surveille la conformité au niveau organisationnel, et l'équipe projet reste responsable de la conformité de ses propres activités", en: 'The PMO monitors compliance at the organizational level, and the project team remains responsible for compliance in its own activities' },
+      { fr: "Le PMO surveille au niveau organisationnel, l'équipe reste responsable", en: "The PMO oversees at the organizational level, the team remains accountable" },
       { fr: "Uniquement le PMO, l'équipe projet n'a pas à s'en soucier", en: "Only the PMO — the project team doesn't need to worry about it" },
       { fr: "Uniquement le chef de projet, à titre personnel", en: 'Only the project manager, personally' },
       { fr: "Uniquement le service juridique de l'organisation", en: "Only the organization's legal department" },
@@ -82,7 +82,7 @@ export const COMPLIANCE_REQUIREMENTS_QUESTIONS: Question[] = [
       en: 'Per compliance management best practices, when should compliance checks be performed?',
     },
     options: [
-      { fr: "À différentes étapes du projet, de manière continue, et avant la fin du projet", en: 'At different stages of the project, continuously, and before the project ends' },
+      { fr: "À plusieurs étapes, en continu, et avant la fin du projet", en: "At several stages, continuously, and before project end" },
       { fr: "Uniquement à la toute fin du projet, lors de la clôture", en: 'Only at the very end of the project, during closure' },
       { fr: "Uniquement au lancement du projet", en: 'Only at project kickoff' },
       { fr: "Seulement si un incident de conformité est signalé", en: 'Only if a compliance incident is reported' },
@@ -147,7 +147,7 @@ export const COMPLIANCE_REQUIREMENTS_QUESTIONS: Question[] = [
       en: 'An external vendor delivers a component that fails to meet a regulation applicable to the project. The PM believes this “is not the project’s responsibility” since a third party delivered it. Is this position correct?',
     },
     options: [
-      { fr: "Non : les achats et travaux réalisés par des fournisseurs font explicitement partie du périmètre de responsabilité de conformité de l'équipe projet", en: 'No: procurement and vendor-performed work explicitly fall within the project team’s compliance responsibility' },
+      { fr: "Non : les travaux des fournisseurs relèvent de la conformité de l'équipe", en: "No: suppliers’ work falls within the team’s compliance responsibility" },
       { fr: "Oui : la responsabilité de conformité d'un tiers relève uniquement du fournisseur lui-même", en: 'Yes: a third party’s compliance responsibility belongs solely to the vendor itself' },
       { fr: "Oui, sauf si le contrat le précise explicitement", en: 'Yes, unless the contract explicitly states otherwise' },
       { fr: "La question ne peut être tranchée sans l'avis du PMO", en: 'The question cannot be settled without the PMO’s opinion' },
@@ -170,7 +170,7 @@ export const COMPLIANCE_REQUIREMENTS_QUESTIONS: Question[] = [
       en: 'A team discovers a regulatory compliance gap on a feature two weeks before the planned project closure. Fixing it now would delay closure by three weeks. What is the PM’s BEST action?',
     },
     options: [
-      { fr: "Résoudre le problème de conformité avant la clôture, quitte à décaler la date de fin, plutôt que de transférer le problème en aval", en: 'Resolve the compliance issue before closure, even if it pushes the end date, rather than transferring the problem downstream' },
+      { fr: "Résoudre le problème avant la clôture, quitte à décaler la fin", en: "Resolve the issue before closure, even if the end date slips" },
       { fr: "Clore le projet à la date prévue et transférer la correction aux opérations après transition", en: 'Close the project on schedule and hand the fix off to operations after transition' },
       { fr: "Ignorer l'écart s'il est mineur, pour respecter le calendrier annoncé au sponsor", en: 'Ignore the gap if minor, to honor the schedule announced to the sponsor' },
       { fr: "Documenter l'écart dans les leçons apprises sans le corriger, pour le prochain projet", en: 'Document the gap in lessons learned without fixing it, for the next project' },

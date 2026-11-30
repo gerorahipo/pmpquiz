@@ -40,7 +40,7 @@ export const FOUNDATIONS_PLANNING_QUESTIONS: Question[] = [
       en: 'Which type of PMO coaches teams and develops an agile mindset across the organization, without directly managing project resources?',
     },
     options: [
-      { fr: "Le Centre d'Excellence Agile", en: 'The Agile Center of Excellence' },
+      { fr: "Le Centre d'Excellence Agile (CoE)", en: "The Agile Center of Excellence (CoE)" },
       { fr: 'Le PMO directif', en: 'The directive PMO' },
       { fr: 'Le PMO de contrôle', en: 'The controlling PMO' },
       { fr: 'Le PMO de soutien', en: 'The supportive PMO' },
@@ -147,7 +147,7 @@ export const FOUNDATIONS_PLANNING_QUESTIONS: Question[] = [
       en: 'A project has well-defined, stable requirements, but the team must use a technology it has never implemented before. Per the Stacey model, what is the BEST response?',
     },
     options: [
-      { fr: "Faire appel à une expertise externe ou former l'équipe sur cette technologie : la situation est COMPLIQUÉE, pas complexe", en: 'Bring in outside expertise or train the team on this technology: the situation is COMPLICATED, not complex' },
+      { fr: "Une expertise externe ou une formation : la situation est COMPLIQUÉE", en: "External expertise or training: the situation is COMPLICATED" },
       { fr: "Basculer immédiatement vers des itérations courtes façon approche adaptative", en: 'Immediately switch to short iterations, an adaptive-style approach' },
       { fr: "Traiter la situation comme chaotique et stabiliser avant toute planification", en: 'Treat the situation as chaotic and stabilize before any planning' },
       { fr: "Ignorer le risque technique puisque les exigences sont stables", en: 'Ignore the technical risk since requirements are stable' },
@@ -191,7 +191,7 @@ export const FOUNDATIONS_PLANNING_QUESTIONS: Question[] = [
       en: 'The Montreal viaduct was delivered on time and close to budget, but poorly aligned with the bridge’s design; it had to be demolished one year after delivery. How does this case illustrate the independence of the two success dimensions?',
     },
     options: [
-      { fr: "Le respect des contraintes (processus) n'a pas empêché un échec du résultat : aucune valeur durable n'a été créée, ce qui rend la réussite du processus sans objet", en: 'Meeting the constraints (process) did not prevent an outcome failure: no lasting value was created, rendering the process success moot' },
+      { fr: "Respecter les contraintes n'a pas évité l'échec : aucune valeur durable n'a été créée", en: "Meeting constraints did not avoid failure: no lasting value was created" },
       { fr: "Le respect du budget garantit automatiquement la réussite du résultat", en: 'Meeting the budget automatically guarantees outcome success' },
       { fr: "Ce cas prouve que les deux dimensions sont en réalité toujours corrélées", en: 'This case proves the two dimensions are in fact always correlated' },
       { fr: "La démolition invalide rétroactivement la réussite du processus initial", en: 'The demolition retroactively invalidates the original process success' },
@@ -212,7 +212,7 @@ export const FOUNDATIONS_PLANNING_QUESTIONS: Question[] = [
       en: 'A PM systematically escalates every cost variance to the sponsor, even minor ones within the set tolerance, “to be transparent”. A senior stakeholder complains this wastes governance’s time. What is the BEST analysis?',
     },
     options: [
-      { fr: "La partie prenante a raison : les écarts dans la tolérance doivent être résolus au niveau de l'équipe, l'escalade est réservée au franchissement du seuil", en: 'The stakeholder is right: variances within tolerance should be resolved at the team level, escalation is reserved for crossing the threshold' },
+      { fr: "La partie prenante a raison : l'escalade se limite au franchissement du seuil", en: "The stakeholder is right: escalation is limited to threshold breaches" },
       { fr: "Le chef de projet a raison : plus de transparence est toujours préférable, quel que soit le volume d'escalades", en: 'The PM is right: more transparency is always preferable, regardless of escalation volume' },
       { fr: "Le seuil et la tolérance sont des synonymes, la remarque de la partie prenante n'a pas de fondement technique", en: 'Threshold and tolerance are synonyms, the stakeholder’s remark has no technical basis' },
       { fr: "Il faut d'abord redéfinir la charte du projet avant de trancher", en: 'The project charter must be redefined first before deciding' },

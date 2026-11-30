@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useI18n } from '../i18n'
 import { api } from '../api'
+import ReadinessCard from '../components/ReadinessCard'
 import type { QuizMode } from '../types'
 import type { UIKey } from '../i18n/translations'
 
@@ -38,6 +39,8 @@ export default function Home() {
         <h1>{t('homeTitle')}</h1>
         <p className="subtitle">{t('homeSubtitle')}</p>
       </section>
+
+      <ReadinessCard />
 
       <h2 className="section-title">{t('chooseLevel')}</h2>
       <div className="card-grid mode-grid">
