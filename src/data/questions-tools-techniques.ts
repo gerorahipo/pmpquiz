@@ -33,7 +33,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
   },
   {
     id: 'xt02',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'easy',
     ecoTask: 'process-14',
     question: {
@@ -75,7 +75,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
   },
   {
     id: 'xt04',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'medium',
     ecoTask: 'process-16',
     question: {
@@ -84,7 +84,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
     },
     options: [
       { fr: "Comme des actifs organisationnels (OPA) réutilisables pour planifier et exécuter le projet", en: 'As reusable organizational process assets (OPAs) for planning and executing the project' },
-      { fr: "Comme des facteurs environnementaux de l'entreprise, car ils influencent le projet", en: 'As enterprise environmental factors, because they influence the project' },
+      { fr: "Comme des facteurs environnementaux de l'entreprise, car ils influencent le projet depuis l'extérieur", en: "As enterprise environmental factors, because they influence the project from outside" },
       { fr: "Comme des livrables du projet, car l'équipe s'en sert", en: 'As project deliverables, because the team uses them' },
       { fr: "Comme des contraintes imposées par le sponsor", en: 'As constraints imposed by the sponsor' },
     ],
@@ -96,7 +96,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
   },
   {
     id: 'xt05',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'easy',
     ecoTask: 'process-14',
     question: {
@@ -104,10 +104,10 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
       en: 'A company wants to strengthen its project delivery capability. It creates a unit to define methods, supply templates, share good practices and coach project managers. Which structure fits best?',
     },
     options: [
-      { fr: "Le comité de pilotage", en: 'The steering committee' },
+      { fr: "Le comité de pilotage du portefeuille", en: "The portfolio steering committee" },
       { fr: "Le bureau de gestion de projets (PMO)", en: "The project management office (PMO)" },
-      { fr: "Le sponsor", en: 'The sponsor' },
-      { fr: "Le responsable fonctionnel", en: 'The functional manager' },
+      { fr: "Le sponsor du projet", en: "The project sponsor" },
+      { fr: "Le responsable fonctionnel de l'équipe", en: "The team’s functional manager" },
     ],
     correct: 1,
     explanation: {
@@ -148,7 +148,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
     options: [
       { fr: "Les bénéfices sont supérieurs aux coûts", en: 'Benefits exceed costs' },
       { fr: "Les coûts sont supérieurs aux bénéfices attendus", en: 'Costs exceed expected benefits' },
-      { fr: "Les bénéfices et les coûts s'équilibrent", en: 'Benefits and costs balance out' },
+      { fr: "Les bénéfices et les coûts s'équilibrent exactement sur la durée du projet", en: "Benefits and costs balance out exactly over the project’s life" },
       { fr: "Le projet est rentable à 80 %", en: 'The project is 80% profitable' },
     ],
     correct: 1,
@@ -188,9 +188,9 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
       en: 'An organization is developing a product on a technology it has never used. No relevant historical data exists and the team has little experience. The project manager must produce a preliminary estimate for an investment decision. Which source will add the most value?',
     },
     options: [
-      { fr: "Les informations historiques", en: 'Historical information' },
-      { fr: "Les leçons apprises", en: 'Lessons learned' },
-      { fr: "Le PMIS", en: 'The PMIS' },
+      { fr: "Les informations historiques de projets passés de l'organisation", en: "Historical information from the organization’s past projects" },
+      { fr: "Les leçons apprises des projets antérieurs, déjà archivées", en: "Lessons learned from earlier projects, already archived" },
+      { fr: "Le système d'information de gestion de projet (PMIS)", en: "The project management information system (PMIS)" },
       { fr: "Le jugement d'expert (consultants externes)", en: "Expert judgment (external consultants)" },
     ],
     correct: 3,
@@ -335,8 +335,8 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
       en: 'A committee must pick one of three projects. A: NPV €900k, payback 5 years, high resources. B: NPV €750k, payback 2 years, moderate resources. C: NPV €650k, payback 1 year, low resources. The organization has limited resources and wants to maximize value while limiting risk exposure. What should the committee do first?',
     },
     options: [
-      { fr: "Retenir A, car sa VAN est la plus élevée", en: 'Select A, because it has the highest NPV' },
-      { fr: "Retenir C, car il est remboursé le plus vite", en: 'Select C, because it pays back fastest' },
+      { fr: "Retenir A, car sa VAN est la plus élevée de tous les projets candidats", en: "Pick A, because its NPV is the highest of all candidate projects" },
+      { fr: "Retenir C, car il est remboursé le plus vite des trois projets", en: "Pick C, because it pays back the fastest of the three projects" },
       { fr: "Écarter A, car il demande le plus de ressources", en: 'Eliminate A, because it needs the most resources' },
       { fr: "Une analyse multicritère combinant valeur, ressources et payback", en: "A multicriteria analysis combining value, resources and payback" },
     ],
@@ -379,7 +379,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
     options: [
       { fr: "Considérer que la majorité est favorable et lancer la solution", en: 'Treat the majority as supportive and launch the solution' },
       { fr: "Organiser un vote formel pour trancher", en: 'Hold a formal vote to settle it' },
-      { fr: "Ignorer les avis minoritaires, le consensus étant largement atteint", en: 'Ignore the minority views because consensus is largely reached' },
+      { fr: "Ignorer les avis minoritaires, le consensus étant largement atteint dans l'équipe", en: "Ignore minority views, since consensus has largely been reached in the team" },
       { fr: "Inviter les deux personnes à 2 doigts à expliquer leurs préoccupations", en: 'Invite the two people showing 2 to explain their concerns' },
     ],
     correct: 3,
@@ -461,9 +461,9 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
       en: 'On a strategic project, two senior experts keep clashing over technical choices. Decisions slow down and team members hesitate to speak in meetings. The project manager sees that each expert has valid arguments and the disagreement is about priorities rather than facts. What should they do?',
     },
     options: [
-      { fr: "Choisir lui-même la solution pour accélérer", en: 'Pick the solution themself to speed things up' },
-      { fr: "Escalader immédiatement au sponsor", en: 'Escalate to the sponsor right away' },
-      { fr: "Faire voter l'équipe pour la meilleure solution", en: 'Have the team vote on the best solution' },
+      { fr: "Choisir lui-même la solution pour accélérer et éviter de nouvelles discussions", en: "Choose the solution himself to speed up and avoid further discussion" },
+      { fr: "Escalader immédiatement au sponsor pour qu'il tranche entre les deux experts", en: "Immediately escalate to the sponsor to settle between the two experts" },
+      { fr: "Faire voter l'équipe pour retenir la solution qui obtient le plus de voix", en: "Have the team vote and keep the solution with the most votes" },
       { fr: "Animer une discussion structurée pour faire émerger les intérêts sous-jacents et rechercher une solution commune", en: 'Facilitate a structured discussion to surface underlying interests and seek a shared solution' },
     ],
     correct: 3,
@@ -504,7 +504,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
     },
     options: [
       { fr: "610 k€, la valeur de la meilleure alternative abandonnée", en: '€610k, the value of the best alternative forgone' },
-      { fr: "1 130 k€, la somme des deux alternatives abandonnées", en: '€1,130k, the sum of the two forgone alternatives' },
+      { fr: "1 130 k€, la somme des deux alternatives abandonnées par le projet retenu", en: "€1,130k, the sum of the two alternatives forgone by the chosen project" },
       { fr: "520 k€, la valeur de l'alternative intermédiaire", en: '€520k, the value of the middle alternative' },
       { fr: "210 k€, l'écart entre A et C", en: '€210k, the gap between A and C' },
     ],
@@ -629,10 +629,10 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
       en: 'Two projects are evaluated on payback period: project A recovers the investment in 3 years, project B in 5 years. On this criterion alone, which is generally preferred?',
     },
     options: [
-      { fr: "Le projet B, car il génère des revenus plus longtemps", en: 'Project B, because it generates revenue for longer' },
-      { fr: "Impossible à déterminer sans la VAN", en: 'Impossible to say without the NPV' },
+      { fr: "Le projet B, car il génère des revenus sur une plus longue période", en: "Project B, because it generates revenue over a longer period" },
+      { fr: "Impossible à déterminer sans connaître la VAN de chaque projet", en: "Impossible to determine without knowing each project’s NPV" },
       { fr: "Le projet A, car il récupère l'investissement plus vite et limite l'exposition financière", en: 'Project A, because it recovers the investment faster and limits financial exposure' },
-      { fr: "Les deux sont équivalents", en: 'They are equivalent' },
+      { fr: "Les deux sont équivalents puisqu'ils récupèrent finalement la mise", en: "Both are equivalent since they eventually recover the outlay" },
     ],
     correct: 2,
     explanation: {

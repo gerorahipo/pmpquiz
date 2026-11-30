@@ -24,7 +24,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       en: 'The stakeholder engagement assessment matrix shows (current → desired): finance director: resistant → neutral; operations manager: neutral → neutral; union representative: unaware → supportive; sponsor: supportive → leading. For which stakeholder does the engagement plan require NO action to change the engagement level?',
     },
     options: [
-      { fr: 'La directrice financière', en: 'The finance director', note: { fr: "Elle a un écart (résistante → neutre) : une action d'évolution est nécessaire.", en: "She has a gap (resistant → neutral): a change action is needed." } },
+      { fr: "La directrice financière, qui est actuellement résistante", en: "The finance director, who is currently resistant", note: { fr: "Elle a un écart (résistante → neutre) : une action d'évolution est nécessaire.", en: "She has a gap (resistant → neutral): a change action is needed." } },
       { fr: "Le responsable des opérations", en: "The operations manager" },
       { fr: 'Le représentant syndical', en: 'The union representative', note: { fr: "Il y a un écart (non informé → favorable) : l'engagement doit évoluer.", en: "There is a gap (unaware → supportive): engagement must evolve." } },
       { fr: 'Le sponsor', en: 'The sponsor', note: { fr: "Favorable ne suffit pas : l'objectif est « leader », donc l'écart persiste.", en: "Supportive is not enough: the target is “leading”, so the gap remains." } },
@@ -79,7 +79,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xp04',
-    domain: 'people',
+    domain: 'process',
     difficulty: 'hard',
     ecoTask: 'process-04',
     question: {
@@ -108,10 +108,10 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       en: 'The executive committee receives the same 30-slide weekly report as the project team. Executives rarely open it and ask in meetings questions whose answers are in it. What is the project manager’s best action?',
     },
     options: [
-      { fr: 'Réduire unilatéralement le rapport à une seule diapositive de synthèse', en: 'Unilaterally cut the report down to a single summary slide', note: { fr: "Réduire à une diapositive suppose leurs besoins sans les vérifier.", en: "Cutting to one slide assumes their needs without checking." } },
+      { fr: "Réduire unilatéralement le rapport à une seule diapositive de synthèse hebdomadaire", en: "Unilaterally cut the report down to a single weekly summary slide", note: { fr: "Réduire à une diapositive suppose leurs besoins sans les vérifier.", en: "Cutting to one slide assumes their needs without checking." } },
       { fr: "Définir avec les dirigeants leurs besoins (contenu, format, fréquence) et mettre à jour le plan de communication", en: "Define the executives’ needs (content, format, frequency) with them and update the communications plan" },
-      { fr: "Envoyer le rapport plus tôt afin qu'ils aient plus de temps pour le lire", en: 'Send the report earlier so they have more time to read it', note: { fr: "Un envoi plus tôt ne change rien à un contenu mal adapté.", en: "Sending earlier changes nothing about poorly suited content." } },
-      { fr: 'Présenter oralement le rapport complet au début de chaque réunion', en: 'Present the full report orally at the start of each meeting', note: { fr: "Présenter l'intégralité à l'oral reproduit le même contenu non adapté, en plus long.", en: "Presenting everything orally repeats the same unsuited content, only longer." } },
+      { fr: "Envoyer le rapport plus tôt afin qu'ils aient davantage de temps pour le lire", en: "Send the report earlier so they have more time to read it", note: { fr: "Un envoi plus tôt ne change rien à un contenu mal adapté.", en: "Sending earlier changes nothing about poorly suited content." } },
+      { fr: "Présenter oralement le rapport complet au début de chaque réunion du comité", en: "Present the full report orally at the start of each committee meeting", note: { fr: "Présenter l'intégralité à l'oral reproduit le même contenu non adapté, en plus long.", en: "Presenting everything orally repeats the same unsuited content, only longer." } },
     ],
     correct: 1,
     explanation: {
@@ -153,7 +153,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       { fr: 'Continuer à le tenir satisfait avec les rapports mensuels existants', en: 'Keep him satisfied with the existing monthly reports', note: { fr: "Ses rapports mensuels ne répondent plus à son nouvel intérêt : il est « à gérer de près ».", en: "Monthly reports no longer match his new interest: he is “manage closely”." } },
       { fr: "Le reclasser « gérer de près », revoir l'analyse et comprendre d'abord ses préoccupations", en: "Reclassify him as \"manage closely\", revisit the analysis and first understand his concerns" },
       { fr: "Le traiter comme résistant et limiter l'information pour éviter un conflit", en: 'Treat him as resistant and limit information to avoid conflict', note: { fr: "Le juger résistant avant de l'écouter est une supposition ; limiter l'information aggrave la situation.", en: "Judging him resistant before listening is an assumption; limiting information worsens things." } },
-      { fr: "Rediriger toutes ses demandes vers le sponsor pour préserver le temps de l'équipe", en: 'Redirect all his requests to the sponsor to protect the team’s time', note: { fr: "Le renvoyer vers le sponsor évite le dialogue avec une partie prenante à fort pouvoir.", en: "Redirecting him to the sponsor avoids dialogue with a high-power stakeholder." } },
+      { fr: "Rediriger toutes ses demandes vers le sponsor pour préserver le temps de l'équipe projet", en: "Redirect all his requests to the sponsor to protect the project team’s time", note: { fr: "Le renvoyer vers le sponsor évite le dialogue avec une partie prenante à fort pouvoir.", en: "Redirecting him to the sponsor avoids dialogue with a high-power stakeholder." } },
     ],
     correct: 1,
     explanation: {
@@ -192,10 +192,10 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       en: 'Supplier A asks the project manager for the prices proposed by competing supplier B to adjust their bid, claiming "everybody is informed anyway". The project manager had access to those prices during evaluation. What should they do?',
     },
     options: [
-      { fr: 'Communiquer les prix pour garantir une concurrence équitable', en: 'Share the prices to ensure fair competition', note: { fr: "Divulguer les prix d'un concurrent viole la confidentialité et fausse la concurrence.", en: "Disclosing a competitor's prices breaches confidentiality and distorts competition." } },
-      { fr: 'Communiquer seulement une fourchette approximative', en: 'Share only an approximate range', note: { fr: "Une fourchette reste une divulgation d'information confidentielle.", en: "A range is still a disclosure of confidential information." } },
+      { fr: "Communiquer les prix du concurrent pour garantir une concurrence équitable entre les deux fournisseurs", en: "Share the competitor’s prices to ensure fair competition between the two suppliers", note: { fr: "Divulguer les prix d'un concurrent viole la confidentialité et fausse la concurrence.", en: "Disclosing a competitor's prices breaches confidentiality and distorts competition." } },
+      { fr: "Communiquer seulement une fourchette approximative des prix du concurrent", en: "Share only an approximate range of the competitor’s prices", note: { fr: "Une fourchette reste une divulgation d'information confidentielle.", en: "A range is still a disclosure of confidential information." } },
       { fr: "Refuser de divulguer ces informations confidentielles et orienter vers la procédure d'achat", en: "Refuse to disclose the confidential information and refer to the procurement procedure" },
-      { fr: 'Ne pas répondre à la demande', en: 'Not respond to the request', note: { fr: "Ne pas répondre laisse la demande en suspens ; mieux vaut un refus clair.", en: "Not answering leaves the request hanging; a clear refusal is better." } },
+      { fr: "Ne pas répondre à la demande et laisser le fournisseur patienter sans réponse", en: "Do not respond to the request and leave the supplier waiting with no answer", note: { fr: "Ne pas répondre laisse la demande en suspens ; mieux vaut un refus clair.", en: "Not answering leaves the request hanging; a clear refusal is better." } },
     ],
     correct: 2,
     explanation: {
@@ -236,7 +236,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
     options: [
       { fr: 'Multiplier les visioconférences de suivi', en: 'Hold more follow-up video calls', note: { fr: "D'autres réunions ne prouvent pas que le message est compris.", en: "More meetings do not prove the message is understood." } },
       { fr: "Exiger un rapport quotidien de présence", en: 'Require a daily attendance report', note: { fr: "La présence ne dit rien de la compréhension de l'exigence.", en: "Attendance says nothing about understanding the requirement." } },
-      { fr: "Envoyer l'exigence uniquement par courriel (communication push)", en: 'Send the requirement by email only (push communication)', note: { fr: "Un envoi unilatéral ne vérifie pas la réception ni la compréhension.", en: "One-way sending checks neither receipt nor understanding." } },
+      { fr: "Envoyer l'exigence uniquement par courriel, en communication push, sans suivi particulier", en: "Send the requirement by email only, as push communication, without particular follow-up", note: { fr: "Un envoi unilatéral ne vérifie pas la réception ni la compréhension.", en: "One-way sending checks neither receipt nor understanding." } },
       { fr: "Faire reformuler l'exigence par l'équipe, puis confirmer par écrit", en: "Have the team restate the requirement, then confirm in writing" },
     ],
     correct: 3,
@@ -247,7 +247,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xp12',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'medium',
     ecoTask: 'process-02',
     question: {
@@ -268,7 +268,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xp13',
-    domain: 'people',
+    domain: 'process',
     difficulty: 'hard',
     ecoTask: 'process-04',
     question: {
@@ -276,9 +276,9 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       en: 'A director publicly states support for the project, but for two months has not released the experts from her department promised for testing. When the project manager asks, she replies "I’m fully with you". What is the BEST action?',
     },
     options: [
-      { fr: 'La considérer favorable et attendre que les experts soient libérés', en: 'Treat her as supportive and wait for the experts to be released', note: { fr: "Attendre passivement laisse un écart d'engagement s'installer.", en: "Waiting passively lets an engagement gap settle in." } },
-      { fr: 'La reclasser comme résistante et escalader immédiatement', en: 'Reclassify her as resistant and escalate immediately', note: { fr: "La reclasser résistante et escalader sans dialogue risque de la braquer.", en: "Reclassifying her resistant and escalating without dialogue may antagonize her." } },
-      { fr: "Demander au sponsor de lui imposer la libération des experts", en: 'Ask the sponsor to force the release of the experts', note: { fr: "Imposer via le sponsor sans comprendre ses contraintes peut créer une opposante.", en: "Forcing it via the sponsor without understanding her constraints may create an opponent." } },
+      { fr: "La considérer favorable et attendre simplement que les experts soient libérés", en: "Treat her as supportive and simply wait for the experts to be released", note: { fr: "Attendre passivement laisse un écart d'engagement s'installer.", en: "Waiting passively lets an engagement gap settle in." } },
+      { fr: "La reclasser comme résistante et escalader immédiatement la situation au sponsor", en: "Reclassify her as resistant and immediately escalate the situation to the sponsor", note: { fr: "La reclasser résistante et escalader sans dialogue risque de la braquer.", en: "Reclassifying her resistant and escalating without dialogue may antagonize her." } },
+      { fr: "Demander au sponsor de lui imposer la libération des experts du service", en: "Ask the sponsor to force the release of the department’s experts", note: { fr: "Imposer via le sponsor sans comprendre ses contraintes peut créer une opposante.", en: "Forcing it via the sponsor without understanding her constraints may create an opponent." } },
       { fr: "Clarifier ses contraintes et convenir d'actions concrètes datées, en réévaluant son engagement réel", en: "Clarify her constraints and agree dated, concrete actions, reassessing her actual engagement" },
     ],
     correct: 3,
@@ -289,7 +289,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xp14',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'hard',
     ecoTask: 'process-14',
     question: {
@@ -339,10 +339,10 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       en: 'At the start of an energy-network project in a region the team barely knows, the project manager fears missing stakeholders. Which approach best reduces that risk?',
     },
     options: [
-      { fr: "Se baser sur l'organigramme de l'organisation cliente", en: 'Rely on the client organization’s org chart', note: { fr: "L'organigramme ignore les acteurs externes de la région.", en: "The org chart ignores the region's external actors." } },
-      { fr: 'Attendre que les parties prenantes se manifestent', en: 'Wait for stakeholders to come forward', note: { fr: "Attendre revient à découvrir les parties prenantes en pleine crise.", en: "Waiting means discovering stakeholders in the middle of a crisis." } },
+      { fr: "Se baser sur l'organigramme de l'organisation cliente pour établir la liste", en: "Rely on the client organization’s org chart to draw up the list", note: { fr: "L'organigramme ignore les acteurs externes de la région.", en: "The org chart ignores the region's external actors." } },
+      { fr: "Attendre que les parties prenantes se manifestent d'elles-mêmes au fil du projet", en: "Wait for stakeholders to come forward on their own as the project proceeds", note: { fr: "Attendre revient à découvrir les parties prenantes en pleine crise.", en: "Waiting means discovering stakeholders in the middle of a crisis." } },
       { fr: "Demander aux parties prenantes connues « qui d'autre est concerné ? » et croiser avec les leçons apprises", en: "Ask known stakeholders \"who else is affected?\" and cross-check with lessons learned" },
-      { fr: 'Envoyer un questionnaire général à tous les habitants de la région', en: 'Send a general questionnaire to everyone in the region', note: { fr: "Un questionnaire général est coûteux et peu ciblé.", en: "A blanket questionnaire is costly and unfocused." } },
+      { fr: "Envoyer un questionnaire général à tous les habitants de la région concernée", en: "Send a general questionnaire to every resident of the region concerned", note: { fr: "Un questionnaire général est coûteux et peu ciblé.", en: "A blanket questionnaire is costly and unfocused." } },
     ],
     correct: 2,
     explanation: {
@@ -352,7 +352,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xp17',
-    domain: 'people',
+    domain: 'process',
     difficulty: 'hard',
     ecoTask: 'process-02',
     question: {
@@ -437,7 +437,7 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xp21',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'hard',
     ecoTask: 'process-02',
     question: {
@@ -446,9 +446,9 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
     },
     options: [
       { fr: "Répondre factuellement via le porte-parole et le sponsor, et dialoguer avec l'ONG sur ses préoccupations", en: "Respond factually through the spokesperson and sponsor, and talk with the NGO about its concerns" },
-      { fr: 'Publier un démenti sur les réseaux sociaux au nom du projet', en: 'Post a rebuttal on social media on behalf of the project', note: { fr: "Un démenti individuel sur les réseaux contourne le porte-parole et peut amplifier la polémique.", en: "An individual rebuttal on social media bypasses the spokesperson and may amplify the controversy." } },
-      { fr: 'Ne pas réagir pour ne pas amplifier la polémique', en: 'Not react so as not to amplify the controversy', note: { fr: "Le silence laisse le récit de l'ONG s'installer.", en: "Silence lets the NGO's narrative take hold." } },
-      { fr: "Demander au service juridique d'envoyer une mise en demeure à l'ONG", en: 'Ask the legal department to send the NGO a formal notice', note: { fr: "Une mise en demeure aggrave la défiance sans traiter la préoccupation de fond.", en: "A formal notice deepens distrust without addressing the underlying concern." } },
+      { fr: "Publier un démenti détaillé sur les réseaux sociaux, au nom du projet, dès aujourd'hui", en: "Publish a detailed rebuttal on social media, on behalf of the project, today", note: { fr: "Un démenti individuel sur les réseaux contourne le porte-parole et peut amplifier la polémique.", en: "An individual rebuttal on social media bypasses the spokesperson and may amplify the controversy." } },
+      { fr: "Ne pas réagir publiquement pour éviter d'amplifier la polémique médiatique", en: "Do not react publicly so as not to amplify the media controversy", note: { fr: "Le silence laisse le récit de l'ONG s'installer.", en: "Silence lets the NGO's narrative take hold." } },
+      { fr: "Demander au service juridique d'envoyer une mise en demeure à l'ONG pour diffamation", en: "Ask the legal department to send the NGO a formal notice for defamation", note: { fr: "Une mise en demeure aggrave la défiance sans traiter la préoccupation de fond.", en: "A formal notice deepens distrust without addressing the underlying concern." } },
     ],
     correct: 0,
     explanation: {
@@ -466,10 +466,10 @@ export const STAKEHOLDERS_ADVANCED_QUESTIONS: Question[] = [
       en: 'A project manager invites all 60 identified stakeholders to every design workshop from the start. The workshops become unmanageable and several key stakeholders feel swamped. Which step of the engagement process was neglected?',
     },
     options: [
-      { fr: "L'identification des parties prenantes", en: 'Stakeholder identification', note: { fr: "L'identification est faite : 60 parties prenantes ont été recensées.", en: "Identification is done: 60 stakeholders have been listed." } },
+      { fr: "L'identification des parties prenantes, qui a bien produit la liste des 60 personnes", en: "Stakeholder identification, which did produce the list of 60 people", note: { fr: "L'identification est faite : 60 parties prenantes ont été recensées.", en: "Identification is done: 60 stakeholders have been listed." } },
       { fr: "L'analyse et la priorisation, pour planifier un engagement adapté (qui, quand, comment)", en: "Analysis and prioritization, to plan tailored engagement (who, when, how)" },
-      { fr: "Le suivi de l'engagement des parties prenantes", en: 'Monitoring stakeholder engagement', note: { fr: "Le suivi vient après la planification de l'engagement, qui manque ici.", en: "Monitoring comes after engagement planning, which is missing here." } },
-      { fr: "La clôture des relations avec les parties prenantes", en: 'Closing out stakeholder relationships', note: { fr: "La clôture intervient en fin de projet, pas au démarrage des ateliers.", en: "Closure happens at project end, not when workshops begin." } },
+      { fr: "Le suivi de l'engagement des parties prenantes, une fois les ateliers lancés", en: "Monitoring stakeholder engagement, once workshops are under way", note: { fr: "Le suivi vient après la planification de l'engagement, qui manque ici.", en: "Monitoring comes after engagement planning, which is missing here." } },
+      { fr: "La clôture des relations avec les parties prenantes à la fin du projet", en: "Closing out stakeholder relationships at the end of the project", note: { fr: "La clôture intervient en fin de projet, pas au démarrage des ateliers.", en: "Closure happens at project end, not when workshops begin." } },
     ],
     correct: 1,
     explanation: {

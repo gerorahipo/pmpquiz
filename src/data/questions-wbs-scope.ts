@@ -82,7 +82,7 @@ export const WBS_SCOPE_QUESTIONS: Question[] = [
     },
     options: [
       { fr: "Obtenir l'acceptation formelle des livrables par les parties prenantes", en: 'Obtain formal acceptance of deliverables from stakeholders' },
-      { fr: "Vérifier que le livrable est techniquement correct et sans défaut", en: 'Verify the deliverable is technically correct and defect-free' },
+      { fr: "Vérifier que le livrable est techniquement correct, complet et sans aucun défaut", en: "Check that the deliverable is technically correct, complete and free of any defect" },
       { fr: "Estimer le coût des lots de travail restants", en: 'Estimate the cost of the remaining work packages' },
       { fr: "Décomposer le périmètre en lots de travail", en: 'Decompose the scope into work packages' },
     ],
@@ -105,7 +105,7 @@ export const WBS_SCOPE_QUESTIONS: Question[] = [
     },
     options: [
       { fr: "Contrôler la qualité d'abord, puis valider le périmètre avec le livrable vérifié", en: 'Control quality first, then validate scope with the verified deliverable' },
-      { fr: "Valider le périmètre d'abord, puis contrôler la qualité si le client le demande", en: 'Validate scope first, then control quality only if the customer asks' },
+      { fr: "Valider le périmètre d'abord, puis contrôler la qualité seulement si le client le demande", en: "Validate scope first, then control quality only if the customer asks" },
       { fr: "L'ordre est indifférent, les deux processus sont interchangeables", en: 'The order does not matter, the two processes are interchangeable' },
       { fr: "Les deux processus se déroulent toujours simultanément", en: 'The two processes always happen simultaneously' },
     ],

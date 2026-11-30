@@ -16,8 +16,8 @@ use PDO;
  */
 final class ContentController
 {
-    /** ECO exam ratios over 180 questions: People 42%, Process 50%, Business 8%. */
-    private const EXAM_DISTRIBUTION = ['people' => 76, 'process' => 90, 'business' => 14];
+    /** ECO 2026 exam ratios over 180 questions: People 33%, Process 41%, Business Environment 26%. */
+    private const EXAM_DISTRIBUTION = ['people' => 60, 'process' => 74, 'business' => 46];
     private const EXAM_TOTAL = 180;
 
     public function questions(Request $req): void

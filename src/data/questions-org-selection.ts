@@ -61,9 +61,9 @@ export const ORG_SELECTION_QUESTIONS: Question[] = [
     },
     options: [
       { fr: 'Un coût irrécupérable (sunk cost)', en: 'A sunk cost' },
-      { fr: "Un coût d'opportunité", en: 'An opportunity cost' },
-      { fr: 'Une réserve pour aléas', en: 'A contingency reserve' },
-      { fr: 'Une provision pour risque', en: 'A risk provision' },
+      { fr: "Un coût d'opportunité, lié à l'alternative abandonnée", en: "An opportunity cost, tied to the alternative forgone" },
+      { fr: "Une réserve pour aléas, constituée pour les risques identifiés", en: "A contingency reserve, built for identified risks" },
+      { fr: "Une provision pour risque inscrite au budget du projet", en: "A risk provision recorded in the project budget" },
     ],
     correct: 0,
     explanation: {
@@ -82,9 +82,9 @@ export const ORG_SELECTION_QUESTIONS: Question[] = [
     },
     options: [
       { fr: "Le temps nécessaire pour récupérer l'investissement initial", en: 'The time needed to recover the initial investment' },
-      { fr: 'Le taux de rentabilité interne du projet', en: "The project's internal rate of return" },
-      { fr: 'La valeur actuelle nette du projet', en: "The project's net present value" },
-      { fr: 'Le ratio bénéfices/coûts du projet', en: "The project's benefit-cost ratio" },
+      { fr: "Le taux de rentabilité interne du projet, exprimé en pourcentage", en: "The project’s internal rate of return, expressed as a percentage" },
+      { fr: "La valeur actuelle nette du projet, ramenée à aujourd'hui", en: "The project’s net present value, brought back to today" },
+      { fr: "Le ratio entre les bénéfices et les coûts totaux du projet", en: "The ratio of the project’s total benefits to total costs" },
     ],
     correct: 0,
     explanation: {

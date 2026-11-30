@@ -100,8 +100,8 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
         en: "Coach the team and clarify what it can decide on its own",
       },
       {
-        fr: "Demander au Scrum Master de prendre toutes les décisions",
-        en: 'Ask the Scrum Master to make all the decisions',
+        fr: "Demander au Scrum Master de prendre toutes les décisions à la place de l'équipe",
+        en: "Ask the Scrum Master to make all decisions in place of the team",
       },
       {
         fr: "Mettre en place un comité de validation des décisions",
@@ -239,8 +239,8 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
         en: 'Set up mentoring or pairing with an experienced team member',
       },
       {
-        fr: 'Lui confier uniquement des tâches simples jusqu’à la fin du projet',
-        en: 'Give them only simple tasks until the project ends',
+        fr: "Lui confier uniquement des tâches simples jusqu'à la fin du projet, sans accompagnement",
+        en: "Give them only simple tasks until the end of the project, without support",
       },
       {
         fr: "Demander son remplacement par une personne expérimentée",
@@ -367,7 +367,7 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
       { fr: 'En retard et en dépassement de budget', en: 'Behind schedule and over budget' },
       { fr: 'En avance et sous le budget', en: 'Ahead of schedule and under budget' },
       { fr: 'En retard mais sous le budget', en: 'Behind schedule but under budget' },
-      { fr: 'Dans les temps et dans le budget', en: 'On schedule and on budget' },
+      { fr: "Dans les temps et dans le budget, exactement conforme au plan", en: "On time and on budget, exactly as planned" },
     ],
     correct: 0,
     explanation: {
@@ -505,7 +505,7 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
         en: "Insufficient requirements gathering",
       },
       { fr: 'Un manque de contrôle qualité', en: 'A lack of quality control' },
-      { fr: 'Une mauvaise gestion des coûts', en: 'Poor cost management' },
+      { fr: "Une mauvaise gestion des coûts tout au long du projet", en: "Poor cost management throughout the project" },
       { fr: 'Un échéancier trop optimiste', en: 'An overly optimistic schedule' },
     ],
     correct: 0,
@@ -633,8 +633,8 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
         en: "Ahead of schedule but over budget",
       },
       {
-        fr: 'Le projet est en retard mais économise du budget',
-        en: 'The project is behind schedule but saving budget',
+        fr: "Le projet est en retard sur le planning mais il économise du budget",
+        en: "The project is behind schedule but saving budget",
       },
       { fr: 'Le projet est en avance et sous le budget', en: 'The project is ahead of schedule and under budget' },
       { fr: 'Le projet est en retard et en surcoût', en: 'The project is behind schedule and over budget' },
@@ -722,7 +722,7 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
         fr: "Alerter le sponsor et recommander de réévaluer le projet",
         en: "Alert the sponsor and recommend re-evaluating the project",
       },
-      { fr: 'Continuer le projet comme prévu, le contrat fait foi', en: 'Continue as planned; the contract prevails' },
+      { fr: "Continuer le projet comme prévu, le contrat initial faisant foi quoi qu'il arrive", en: "Continue the project as planned, the initial contract prevailing whatever happens" },
       { fr: 'Arrêter le projet de sa propre autorité', en: 'Terminate the project on their own authority' },
       { fr: 'Réduire les coûts pour préserver le ROI initial', en: 'Cut costs to preserve the original ROI' },
     ],

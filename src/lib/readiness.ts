@@ -1,8 +1,8 @@
 import type { Attempt, Domain, TaskStat } from '../types'
 import type { EcoTask } from '../data/ecoTasks'
 
-/** ECO 2026 exam weighting by domain. */
-export const DOMAIN_WEIGHTS: Record<Domain, number> = { people: 0.42, process: 0.5, business: 0.08 }
+/** ECO 2026 exam weighting by domain (People 33%, Process 41%, Business Environment 26%). */
+export const DOMAIN_WEIGHTS: Record<Domain, number> = { people: 0.33, process: 0.41, business: 0.26 }
 
 /** Target accuracy per domain that we consider "exam ready". */
 export const TARGET_PCT = 75

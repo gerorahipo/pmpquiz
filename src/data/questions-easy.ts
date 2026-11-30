@@ -37,7 +37,7 @@ export const EASY_QUESTIONS: Question[] = [
       },
       { fr: 'Prioriser les risques du projet', en: 'Prioritize project risks' },
       { fr: 'Affecter les ressources aux activités', en: 'Assign resources to activities' },
-      { fr: 'Évaluer la performance des fournisseurs', en: 'Evaluate supplier performance' },
+      { fr: "Évaluer la performance des fournisseurs et de leurs sous-traitants", en: "Evaluate the performance of suppliers and their subcontractors" },
     ],
     correct: 0,
     explanation: {
@@ -163,7 +163,7 @@ export const EASY_QUESTIONS: Question[] = [
       },
       { fr: 'Il est répétitif et continu', en: 'It is repetitive and continuous' },
       { fr: 'Il ne nécessite pas de budget', en: 'It requires no budget' },
-      { fr: 'Il est toujours réalisé en interne', en: 'It is always performed in-house' },
+      { fr: "Il est toujours réalisé en interne par les équipes de l'organisation", en: "It is always carried out in-house by the organization’s teams" },
     ],
     correct: 0,
     explanation: {

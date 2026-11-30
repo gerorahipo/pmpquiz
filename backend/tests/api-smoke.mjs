@@ -1,0 +1,99 @@
+/**
+ * API smoke test (content, auth, quiz data, profile). Creates and deletes a throwaway account.
+ *   node backend/tests/api-smoke.mjs            # against the local DDEV API
+ *   API_URL=https://... node backend/tests/api-smoke.mjs
+ */
+// Local DDEV uses a self-signed certificate; set API_INSECURE=0 to enforce verification.
+if (process.env.API_INSECURE !== '0') process.env.NODE_TLS_REJECT_UNAUTHORIZED = '0'
+const A = (process.env.API_URL || 'https://pmpquiz-api.ddev.site:5174').replace(/\/$/, '')
+let pass = 0, fail = 0
+const ok = (name, cond, extra = '') => { cond ? pass++ : fail++; console.log(`${cond ? 'PASS' : 'FAIL'}  ${name}${extra ? '  — ' + extra : ''}`) }
+async function call(method, path, body, token) {
+  const r = await fetch(A + path, { method, headers: { ...(body !== undefined ? { 'Content-Type': 'application/json' } : {}), ...(token ? { Authorization: 'Bearer ' + token } : {}) }, body: body !== undefined ? JSON.stringify(body) : undefined })
+  const text = (await r.text()).replace(/^﻿/, '')
+  let json = null; try { json = JSON.parse(text) } catch {}
+  return { status: r.status, json, headers: r.headers }
+}
+
+// health + CORS
+ok('health', (await call('GET', '/api/health')).json?.status === 'ok')
+const pre = await fetch(A + '/api/profile', { method: 'OPTIONS', headers: { Origin: 'http://localhost:5183', 'Access-Control-Request-Method': 'PUT', 'Access-Control-Request-Headers': 'authorization,content-type' } })
+ok('CORS preflight 204 + PUT allowed', pre.status === 204 && /PUT/.test(pre.headers.get('access-control-allow-methods') || ''))
+
+// content
+const easy = (await call('GET', '/api/questions?mode=easy')).json
+ok('easy 10-15 questions', easy.length >= 10 && easy.length <= 15, String(easy.length))
+ok('medium 50', (await call('GET', '/api/questions?mode=medium')).json.length === 50)
+ok('expert 120', (await call('GET', '/api/questions?mode=expert')).json.length === 120)
+const exam = (await call('GET', '/api/questions?mode=exam')).json
+const dom = {}; exam.forEach((q) => (dom[q.domain] = (dom[q.domain] || 0) + 1))
+ok('exam 180 questions', exam.length === 180, String(exam.length))
+ok('exam split 60/74/46 (33/41/26 %)', dom.people === 60 && dom.process === 74 && dom.business === 46, JSON.stringify(dom))
+ok('exam has no duplicate ids', new Set(exam.map((q) => q.id)).size === exam.length)
+const byIds = (await call('GET', '/api/questions?ids=xp01,xp03,xd19,nope')).json
+ok('ids filter returns existing only', byIds.length === 3)
+ok('options carry notes', byIds.some((q) => q.options.some((o) => o.note && o.note.fr && o.note.en)))
+const task = (await call('GET', '/api/questions?task=process-06&limit=60')).json
+ok('task filter (process-06) returns only that task', task.length >= 40 && task.every((q) => q.ecoTask === 'process-06'), String(task.length))
+const all = (await call('GET', '/api/questions')).json
+ok('all questions = 454', all.length === 454, String(all.length))
+ok('every question valid (correct idx, fr/en, ≥2 options)', all.every((q) => q.options.length >= 2 && q.correct < q.options.length && q.question.fr && q.question.en && q.explanation.fr && q.explanation.en))
+ok('concepts 41', (await call('GET', '/api/concepts')).json.length === 41)
+ok('glossary 151', (await call('GET', '/api/glossary')).json.length === 151)
+ok('eco-tasks 35', (await call('GET', '/api/eco-tasks')).json.length === 35)
+
+// auth
+const email = `apitest.${Date.now()}@example.test`
+const reg = await call('POST', '/api/auth/register', { email, password: 'password123' })
+ok('register 201 + token', reg.status === 201 && !!reg.json?.token)
+ok('register duplicate 409', (await call('POST', '/api/auth/register', { email, password: 'password123' })).status === 409)
+ok('register bad email 422', (await call('POST', '/api/auth/register', { email: 'nope', password: 'password123' })).status === 422)
+ok('register short password 422', (await call('POST', '/api/auth/register', { email: 'x' + email, password: 'short' })).status === 422)
+ok('login wrong password 401', (await call('POST', '/api/auth/login', { email, password: 'wrongwrong' })).status === 401)
+let token = reg.json.token
+const login = await call('POST', '/api/auth/login', { email, password: 'password123' })
+ok('login ok', login.status === 200 && !!login.json.token)
+const me = await call('GET', '/api/auth/me', undefined, token)
+ok('me returns user with displayName/createdAt keys', me.status === 200 && 'displayName' in me.json.user && !!me.json.user.createdAt)
+ok('protected route without token 401', (await call('GET', '/api/attempts')).status === 401)
+ok('protected route with bad token 401', (await call('GET', '/api/attempts', undefined, 'garbage')).status === 401)
+
+// quiz data
+const att = await call('POST', '/api/attempts', { mode: 'exam', total: 180, correct: 126, durationSec: 5000, domains: { people: { total: 60, correct: 45 }, process: { total: 74, correct: 50 }, business: { total: 46, correct: 31 } } }, token)
+ok('create attempt', att.status === 201 || att.status === 200, String(att.status))
+const list = await call('GET', '/api/attempts', undefined, token)
+ok('list attempts', Array.isArray(list.json) && list.json.length === 1 && list.json[0].correct === 126)
+const qid = all.find((q) => q.ecoTask === 'process-04').id
+ok('record wrong answer', (await call('POST', '/api/answers', { questionId: qid, correct: false }, token)).status < 300)
+ok('record right answer', (await call('POST', '/api/answers', { questionId: all[3].id, correct: true }, token)).status < 300)
+const stats = await call('GET', '/api/task-stats', undefined, token)
+ok('task-stats has entries', Array.isArray(stats.json) && stats.json.length >= 2)
+const allMissed = await call('GET', '/api/review/all', undefined, token)
+ok('review/all lists the missed question', allMissed.json.some((m) => m.question.id === qid))
+ok('review/due is an array', Array.isArray((await call('GET', '/api/review/due', undefined, token)).json))
+
+// profile
+const nm = await call('PUT', '/api/profile', { displayName: 'Test User' }, token)
+ok('profile: update name', nm.json?.user?.displayName === 'Test User')
+ok('profile: name too long 422', (await call('PUT', '/api/profile', { displayName: 'x'.repeat(81) }, token)).status === 422)
+ok('profile: email change wrong password 403', (await call('PUT', '/api/profile/email', { email: 'n.' + email, password: 'bad' }, token)).status === 403)
+const em = await call('PUT', '/api/profile/email', { email: 'n.' + email, password: 'password123' }, token)
+ok('profile: email change ok + new token', em.status === 200 && !!em.json.token && em.json.user.email === 'n.' + email)
+token = em.json.token
+ok('profile: password same 422', (await call('PUT', '/api/profile/password', { currentPassword: 'password123', newPassword: 'password123' }, token)).status === 422)
+ok('profile: password wrong current 403', (await call('PUT', '/api/profile/password', { currentPassword: 'nope', newPassword: 'newpass456' }, token)).status === 403)
+ok('profile: password change ok', (await call('PUT', '/api/profile/password', { currentPassword: 'password123', newPassword: 'newpass456' }, token)).status === 200)
+ok('profile: old password no longer works', (await call('POST', '/api/auth/login', { email: 'n.' + email, password: 'password123' })).status === 401)
+ok('profile: new password works', (await call('POST', '/api/auth/login', { email: 'n.' + email, password: 'newpass456' })).status === 200)
+const ex = await call('GET', '/api/profile/export', undefined, token)
+ok('profile: export includes attempts+missed+stats', ex.json.attempts.length === 1 && ex.json.missedQuestions.length >= 1 && ex.json.taskStats.length >= 2)
+ok('profile: reset progress wrong pwd 403', (await call('DELETE', '/api/profile/progress', { password: 'x' }, token)).status === 403)
+ok('profile: reset progress ok', (await call('DELETE', '/api/profile/progress', { password: 'newpass456' }, token)).status === 200)
+ok('profile: progress is empty after reset', (await call('GET', '/api/attempts', undefined, token)).json.length === 0 && (await call('GET', '/api/task-stats', undefined, token)).json.length === 0)
+ok('profile: delete wrong pwd 403', (await call('DELETE', '/api/profile', { password: 'x' }, token)).status === 403)
+ok('profile: delete ok 204', (await call('DELETE', '/api/profile', { password: 'newpass456' }, token)).status === 204)
+ok('profile: login after delete 401', (await call('POST', '/api/auth/login', { email: 'n.' + email, password: 'newpass456' })).status === 401)
+ok('unknown route 404', (await call('GET', '/api/does-not-exist')).status === 404)
+
+console.log(`\n${pass} passed, ${fail} failed`)
+process.exit(fail ? 1 : 0)

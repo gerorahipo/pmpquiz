@@ -45,10 +45,10 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
       en: 'Two mutually exclusive projects have the same ROI of 30%, but project A invests €200,000 and project B €2,000,000. The sponsor wants to maximize the financial value created for the organization. Which indicator is the most relevant to separate them?',
     },
     options: [
-      { fr: 'Le délai de récupération (payback)', en: 'Payback period' },
+      { fr: "Le délai de récupération (payback), qui indique la vitesse de retour de la mise", en: "Payback period, which indicates how fast the outlay is recovered" },
       { fr: "La VAN (NPV) : elle exprime la valeur créée en montant, actualisée", en: "NPV: it expresses the value created in monetary terms, discounted" },
       { fr: 'Un second calcul de ROI avec une autre formule', en: 'A second ROI calculation with another formula' },
-      { fr: "Le coût réel (AC) déjà engagé", en: 'Actual cost (AC) already incurred' },
+      { fr: "Le coût réel (AC) déjà engagé sur chacun des deux projets", en: "Actual cost (AC) already incurred on each of the two projects" },
     ],
     correct: 1,
     explanation: {
@@ -108,10 +108,10 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
       en: 'A project costs €100,000 today and generates €60,000 at the end of year 1 and €60,000 at the end of year 2. Discount rate: 10%. What is approximately the NPV and what decision follows?',
     },
     options: [
-      { fr: "+20 000 € : accepter", en: '+€20,000: accept' },
-      { fr: "−40 000 € : rejeter", en: '−€40,000: reject' },
+      { fr: "+20 000 € : accepter, puisque la somme des bénéfices dépasse l'investissement", en: "+€20,000: accept, since total benefits exceed the investment" },
+      { fr: "−40 000 € : rejeter, car l'investissement n'est pas remboursé", en: "−€40,000: reject, since the investment is not repaid" },
       { fr: "+4 100 € environ : accepter, marge mince", en: "About +€4,100: accept, thin margin" },
-      { fr: "+120 000 € : accepter", en: '+€120,000: accept' },
+      { fr: "+120 000 € : accepter, la VAN étant égale à la somme des bénéfices", en: "+€120,000: accept, NPV being equal to the sum of the benefits" },
     ],
     correct: 2,
     explanation: {
@@ -121,7 +121,7 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xb06',
-    domain: 'business',
+    domain: 'process',
     difficulty: 'medium',
     ecoTask: 'process-05',
     question: {
@@ -150,10 +150,10 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
       en: 'The project manager is writing the cost management plan. What should it mainly define?',
     },
     options: [
-      { fr: "Le coût exact de chaque activité du projet", en: 'The exact cost of each project activity' },
+      { fr: "Le coût exact de chaque activité du projet, calculé et figé dès la planification", en: "The exact cost of every project activity, calculated and frozen during planning" },
       { fr: "Les règles d'estimation, de budgétisation, de suivi et de maîtrise des coûts (seuils, précision, formats)", en: "The rules for estimating, budgeting, monitoring and controlling costs (thresholds, accuracy, formats)" },
-      { fr: "Les bénéfices attendus du business case", en: 'The business case’s expected benefits' },
-      { fr: "Les coûts réels déjà engagés", en: 'The actual costs already incurred' },
+      { fr: "Les bénéfices attendus du business case et la valeur que le projet doit créer", en: "The business case’s expected benefits and the value the project must create" },
+      { fr: "Les coûts réels déjà engagés, mis à jour chaque semaine par le chef de projet", en: "Actual costs already incurred, updated weekly by the project manager" },
     ],
     correct: 1,
     explanation: {
@@ -192,9 +192,9 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
       en: 'A risk already in the risk register, with a planned response, occurs and costs €30,000. A completely unforeseen event occurs at the same time and costs €50,000. Which reserves are used?',
     },
     options: [
-      { fr: "Les deux sont couverts par la réserve de gestion, sans autre formalité", en: 'Both are covered by the management reserve with no further formality' },
-      { fr: "Les deux sont couverts par la réserve pour aléas", en: 'Both are covered by the contingency reserve' },
-      { fr: "30 000 € par la réserve de gestion, 50 000 € par la réserve pour aléas", en: '€30,000 from management reserve, €50,000 from contingency' },
+      { fr: "Les deux sont couverts par la réserve de gestion, sans autre formalité", en: 'Both are covered by the management reserve with no further formality', note: { fr: "Le risque identifié relève de la réserve pour aléas, pas de la réserve de gestion.", en: "The identified risk falls under contingency, not management reserve." } },
+      { fr: "Les deux sont couverts par la réserve pour aléas", en: 'Both are covered by the contingency reserve', note: { fr: "L'événement imprévu ne se finance pas par la réserve pour aléas, réservée aux risques identifiés.", en: "The unforeseen event is not funded by contingency, which is for identified risks." } },
+      { fr: "30 000 € par la réserve de gestion, 50 000 € par la réserve pour aléas", en: '€30,000 from management reserve, €50,000 from contingency', note: { fr: "C'est inversé : l'identifié va en aléas, l'imprévu en réserve de gestion.", en: "It is reversed: identified goes to contingency, unforeseen to management reserve." } },
       { fr: "30 k€ en réserve pour aléas (risque identifié) ; 50 k€ en réserve de gestion, avec approbation", en: "€30k from contingency (identified risk); €50k from management reserve, with approval" },
     ],
     correct: 3,
@@ -213,10 +213,10 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
       en: 'In a feasibility study, scope is barely sketched and a financial envelope must be estimated very early. Which type of estimate is appropriate, with what typical uncertainty range?',
     },
     options: [
-      { fr: "Estimation définitive, −5 % à +10 %", en: 'Definitive estimate, −5% to +10%' },
-      { fr: "Estimation budgétaire, −10 % à +25 %", en: 'Budget estimate, −10% to +25%' },
+      { fr: "Estimation définitive, avec une fourchette de −5 % à +10 %", en: "Definitive estimate, with a range of −5% to +10%" },
+      { fr: "Estimation budgétaire, avec une fourchette de −10 % à +25 %", en: "Budget estimate, with a range of −10% to +25%" },
       { fr: "Estimation d'ordre de grandeur (ROM), ≈ −25 % à +75 %", en: "Rough order of magnitude (ROM), ≈ −25% to +75%" },
-      { fr: "Estimation de contrôle, ±1 %", en: 'Control estimate, ±1%' },
+      { fr: "Estimation de contrôle, avec une précision de ±1 % seulement", en: "Control estimate, with an accuracy of only ±1%" },
     ],
     correct: 2,
     explanation: {
@@ -277,9 +277,9 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
     },
     options: [
       { fr: "La réconciliation des limites de financement : replanifier le travail pour lisser les dépenses", en: "Funding limit reconciliation: reschedule work to smooth spending" },
-      { fr: "L'analyse des tendances", en: 'Trend analysis' },
-      { fr: "L'analyse du coût de la qualité", en: 'Cost of quality analysis' },
-      { fr: "L'estimation paramétrique", en: 'Parametric estimating' },
+      { fr: "L'analyse des tendances, pour projeter l'évolution des dépenses à partir des écarts passés du projet", en: "Trend analysis, to project spending from the project’s past variances" },
+      { fr: "L'analyse du coût de la qualité, pour arbitrer entre prévention et défaillances", en: "Cost of quality analysis, to balance prevention against failures" },
+      { fr: "L'estimation paramétrique, pour recalculer les coûts à partir de ratios historiques", en: "Parametric estimating, to recompute costs from historical ratios" },
     ],
     correct: 0,
     explanation: {
@@ -297,7 +297,7 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
       en: 'In the cost of quality (COQ), which of these items is a cost of non-conformance?',
     },
     options: [
-      { fr: "La formation des équipes aux normes de qualité", en: 'Training teams on quality standards' },
+      { fr: "La formation des équipes aux normes de qualité applicables au projet", en: "Training teams on the quality standards applicable to the project" },
       { fr: "Les inspections et audits planifiés", en: 'Planned inspections and audits' },
       { fr: "Les reprises de travail et réclamations sous garantie", en: "Rework and warranty claims" },
       { fr: "La conception de procédures de test", en: 'Designing test procedures' },
@@ -318,10 +318,10 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
       en: 'A year after budget approval, a new auditor questions the assumptions behind a €250,000 estimate. Which element of the file best allows justifying and revising this estimate?',
     },
     options: [
-      { fr: "Le registre des risques", en: 'The risk register' },
+      { fr: "Le registre des risques, qui liste les menaces et les opportunités identifiées pour le projet", en: "The risk register, which lists the threats and opportunities identified for the project" },
       { fr: "La base des estimations : méthode, hypothèses, contraintes et niveau de confiance", en: "The basis of estimates: method, assumptions, constraints and confidence level" },
-      { fr: "Le journal des problèmes", en: 'The issue log' },
-      { fr: "Le rapport d'avancement mensuel", en: 'The monthly status report' },
+      { fr: "Le journal des problèmes, qui trace les événements survenus et leur résolution", en: "The issue log, which tracks events that occurred and their resolution" },
+      { fr: "Le rapport d'avancement mensuel, qui compare le réalisé au prévu à date", en: "The monthly status report, which compares actuals to plan to date" },
     ],
     correct: 1,
     explanation: {
@@ -402,10 +402,10 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
       en: 'The project’s cumulative CPI is 0.98 and the sponsor finds that acceptable. However, the CPI of the last three periods is 0.89, 0.85 and 0.81. What is the best response from the project manager?',
     },
     options: [
-      { fr: "Confirmer : un CPI cumulé proche de 1 signifie que le budget est maîtrisé", en: 'Confirm: a cumulative CPI near 1 means the budget is under control' },
+      { fr: "Confirmer : un CPI cumulé proche de 1 signifie que le budget est maîtrisé", en: 'Confirm: a cumulative CPI near 1 means the budget is under control', note: { fr: "Un CPI cumulé proche de 1 lisse l'histoire et masque une dérive récente.", en: "A cumulative CPI near 1 smooths history and masks a recent drift." } },
       { fr: "Signaler la dégradation récente, la prolonger pour réviser l'EAC et en analyser les causes", en: "Flag the recent deterioration, extrapolate it to revise the EAC and analyze the causes" },
-      { fr: "Remplacer la référence des coûts par les coûts réels", en: 'Replace the cost baseline with actual costs' },
-      { fr: "Utiliser la réserve de gestion pour remonter le CPI", en: 'Use management reserve to bring the CPI back up' },
+      { fr: "Remplacer la référence des coûts par les coûts réels", en: 'Replace the cost baseline with actual costs', note: { fr: "La baseline ne se remplace pas par les coûts réels : elle sert de référence de mesure.", en: "The baseline is not replaced by actuals: it is the measurement reference." } },
+      { fr: "Utiliser la réserve de gestion pour remonter le CPI", en: 'Use management reserve to bring the CPI back up', note: { fr: "Les réserves ne corrigent pas un indicateur : elles couvrent des risques, pas une dérive de performance.", en: "Reserves do not fix an indicator: they cover risks, not a performance drift." } },
     ],
     correct: 1,
     explanation: {
@@ -423,10 +423,10 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
       en: 'A forecast shows an 8% budget overrun. To cover it, a project manager considers drawing directly from the management reserve. What is the right approach?',
     },
     options: [
-      { fr: "Prélever la somme : il s'agit d'un budget du projet", en: 'Draw the amount: it is project budget' },
+      { fr: "Prélever la somme dans la réserve : il s'agit d'un budget du projet, donc à sa disposition", en: "Draw the amount from the reserve: it is project budget, so at its disposal", note: { fr: "La réserve de gestion est hors baseline : l'utiliser exige une approbation.", en: "Management reserve is outside the baseline: using it requires approval." } },
       { fr: "Analyser les options, puis obtenir l'approbation du sponsor/de la gouvernance et mettre à jour la baseline par la maîtrise des changements", en: "Analyze options, then obtain sponsor/governance approval and update the baseline through change control" },
-      { fr: "Réduire discrètement la qualité des livrables pour compenser", en: 'Quietly reduce deliverable quality to compensate' },
-      { fr: "Attendre la fin du projet pour régulariser", en: 'Wait until the project ends to regularize' },
+      { fr: "Réduire discrètement la qualité des livrables pour compenser le dépassement prévu", en: "Quietly reduce deliverable quality to offset the forecast overrun", note: { fr: "Dégrader la qualité en silence est contraire à l'éthique et crée une dette cachée.", en: "Silently degrading quality is unethical and creates hidden debt." } },
+      { fr: "Attendre la fin du projet pour régulariser le dépassement avec la direction financière", en: "Wait until project end to regularize the overrun with the finance department", note: { fr: "Attendre la clôture laisse le dépassement grossir sans traitement ni information.", en: "Waiting until closure lets the overrun grow with no handling or reporting." } },
     ],
     correct: 1,
     explanation: {
@@ -444,10 +444,10 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
       en: 'Actual spending regularly exceeds the cost baseline. What is the goal of the Control Costs process in this situation?',
     },
     options: [
-      { fr: "Réduire systématiquement toutes les dépenses", en: 'Systematically reduce all spending' },
-      { fr: "Remplacer immédiatement la référence des coûts par les coûts réels", en: 'Immediately replace the cost baseline with actual costs' },
+      { fr: "Réduire systématiquement toutes les dépenses du projet pour revenir à la baseline", en: "Systematically reduce all project spending to return to the baseline" },
+      { fr: "Remplacer immédiatement la référence des coûts par les coûts réels constatés", en: "Immediately replace the cost baseline with the actual costs observed" },
       { fr: "Surveiller les coûts, identifier et analyser les écarts, puis recommander des actions ou changements", en: "Monitor costs, identify and analyze variances, then recommend actions or changes" },
-      { fr: "Supprimer les réserves pour rétablir l'équilibre", en: 'Remove the reserves to restore balance' },
+      { fr: "Supprimer les réserves restantes pour rétablir l'équilibre budgétaire du projet", en: "Remove the remaining reserves to restore the project’s budget balance" },
     ],
     correct: 2,
     explanation: {
@@ -486,10 +486,10 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
       en: 'Midway through a project, management cuts the remaining funding envelope by 15%. What is the project manager’s best approach?',
     },
     options: [
-      { fr: "Réduire de 15 % tous les lots de travaux de façon uniforme", en: 'Cut every work package uniformly by 15%' },
+      { fr: "Réduire de 15 % tous les lots de travaux de façon uniforme pour rester équitable", en: "Cut every work package uniformly by 15% to stay fair", note: { fr: "Une coupe uniforme détruit de la valeur : elle ne tient pas compte des priorités.", en: "A uniform cut destroys value: it ignores priorities." } },
       { fr: "Analyser les options (périmètre, échéancier, qualité) et leurs impacts, puis les soumettre aux décideurs via la maîtrise des changements", en: "Analyze the options (scope, schedule, quality) and their impacts, then submit them to decision-makers through change control" },
-      { fr: "Continuer comme prévu et attendre le dépassement", en: 'Carry on as planned and wait for the overrun' },
-      { fr: "Arrêter immédiatement le projet", en: 'Stop the project immediately' },
+      { fr: "Continuer comme prévu et attendre le dépassement avant de réagir auprès de la direction", en: "Carry on as planned and wait for the overrun before reacting with management", note: { fr: "Ignorer la contrainte mène droit au dépassement et prive les décideurs d'options.", en: "Ignoring the constraint leads straight to an overrun and deprives decision-makers of options." } },
+      { fr: "Arrêter immédiatement le projet puisque l'enveloppe initiale n'est plus respectée", en: "Stop the project immediately since the initial envelope is no longer respected", note: { fr: "Arrêter le projet sans analyse est disproportionné : il existe d'autres arbitrages.", en: "Stopping the project without analysis is disproportionate: other trade-offs exist." } },
     ],
     correct: 1,
     explanation: {
@@ -507,10 +507,10 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
       en: 'A team spread over four time zones holds all its meetings at 8 a.m. (headquarters time). Colleagues in Asia join at 10 p.m. and feel disadvantaged; participation drops, although objectives are still met. What should the project manager do?',
     },
     options: [
-      { fr: "Maintenir l'horaire : les objectifs sont atteints", en: 'Keep the schedule: objectives are being met' },
+      { fr: "Maintenir l'horaire actuel : les objectifs de l'équipe sont atteints malgré tout", en: "Keep the current schedule: the team’s objectives are being met anyway" },
       { fr: "Alterner les horaires, partager l'inconfort équitablement et privilégier l'asynchrone quand c'est possible", en: "Rotate meeting times, share the inconvenience fairly and favor asynchronous work where possible" },
       { fr: "Demander aux équipes d'Asie de s'adapter car le client est au siège", en: 'Ask the Asian teams to adapt because the client is at headquarters' },
-      { fr: "Supprimer toutes les réunions communes", en: 'Eliminate all joint meetings' },
+      { fr: "Supprimer toutes les réunions communes pour ne plus pénaliser personne", en: "Eliminate all joint meetings so as not to penalize anyone" },
     ],
     correct: 1,
     explanation: {
@@ -550,9 +550,9 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
     },
     options: [
       { fr: "Définir ensemble des règles : canaux, délais de réponse, disponibilités et protocole d'urgence", en: "Agree on ground rules together: channels, response times, availability and an urgency protocol" },
-      { fr: "Envoyer un rappel général chaque matin", en: 'Send a general reminder every morning' },
-      { fr: "Sanctionner publiquement les personnes qui répondent tard", en: 'Publicly sanction those who reply late' },
-      { fr: "Imposer l'usage d'un seul outil, sans discussion", en: 'Mandate a single tool, without discussion' },
+      { fr: "Envoyer un rappel général chaque matin pour demander de répondre plus vite", en: "Send a general reminder every morning asking people to reply faster" },
+      { fr: "Sanctionner publiquement les personnes qui répondent tard aux messages urgents", en: "Publicly sanction those who reply late to urgent messages" },
+      { fr: "Imposer l'usage d'un seul outil de messagerie, sans en discuter avec l'équipe", en: "Mandate a single messaging tool, without discussing it with the team" },
     ],
     correct: 0,
     explanation: {
@@ -570,10 +570,10 @@ export const COST_ADVANCED_QUESTIONS: Question[] = [
       en: 'Remote members of a hybrid project feel less recognized than headquarters staff: they receive less informal information and are rarely credited for successes. What is the project manager’s best action?',
     },
     options: [
-      { fr: "Leur demander de venir davantage au siège", en: 'Ask them to come to headquarters more often' },
-      { fr: "Ne rien changer : c'est inhérent au travail à distance", en: 'Change nothing: it is inherent to remote work' },
+      { fr: "Leur demander de venir plus souvent au siège pour être mieux reconnus", en: "Ask them to come to headquarters more often to be better recognized" },
+      { fr: "Ne rien changer : ce ressenti est inhérent au travail à distance et inévitable", en: "Change nothing: this feeling is inherent to remote work and unavoidable" },
       { fr: "Des échanges individuels réguliers, une information ouverte à tous et une reconnaissance visible et équitable", en: "Regular one-to-ones, information open to all and visible, fair recognition" },
-      { fr: "Réserver les décisions importantes aux personnes présentes au siège", en: 'Reserve important decisions for people at headquarters' },
+      { fr: "Réserver les décisions importantes aux personnes présentes au siège pour aller vite", en: "Reserve important decisions for people at headquarters to move fast" },
     ],
     correct: 2,
     explanation: {

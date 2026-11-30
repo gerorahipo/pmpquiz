@@ -41,9 +41,9 @@ export const FOUNDATIONS_PLANNING_QUESTIONS: Question[] = [
     },
     options: [
       { fr: "Le Centre d'Excellence Agile (CoE)", en: "The Agile Center of Excellence (CoE)" },
-      { fr: 'Le PMO directif', en: 'The directive PMO' },
-      { fr: 'Le PMO de contrôle', en: 'The controlling PMO' },
-      { fr: 'Le PMO de soutien', en: 'The supportive PMO' },
+      { fr: "Le PMO directif, qui prend en charge la gestion des projets", en: "The directive PMO, which takes over project management" },
+      { fr: "Le PMO de contrôle, qui impose la conformité aux standards", en: "The controlling PMO, which enforces compliance with standards" },
+      { fr: "Le PMO de soutien, qui fournit des gabarits et des bonnes pratiques", en: "The supportive PMO, which provides templates and good practices" },
     ],
     correct: 0,
     explanation: {

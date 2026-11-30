@@ -83,7 +83,7 @@ export const COMPLIANCE_REQUIREMENTS_QUESTIONS: Question[] = [
     },
     options: [
       { fr: "À plusieurs étapes, en continu, et avant la fin du projet", en: "At several stages, continuously, and before project end" },
-      { fr: "Uniquement à la toute fin du projet, lors de la clôture", en: 'Only at the very end of the project, during closure' },
+      { fr: "Uniquement à la toute fin du projet, lors de la clôture, par un audit final", en: "Only at the very end of the project, at closure, through a final audit" },
       { fr: "Uniquement au lancement du projet", en: 'Only at project kickoff' },
       { fr: "Seulement si un incident de conformité est signalé", en: 'Only if a compliance incident is reported' },
     ],
@@ -192,7 +192,7 @@ export const COMPLIANCE_REQUIREMENTS_QUESTIONS: Question[] = [
     },
     options: [
       { fr: "La Définition de « Prêt » (DoR) n'était pas remplie avant de démarrer le travail", en: 'The Definition of Ready (DoR) was not fulfilled before starting the work' },
-      { fr: "La Définition de « Terminé » (DoD) n'a pas été respectée en fin de sprint", en: 'The Definition of Done (DoD) was not honored at the end of the sprint' },
+      { fr: "La Définition de « Terminé » (DoD) n'a pas été respectée en toute fin de sprint", en: "The Definition of Done (DoD) was not respected at the very end of the sprint" },
       { fr: "Le modèle de Kano n'a pas été appliqué à ce récit utilisateur", en: 'The Kano model was not applied to this user story' },
       { fr: "L'OKR du trimestre n'a pas été correctement défini", en: 'The quarter’s OKR was not correctly defined' },
     ],

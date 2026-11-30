@@ -28,7 +28,7 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
       { fr: "Laisser faire : les estimations serviront de base pour définir les activités manquantes", en: 'Let them continue: the estimates will help define the missing activities' },
       { fr: "Terminer la définition des activités et leur séquencement avant de poursuivre les estimations", en: "Finish defining and sequencing the activities before continuing the estimates" },
       { fr: "Lancer l'analyse du chemin critique avec les estimations disponibles", en: 'Start critical path analysis with the estimates available' },
-      { fr: "Établir tout de suite la référence de base de l'échéancier pour stabiliser la planification", en: 'Immediately set the schedule baseline to stabilize planning' },
+      { fr: "Établir tout de suite la référence de base de l'échéancier pour stabiliser rapidement la planification", en: "Immediately set the schedule baseline to quickly stabilize planning" },
     ],
     correct: 1,
     explanation: {
@@ -46,9 +46,9 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
       en: 'On an integration project, several activities depend on a partner’s specifications, which will not be available for three months. The project manager must still produce a schedule that can be approved. What is the best approach?',
     },
     options: [
-      { fr: "Suspendre toute la planification jusqu'à la réception des spécifications", en: 'Suspend all planning until the specifications arrive' },
-      { fr: "Estimer les activités concernées avec les durées les plus pessimistes", en: 'Estimate the affected activities with the most pessimistic durations' },
-      { fr: "Retirer ces activités de l'échéancier jusqu'à leur clarification", en: 'Remove those activities from the schedule until clarified' },
+      { fr: "Suspendre toute la planification jusqu'à la réception des spécifications du partenaire", en: "Suspend all planning until the partner’s specifications are received" },
+      { fr: "Estimer les activités concernées avec les durées les plus pessimistes possibles", en: "Estimate the affected activities with the most pessimistic durations possible" },
+      { fr: "Retirer ces activités de l'échéancier jusqu'à leur clarification complète", en: "Remove those activities from the schedule until fully clarified" },
       { fr: "Détailler le proche et connu, planifier le lointain en macro et le détailler plus tard (planification progressive)", en: "Detail the near and known, plan the distant at a high level and detail it later (rolling wave)" },
     ],
     correct: 3,
@@ -90,7 +90,7 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
     options: [
       { fr: 'Fin à début (FS) sans décalage', en: 'Finish-to-start (FS) with no offset' },
       { fr: 'Début à début (SS) avec un décalage (lag) de 2 jours', en: 'Start-to-start (SS) with a 2-day lag' },
-      { fr: 'Fin à fin (FF) avec une avance (lead) de 2 jours', en: 'Finish-to-finish (FF) with a 2-day lead' },
+      { fr: "Fin à fin (FF) avec une avance (lead) de 2 jours sur le relevé topographique", en: "Finish-to-finish (FF) with a 2-day lead on the land survey" },
       { fr: 'Début à fin (SF) avec un décalage de 2 jours', en: 'Start-to-finish (SF) with a 2-day lag' },
     ],
     correct: 1,
@@ -130,10 +130,10 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
       en: 'A software team always builds the UI before the API "because that is their habit", although no technical constraint requires it. The sponsor asks to shorten the schedule. What can the project manager conclude?',
     },
     options: [
-      { fr: "C'est une dépendance obligatoire qu'il faut respecter", en: 'It is a mandatory dependency that must be respected' },
-      { fr: "C'est une dépendance externe qui nécessite l'accord d'un tiers", en: 'It is an external dependency requiring a third party’s approval' },
+      { fr: "C'est une dépendance obligatoire qu'il faut impérativement respecter dans le réseau", en: "It is a mandatory dependency that must be respected in the network" },
+      { fr: "C'est une dépendance externe qui nécessite l'accord préalable d'un tiers", en: "It is an external dependency that requires a third party’s prior consent" },
       { fr: "C'est une dépendance discrétionnaire : on peut la revoir (parallélisation) en mesurant les risques", en: "It is a discretionary dependency: it can be revisited (parallelizing) after weighing the risks" },
-      { fr: "C'est une contrainte de ressources, donc on ne peut rien changer", en: 'It is a resource constraint, so nothing can change' },
+      { fr: "C'est une contrainte de ressources, donc il n'est pas possible de rien changer", en: "It is a resource constraint, so nothing can be changed" },
     ],
     correct: 2,
     explanation: {
@@ -173,7 +173,7 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
     },
     options: [
       { fr: 'Début à fin (SF) : la fin de l\'ancien dépend du démarrage du nouveau', en: 'Start-to-finish (SF): the old system’s finish depends on the new one’s start' },
-      { fr: 'Fin à début (FS) : le nouveau démarre quand l\'ancien est arrêté', en: 'Finish-to-start (FS): the new one starts when the old one stops' },
+      { fr: "Fin à début (FS) : le nouveau système démarre quand l'ancien est complètement arrêté", en: "Finish-to-start (FS): the new system starts when the old one is fully stopped" },
       { fr: 'Début à début (SS) : les deux démarrent ensemble', en: 'Start-to-start (SS): both start together' },
       { fr: 'Fin à fin (FF) : les deux se terminent ensemble', en: 'Finish-to-finish (FF): both finish together' },
     ],
@@ -193,10 +193,10 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
       en: 'On a renovation job, painting may start two days before plastering is fully finished. Which scheduling technique represents this?',
     },
     options: [
-      { fr: 'Un décalage (lag) de 2 jours', en: 'A 2-day lag' },
+      { fr: "Un décalage (lag) de 2 jours entre l'enduit et la peinture", en: "A 2-day lag between plastering and painting" },
       { fr: "Une avance (lead) de 2 jours en fin à début", en: "A 2-day lead on finish-to-start" },
-      { fr: 'Une marge libre de 2 jours', en: 'Two days of free float' },
-      { fr: 'Un jalon intermédiaire', en: 'An intermediate milestone' },
+      { fr: "Une marge libre de 2 jours sur l'activité d'enduit", en: "Two days of free float on the plastering activity" },
+      { fr: "Un jalon intermédiaire placé deux jours avant la fin de l'enduit", en: "An intermediate milestone placed two days before plastering ends" },
     ],
     correct: 1,
     explanation: {
@@ -382,7 +382,7 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
       en: 'An engineer is assigned to two parallel activities for two weeks (over-allocation). Each activity has float, and the project end date must not change. Which resource-management technique fits best?',
     },
     options: [
-      { fr: "Le nivellement des ressources, qui accepte de décaler la date de fin si besoin", en: 'Resource leveling, which accepts moving the end date if needed' },
+      { fr: "Le nivellement des ressources, qui accepte de décaler la date de fin si besoin est", en: "Resource leveling, which accepts moving the end date if needed" },
       { fr: "Le lissage : ajuster les activités dans leur marge sans toucher à la date de fin", en: "Smoothing: adjust activities within their float without touching the end date" },
       { fr: "La compression par ajout de ressources (crashing)", en: 'Crashing' },
       { fr: "La suppression de l'une des deux activités", en: 'Removing one of the two activities' },
@@ -403,10 +403,10 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
       en: 'Midway through a project, SPI is 1.06. Yet a critical-path activity is already five days late; the overall lead comes from non-critical packages finished early. The sponsor says "SPI is above 1, all is well". What is the best response?',
     },
     options: [
-      { fr: "Confirmer : un SPI supérieur à 1 indique que le projet tiendra sa date", en: 'Confirm: an SPI above 1 shows the project will meet its date' },
+      { fr: "Confirmer : un SPI supérieur à 1 indique que le projet tiendra sa date de fin", en: "Confirm: an SPI above 1 indicates the project will meet its end date", note: { fr: "Le SPI agrège le travail réalisé : un retard critique peut être masqué par des gains non critiques.", en: "SPI aggregates work done: a critical delay can be masked by non-critical gains." } },
       { fr: "Expliquer que le SPI ignore le chemin critique et analyser l'échéancier pour mesurer l'impact réel sur la date de fin", en: "Explain that SPI ignores the critical path and analyze the schedule to measure the real impact on the end date" },
-      { fr: "Rebaseliner immédiatement l'échéancier pour intégrer l'avance globale", en: 'Immediately rebaseline the schedule to include the overall lead' },
-      { fr: "Ajouter des ressources sur tous les lots non critiques", en: 'Add resources to all non-critical packages' },
+      { fr: "Rebaseliner immédiatement l'échéancier pour intégrer l'avance globale constatée", en: "Immediately rebaseline the schedule to include the overall lead observed", note: { fr: "Rebaseliner pour intégrer une avance globale masque le retard critique et fausse la mesure.", en: "Rebaselining to include an overall lead hides the critical delay and distorts measurement." } },
+      { fr: "Ajouter des ressources sur tous les lots non critiques afin d'accroître l'avance", en: "Add resources to all non-critical packages to widen the lead", note: { fr: "Accélérer des lots non critiques ne change pas la date de fin, déterminée par le chemin critique.", en: "Speeding up non-critical packages does not change the end date, set by the critical path." } },
     ],
     correct: 1,
     explanation: {
@@ -424,10 +424,10 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
       en: 'A supplier announces a two-day delay on an activity that has only one day of total float, and another path is already very close to critical. The project manager should first:',
     },
     options: [
-      { fr: "Considérer le retard comme absorbé puisque l'activité n'est pas sur le chemin critique", en: 'Treat the delay as absorbed since the activity is not on the critical path' },
-      { fr: "Ajouter deux jours à la fin du projet dans le rapport officiel", en: 'Add two days to the project end date in the official report' },
+      { fr: "Considérer le retard comme absorbé puisque l'activité n'est pas sur le chemin critique du projet", en: "Treat the delay as absorbed since the activity is not on the project’s critical path", note: { fr: "Avec 1 jour de marge et 2 jours de retard, l'activité consomme sa marge et devient critique.", en: "With 1 day of float and a 2-day delay, the activity uses up its float and becomes critical." } },
+      { fr: "Ajouter deux jours à la fin du projet dans le rapport officiel", en: 'Add two days to the project end date in the official report', note: { fr: "On ne reporte pas une date avant d'avoir recalculé le réseau pour connaître l'effet réel.", en: "You do not report a date before recalculating the network to know the real effect." } },
       { fr: "Recalculer l'échéancier pour voir si le chemin critique change et l'effet sur la date de fin", en: "Recalculate the schedule to see whether the critical path changes and the effect on the end date" },
-      { fr: "Remplacer immédiatement le fournisseur", en: 'Replace the supplier immediately' },
+      { fr: "Remplacer immédiatement le fournisseur", en: 'Replace the supplier immediately', note: { fr: "Remplacer le fournisseur est une réponse possible, mais seulement après avoir mesuré l'impact.", en: "Replacing the supplier is a possible response, but only after measuring the impact." } },
     ],
     correct: 2,
     explanation: {
@@ -445,10 +445,10 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
       en: 'After a three-week slip, a project manager would like to "quietly update" the schedule baseline so the project looks on time again. What is the right approach?',
     },
     options: [
-      { fr: "Mettre à jour la référence de base : un échéancier à jour est plus fiable", en: 'Update the baseline: an up-to-date schedule is more reliable' },
+      { fr: "Mettre à jour la référence de base discrètement : un échéancier à jour est plus fiable", en: "Quietly update the baseline: an up-to-date schedule is more reliable", note: { fr: "Modifier discrètement la baseline masque l'écart et détruit la capacité de mesurer la performance.", en: "Quietly changing the baseline hides the variance and destroys the ability to measure performance." } },
       { fr: "Analyser les causes et options, puis passer par une demande de changement approuvée si la baseline doit changer", en: "Analyze causes and options, then use an approved change request if the baseline must change" },
-      { fr: "Ajouter trois semaines de réserve de gestion dans l'échéancier", en: 'Add three weeks of management reserve to the schedule' },
-      { fr: "Ne rien faire tant que le sponsor ne pose pas la question", en: 'Do nothing until the sponsor asks' },
+      { fr: "Ajouter trois semaines de réserve de gestion dans l'échéancier sans en parler", en: "Add three weeks of management reserve to the schedule without telling anyone", note: { fr: "La réserve de gestion n'est pas un mécanisme d'ajustement de l'échéancier et exige une autorisation.", en: "Management reserve is not a schedule-adjustment mechanism and requires authorization." } },
+      { fr: "Ne rien faire tant que le sponsor ne pose pas explicitement la question du retard", en: "Do nothing until the sponsor explicitly asks about the delay", note: { fr: "Attendre qu'on pose la question est de la passivité : l'écart doit être analysé et communiqué.", en: "Waiting to be asked is passivity: the variance must be analyzed and communicated." } },
     ],
     correct: 1,
     explanation: {
@@ -487,7 +487,7 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
       en: 'According to the critical chain method, what is the role of a feeding buffer?',
     },
     options: [
-      { fr: "Protéger la date de fin du projet en cas de dépassement de la chaîne critique", en: 'Protect the project end date in case the critical chain overruns' },
+      { fr: "Protéger la date de fin du projet en cas de dépassement de la durée de la chaîne critique", en: "Protect the project end date in case the critical chain duration overruns" },
       { fr: "Protéger la chaîne critique des retards des chemins non critiques qui l'alimentent", en: "Protect the critical chain from delays of the non-critical paths feeding it" },
       { fr: "Réserver du budget pour les risques inconnus", en: 'Set aside budget for unknown risks' },
       { fr: "Remplacer la marge totale sur chaque activité", en: 'Replace the total float on every activity' },
@@ -508,9 +508,9 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
       en: 'The sponsor wants to save ten days. The analysis is done: crashing would cost €18,000 with low risk; overlapping the tests would be free but carries a 60% probability of costly rework. The approved budget does not include the €18,000. What is the best next step?',
     },
     options: [
-      { fr: "Appliquer le chevauchement : il ne coûte rien", en: 'Apply the overlap: it costs nothing' },
-      { fr: "Appliquer la compression par ajout de ressources et puiser dans la réserve de gestion sans en informer personne", en: 'Apply crashing and draw on management reserve without telling anyone' },
-      { fr: "Refuser toute compression : elle dépasse le budget approuvé", en: 'Refuse any compression: it exceeds the approved budget' },
+      { fr: "Appliquer le chevauchement : il ne coûte rien", en: 'Apply the overlap: it costs nothing', note: { fr: "Le chevauchement est gratuit en coût direct mais 60 % de risque de reprise coûteuse le rend peu attractif.", en: "Overlap is free in direct cost but a 60% rework probability makes it unattractive." } },
+      { fr: "Appliquer la compression par ajout de ressources et puiser dans la réserve de gestion sans en informer personne", en: 'Apply crashing and draw on management reserve without telling anyone', note: { fr: "Puiser dans la réserve de gestion sans en informer personne contourne la gouvernance.", en: "Drawing on management reserve without telling anyone bypasses governance." } },
+      { fr: "Refuser toute compression : elle dépasse le budget approuvé", en: 'Refuse any compression: it exceeds the approved budget', note: { fr: "Refuser toute compression sans présenter d'options ne répond pas à la demande du sponsor.", en: "Refusing all compression without presenting options does not answer the sponsor's request." } },
       { fr: "Présenter les options chiffrées au sponsor, recommander le crashing via une demande de changement (baseline des coûts modifiée)", en: "Present the quantified options to the sponsor, recommend crashing via a change request (cost baseline changes)" },
     ],
     correct: 3,
@@ -529,10 +529,10 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
       en: 'An import project depends on customs clearance of critical equipment, expected in five weeks. The administration has just announced longer processing times for similar files. The current schedule shows an SPI of 1.00 and no delays. The sponsor sees nothing to do. What is the best action?',
     },
     options: [
-      { fr: "Suivre la position du sponsor : aucun retard n'est constaté", en: 'Follow the sponsor’s position: no delay is observed' },
+      { fr: "Suivre la position du sponsor : aucun retard n'est constaté", en: 'Follow the sponsor’s position: no delay is observed', note: { fr: "Le SPI mesure le passé : une dépendance externe qui se dégrade est un risque futur.", en: "SPI measures the past: a deteriorating external dependency is a future risk." } },
       { fr: "Réévaluer l'exposition de cette dépendance externe, simuler les scénarios d'impact et préparer des réponses", en: "Reassess the exposure of this external dependency, model impact scenarios and prepare responses" },
-      { fr: "Repousser immédiatement la date de fin d'un mois dans la référence de base", en: 'Immediately push the baseline end date back one month' },
-      { fr: "Ajouter une réserve pour aléas à toutes les activités du projet", en: 'Add contingency to every activity in the project' },
+      { fr: "Repousser immédiatement la date de fin d'un mois dans la référence de base", en: 'Immediately push the baseline end date back one month', note: { fr: "Repousser la date sans quantifier l'exposition est disproportionné et non documenté.", en: "Pushing the date without quantifying exposure is disproportionate and undocumented." } },
+      { fr: "Ajouter une réserve pour aléas à toutes les activités du projet", en: 'Add contingency to every activity in the project', note: { fr: "Une réserve sur toutes les activités n'est pas ciblée sur le risque réel de dédouanement.", en: "A reserve on every activity is not targeted at the real customs-clearance risk." } },
     ],
     correct: 1,
     explanation: {
@@ -550,10 +550,10 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
       en: 'All critical-path activities are complete. A non-critical activity, mandatory for a regulatory go-live requirement, has 5 days of float, while its supplier announces a 7-day delay. The sponsor says, "the critical path is done, we are safe." What is the best response?',
     },
     options: [
-      { fr: "Confirmer : seul le chemin critique détermine la date de fin", en: 'Confirm: only the critical path determines the end date' },
+      { fr: "Confirmer le sponsor : seul le chemin critique détermine la date de fin du projet", en: "Confirm the sponsor: only the critical path determines the project end date", note: { fr: "Une activité qui dépasse sa marge devient critique : le chemin critique n'est pas figé.", en: "An activity that exceeds its float becomes critical: the critical path is not fixed." } },
       { fr: "Recalculer : 7 jours de retard pour 5 de marge en font un nouveau chemin critique (+2 jours)", en: "Recalculate: 7 days late against 5 of float makes it a new critical path (+2 days)" },
-      { fr: "Appliquer immédiatement un crashing sur l'ensemble du projet", en: 'Immediately crash the entire project' },
-      { fr: "Noter le risque dans le registre et poursuivre selon le plan", en: 'Log the risk in the register and continue per plan' },
+      { fr: "Appliquer immédiatement un crashing sur l'ensemble du projet pour se protéger", en: "Immediately apply crashing across the whole project to protect itself", note: { fr: "Un crashing généralisé est coûteux et non ciblé sur l'activité réellement concernée.", en: "Blanket crashing is costly and not targeted at the activity actually concerned." } },
+      { fr: "Consigner le risque au registre puis poursuivre l'exécution selon le plan actuel", en: "Log the risk in the register then continue execution per the current plan", note: { fr: "Consigner sans recalculer laisse le retard réel de 2 jours sur le lancement non traité.", en: "Logging without recalculating leaves the real 2-day launch delay unaddressed." } },
     ],
     correct: 1,
     explanation: {
@@ -563,7 +563,7 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
   },
   {
     id: 'xd27',
-    domain: 'people',
+    domain: 'process',
     difficulty: 'hard',
     ecoTask: 'process-06',
     question: {
@@ -571,10 +571,10 @@ export const SCHEDULE_ADVANCED_QUESTIONS: Question[] = [
       en: 'Indicators are green (SPI 0.97, no critical delay), but two experts have been working at over 130% of capacity for months to hold the dates, and a complex integration phase starts in four weeks. The sponsor is satisfied. What is the best action?',
     },
     options: [
-      { fr: "Ne rien changer : les indicateurs sont proches de 1", en: 'Change nothing: the indicators are close to 1' },
+      { fr: "Ne rien changer : les indicateurs sont proches de 1", en: 'Change nothing: the indicators are close to 1', note: { fr: "Des indicateurs proches de 1 peuvent reposer sur une surcharge non soutenable.", en: "Indicators close to 1 may rest on an unsustainable overload." } },
       { fr: "Évaluer la durabilité de cette performance et le risque de surcharge, puis proposer des options au sponsor", en: "Assess the sustainability of this performance and the overload risk, then propose options to the sponsor" },
-      { fr: "Ajouter des ressources à toutes les activités critiques", en: 'Add resources to all critical activities' },
-      { fr: "Réduire immédiatement la charge des experts, quel qu'en soit l'effet sur l'échéancier", en: 'Immediately cut the experts’ load, whatever the effect on the schedule' },
+      { fr: "Ajouter des ressources à toutes les activités critiques", en: 'Add resources to all critical activities', note: { fr: "Ajouter des ressources partout n'est pas ciblé sur les experts surchargés.", en: "Adding resources everywhere is not targeted at the overloaded experts." } },
+      { fr: "Réduire immédiatement la charge des experts, quel qu'en soit l'effet sur l'échéancier", en: 'Immediately cut the experts’ load, whatever the effect on the schedule', note: { fr: "Supprimer la surcharge sans analyse peut compromettre l'échéancier de la phase d'intégration.", en: "Removing the overload without analysis may jeopardize the integration-phase schedule." } },
     ],
     correct: 1,
     explanation: {

@@ -20,8 +20,8 @@ export const HARD_QUESTIONS_1: Question[] = [
         en: 'Escalate the PO’s behavior to the sponsor',
       },
       {
-        fr: "Exiger que le PO accepte toutes les stories déjà terminées",
-        en: 'Demand the PO accept all already-completed stories',
+        fr: "Exiger que le PO accepte toutes les stories déjà terminées sans nouvelle discussion",
+        en: "Demand that the PO accept all already-completed stories with no further discussion",
       },
       {
         fr: "Ajouter une marge de reprise dans les estimations futures",
@@ -84,8 +84,8 @@ export const HARD_QUESTIONS_1: Question[] = [
         en: 'Immediately inform the sponsor of the departure',
       },
       {
-        fr: 'Lui proposer une prime de rétention pour rester',
-        en: 'Offer a retention bonus to make them stay',
+        fr: "Lui proposer une prime de rétention importante pour qu'il reste sur le projet",
+        en: "Offer him a sizeable retention bonus to stay on the project",
       },
       {
         fr: 'Attendre la confirmation officielle pour agir',
@@ -116,8 +116,8 @@ export const HARD_QUESTIONS_1: Question[] = [
         en: 'Wait for the sponsor’s return to settle it',
       },
       {
-        fr: "Demander au membre de travailler en heures supplémentaires",
-        en: 'Ask the member to work overtime',
+        fr: "Demander au membre concerné de travailler en heures supplémentaires pour compenser",
+        en: "Ask the member concerned to work overtime to compensate",
       },
       {
         fr: 'Recalculer le planning avec la nouvelle disponibilité',
@@ -148,8 +148,8 @@ export const HARD_QUESTIONS_1: Question[] = [
         en: 'Let the group debate it since the topic came up',
       },
       {
-        fr: "Consigner l'accusation dans le compte rendu de rétrospective",
-        en: 'Record the accusation in the retrospective minutes',
+        fr: "Consigner l'accusation dans le compte rendu de la rétrospective pour qu'elle soit traitée",
+        en: "Record the accusation in the retrospective minutes so that it gets handled",
       },
       {
         fr: 'Instaurer une revue publique des contributions individuelles',
@@ -440,8 +440,8 @@ export const HARD_QUESTIONS_1: Question[] = [
         en: 'Have the sponsor settle each conflict',
       },
       {
-        fr: 'Dupliquer la fonctionnalité dans chaque équipe',
-        en: 'Duplicate the feature in each team',
+        fr: "Dupliquer la fonctionnalité transverse dans chaque équipe pour supprimer la dépendance",
+        en: "Duplicate the cross-cutting feature in each team to remove the dependency",
       },
     ],
     correct: 0,
@@ -688,8 +688,8 @@ export const HARD_QUESTIONS_1: Question[] = [
         en: "Protect the junior and the data, then address the behavior",
       },
       {
-        fr: 'Conseiller au junior de céder pour éviter les représailles',
-        en: 'Advise the junior to comply to avoid retaliation',
+        fr: "Conseiller au junior de céder pour éviter d'éventuelles représailles de ce manager",
+        en: "Advise the junior to give in to avoid possible reprisals from that manager",
       },
       {
         fr: "Faire semblant de ne rien avoir vu, faute de preuve",
@@ -720,8 +720,8 @@ export const HARD_QUESTIONS_1: Question[] = [
         en: "Split into two teams, with a Scrum of Scrums",
       },
       {
-        fr: 'Limiter le daily à 15 minutes chronométrées',
-        en: 'Cap the daily at a timed 15 minutes',
+        fr: "Limiter le daily à 15 minutes chronométrées en coupant les prises de parole",
+        en: "Limit the daily to a timed 15 minutes by cutting off speakers",
       },
       {
         fr: 'Passer le daily en format écrit asynchrone',
@@ -788,8 +788,8 @@ export const HARD_QUESTIONS_1: Question[] = [
         en: 'Deny the rumor immediately to reassure people',
       },
       {
-        fr: 'Interdire les sujets non liés au sprint en rétrospective',
-        en: 'Ban non-sprint topics from retrospectives',
+        fr: "Interdire les sujets non liés au sprint en cours pendant la rétrospective",
+        en: "Forbid topics unrelated to the current sprint during the retrospective",
       },
       {
         fr: "Identifier qui a lancé la rumeur",
@@ -848,8 +848,8 @@ export const HARD_QUESTIONS_1: Question[] = [
         en: "Acknowledge valid points and involve them in improvement",
       },
       {
-        fr: 'Défendre systématiquement vos choix pour garder la face',
-        en: 'Systematically defend your choices to save face',
+        fr: "Défendre systématiquement vos choix méthodologiques pour garder la face devant le client",
+        en: "Systematically defend your methodological choices to save face with the client",
       },
       {
         fr: "Demander au client de le recadrer",
@@ -884,8 +884,8 @@ export const HARD_QUESTIONS_1: Question[] = [
         en: 'Force a return to points: the PMO prevails',
       },
       {
-        fr: "Estimer vous-même les éléments à la place de l'équipe",
-        en: 'Estimate the items yourself instead of the team',
+        fr: "Estimer vous-même les éléments à la place de l'équipe pour gagner du temps",
+        en: "Estimate the items yourself in place of the team to save time",
       },
       {
         fr: 'Ignorer la demande du PMO',
@@ -976,8 +976,8 @@ export const HARD_QUESTIONS_1: Question[] = [
         en: "Refuse without objective grounds and redirect to the HR process",
       },
       {
-        fr: "Exécuter la demande : le sponsor est l'autorité du projet",
-        en: 'Comply: the sponsor is the project authority',
+        fr: "Exécuter la demande discrètement : le sponsor est l'autorité du projet et décide",
+        en: "Carry out the request discreetly: the sponsor is the project authority and decides",
       },
       {
         fr: 'Monter un dossier de performance a posteriori',
@@ -1008,8 +1008,8 @@ export const HARD_QUESTIONS_1: Question[] = [
         en: "Acknowledge the transition, help each person and secure the deliverables",
       },
       {
-        fr: "Cacher les informations sur les réaffectations jusqu'à la fin",
-        en: 'Withhold reassignment information until the end',
+        fr: "Cacher les informations sur les réaffectations jusqu'à la toute fin du projet",
+        en: "Hide information about the reassignments until the very end of the project",
       },
       {
         fr: 'Intensifier le contrôle des tâches pour tenir les délais',
@@ -1040,8 +1040,8 @@ export const HARD_QUESTIONS_1: Question[] = [
         en: "Refuse: local customs do not override anti-corruption laws",
       },
       {
-        fr: 'Accepter : le respect des usages locaux est culturellement correct',
-        en: 'Accept: respecting local customs is culturally appropriate',
+        fr: "Accepter : le respect des usages locaux est culturellement correct et professionnel",
+        en: "Accept: respecting local customs is culturally correct and professional",
       },
       {
         fr: 'Faire faire le cadeau par le partenaire local',
@@ -1072,16 +1072,16 @@ export const HARD_QUESTIONS_1: Question[] = [
         en: "Respect the decision and agree on re-evaluation criteria",
       },
       {
-        fr: 'Annuler la décision : votre expérience prime',
-        en: 'Overrule the decision: your experience prevails',
+        fr: "Annuler la décision de l'équipe : votre expérience technique prime",
+        en: "Overturn the team’s decision: your technical experience prevails",
       },
       {
-        fr: "Laisser l'équipe échouer pour qu'elle apprenne",
-        en: 'Let the team fail so they learn',
+        fr: "Laisser l'équipe échouer sans rien dire pour qu'elle apprenne par elle-même",
+        en: "Let the team fail without saying anything so that it learns on its own",
       },
       {
-        fr: 'Demander un arbitrage extérieur systématique',
-        en: 'Request systematic external arbitration',
+        fr: "Demander systématiquement un arbitrage extérieur pour chaque décision",
+        en: "Systematically ask for external arbitration for every decision",
       },
     ],
     correct: 0,
@@ -1176,8 +1176,8 @@ export const HARD_QUESTIONS_1: Question[] = [
         en: 'Impose the arrivals without adjusting forecasts',
       },
       {
-        fr: "Créer une équipe junior séparée qui apprendra seule",
-        en: 'Create a separate junior team to learn on its own',
+        fr: "Créer une équipe junior séparée qui apprendra seule, sans perturber les autres",
+        en: "Create a separate junior team that will learn on its own, without disturbing the others",
       },
     ],
     correct: 0,
@@ -1200,8 +1200,8 @@ export const HARD_QUESTIONS_1: Question[] = [
         en: "Pre-inform with no surprises, but defend the status’s integrity",
       },
       {
-        fr: 'Accepter la validation préalable pour préserver la relation',
-        en: 'Accept prior approval to preserve the relationship',
+        fr: "Accepter que votre N+1 valide le contenu au préalable pour préserver la relation",
+        en: "Agree to have your manager approve the content beforehand to preserve the relationship",
       },
       {
         fr: 'Refuser tout échange préalable au nom de la transparence',
@@ -1264,8 +1264,8 @@ export const HARD_QUESTIONS_1: Question[] = [
         en: "First restore service, then a blameless post-mortem",
       },
       {
-        fr: 'Laisser le débat des responsabilités se vider d’abord',
-        en: 'Let the accountability debate run its course first',
+        fr: "Laisser d'abord le débat sur les responsabilités se vider avant d'agir sur le service",
+        en: "Let the debate over responsibilities play out first before acting on the service",
       },
       {
         fr: 'Établir immédiatement la responsabilité de chacun',

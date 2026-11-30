@@ -128,7 +128,7 @@ export const CHANGE_CLOSURE_QUESTIONS: Question[] = [
       { fr: "Le responsable des bénéfices, désigné dans le plan de gestion des bénéfices", en: "The benefits owner named in the benefits management plan" },
       { fr: "Le chef de projet, qui reste en poste indéfiniment après la clôture", en: 'The project manager, who remains in post indefinitely after closure' },
       { fr: "Personne : la responsabilité s'arrête à la clôture du projet", en: 'No one: responsibility ends at project closure' },
-      { fr: "L'équipe projet, qui est maintenue en place spécifiquement pour cela", en: 'The project team, kept in place specifically for this purpose' },
+      { fr: "L'équipe projet, maintenue en place spécifiquement pour assurer ce suivi après la clôture", en: "The project team, kept in place specifically to ensure this follow-up after closure" },
     ],
     correct: 0,
     explanation: {

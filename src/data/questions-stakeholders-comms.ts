@@ -42,7 +42,7 @@ export const STAKEHOLDERS_COMMS_QUESTIONS: Question[] = [
       { fr: "Le non informé ignore le projet ; le neutre le connaît mais ne prend pas parti", en: 'The unaware does not know the project exists; the neutral knows about it but takes no side' },
       { fr: 'Les deux termes désignent la même situation', en: 'Both terms describe the same situation' },
       { fr: 'Le neutre est toujours plus puissant que le non informé', en: 'The neutral is always more powerful than the unaware' },
-      { fr: 'Le non informé est toujours un membre externe, le neutre toujours interne', en: 'The unaware is always external, the neutral always internal' },
+      { fr: "Le non informé est toujours un membre externe et le neutre toujours un membre interne", en: "The unaware is always an external member and the neutral always an internal one" },
     ],
     correct: 0,
     explanation: {
@@ -147,7 +147,7 @@ export const STAKEHOLDERS_COMMS_QUESTIONS: Question[] = [
     },
     options: [
       { fr: "De 28 à 105 canaux : restructurer la communication (sous-équipes, décisions écrites)", en: "From 28 to 105 channels: restructure communication (sub-teams, written decisions)" },
-      { fr: 'Les canaux passent de 28 à 105 ; il suffit de planifier plus de réunions générales', en: 'Channels go from 28 to 105; simply schedule more general meetings' },
+      { fr: "Les canaux passent de 28 à 105 ; il suffit de planifier davantage de réunions générales", en: "Channels go from 28 to 105; it is enough to schedule more general meetings" },
       { fr: 'Les canaux restent stables tant que le périmètre ne change pas', en: 'Channels stay stable as long as scope does not change' },
       { fr: 'Les canaux doublent seulement, comme le nombre de personnes', en: 'Channels only double, like the headcount' },
     ],
@@ -212,7 +212,7 @@ export const STAKEHOLDERS_COMMS_QUESTIONS: Question[] = [
     },
     options: [
       { fr: "Le niveau d'engagement ne suffit pas : analyser aussi pouvoir, influence et mode de résistance", en: "Engagement level is not enough: also analyze power, influence and how resistance shows" },
-      { fr: "Le même plan d'engagement standard convient aux deux, puisqu'elles partagent le même niveau", en: 'The same standard engagement plan fits both, since they share the same level' },
+      { fr: "Le même plan d'engagement standard convient aux deux, puisqu'elles partagent le même niveau d'engagement actuel", en: "The same standard engagement plan suits both, since they share the same current engagement level" },
       { fr: "Seule celle qui bloque publiquement mérite l'attention du chef de projet", en: 'Only the one blocking publicly deserves the PM’s attention' },
       { fr: "Il faut escalader immédiatement les deux cas au sponsor", en: 'Both cases must be immediately escalated to the sponsor' },
     ],

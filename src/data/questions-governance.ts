@@ -21,7 +21,7 @@ export const GOVERNANCE_QUESTIONS: Question[] = [
       { fr: "La responsabilité est portée collectivement par l'équipe, non par un comité", en: "Responsibility is carried collectively by the team, not by a committee" },
       { fr: "Il n'existe aucune forme de gouvernance dans un projet agile", en: 'No form of governance exists in an agile project' },
       { fr: "La gouvernance est entièrement déléguée à un PMO directif", en: 'Governance is entirely delegated to a directive PMO' },
-      { fr: "La gouvernance devient obligatoirement plus stricte qu'en prédictif", en: 'Governance necessarily becomes stricter than in a predictive context' },
+      { fr: "La gouvernance devient obligatoirement plus stricte et plus formelle qu'en approche prédictive", en: "Governance necessarily becomes stricter and more formal than in a predictive approach" },
     ],
     correct: 0,
     explanation: {
@@ -105,7 +105,7 @@ export const GOVERNANCE_QUESTIONS: Question[] = [
     },
     options: [
       { fr: "Faire acter par la gouvernance un arrêt anticipé pour cause négative plutôt que de poursuivre par inertie", en: 'Have governance formally act on early termination for a negative reason rather than continuing out of inertia' },
-      { fr: "Continuer le projet jusqu'à ce qu'un nouveau sponsor soit trouvé, sans réévaluer le business case", en: 'Continue the project until a new sponsor is found, without reassessing the business case' },
+      { fr: "Continuer le projet jusqu'à ce qu'un nouveau sponsor soit trouvé, sans réévaluer le business case au préalable", en: "Continue the project until a new sponsor is found, without first re-evaluating the business case" },
       { fr: "Réduire discrètement le périmètre sans en informer la gouvernance", en: 'Quietly reduce scope without informing governance' },
       { fr: "Attendre la fin de la phase en cours avant toute décision", en: 'Wait until the end of the current phase before any decision' },
     ],
