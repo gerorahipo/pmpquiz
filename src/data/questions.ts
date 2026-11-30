@@ -23,10 +23,11 @@ import { SCHEDULE_ADVANCED_QUESTIONS } from './questions-schedule-advanced'
 import { COST_ADVANCED_QUESTIONS } from './questions-cost-advanced'
 import { ECO2026_COVERAGE_QUESTIONS } from './questions-eco2026-coverage'
 import { ECO2026_ENABLERS_QUESTIONS } from './questions-eco2026-enablers'
+import { AGILE_HYBRID_QUESTIONS } from './questions-agile-hybrid'
 import { QUESTION_ECO_TASK } from './questionEcoTags'
 
 /** Bump this version whenever the question bank changes (used by the API seed). */
-export const QUESTIONS_VERSION = 21
+export const QUESTIONS_VERSION = 22
 
 /** Difficulty assignment for the original (v1) question bank. */
 const BASE_EASY_IDS = new Set([
@@ -65,6 +66,7 @@ const RAW_QUESTIONS: Question[] = [
   ...COST_ADVANCED_QUESTIONS,
   ...ECO2026_COVERAGE_QUESTIONS,
   ...ECO2026_ENABLERS_QUESTIONS,
+  ...AGILE_HYBRID_QUESTIONS,
 ]
 
 /** Attach the ECO task tag (for fine-grained weak-area tracking) to each question. */
