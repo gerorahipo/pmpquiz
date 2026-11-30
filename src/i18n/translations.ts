@@ -23,9 +23,9 @@ const fr = {
   openReview: 'Ouvrir la révision',
   openStats: 'Voir les statistiques',
 
-  domainPeople: 'Personnes',
+  domainPeople: 'Humain',
   domainProcess: 'Processus',
-  domainBusiness: 'Environnement d’affaires',
+  domainBusiness: 'Environnement commercial',
 
   questionXofY: 'Question {x} / {y}',
   validate: 'Valider',

@@ -161,7 +161,7 @@ export const TOOLS_TECHNIQUES_QUESTIONS: Question[] = [
     id: 'xt08',
     domain: 'process',
     difficulty: 'medium',
-    ecoTask: 'process-06',
+    ecoTask: 'process-08',
     question: {
       fr: "Un chef de projet prépare l'estimation d'un projet très proche d'un projet livré il y a deux ans. Il veut consulter les durées, coûts et performances réels de ce projet. Quelle source d'information est la plus appropriée ?",
       en: 'A project manager is preparing the estimate for a project very similar to one delivered two years ago. They want the actual durations, costs and performance of that project. Which information source is the most appropriate?',

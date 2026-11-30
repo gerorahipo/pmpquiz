@@ -436,7 +436,7 @@ const BASE_CONCEPTS: Concept[] = [
     category: 'topic',
     title: { fr: "Structure de l'examen (ECO 2026)", en: 'Exam structure (2026 ECO)' },
     summary: {
-      fr: '180 questions (170 notées) réparties sur 3 domaines : Personnes 33 %, Processus 41 %, Environnement commercial 26 %.',
+      fr: '180 questions (170 notées) réparties sur 3 domaines : Humain 33 %, Processus 41 %, Environnement commercial 26 %.',
       en: '180 questions (170 scored) across 3 domains: People 33%, Process 41%, Business Environment 26%.',
     },
     body: {

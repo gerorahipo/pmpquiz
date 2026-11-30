@@ -30,7 +30,7 @@ export const QUESTION_ECO_TASK: Record<string, string> = {
   q12: 'process-07', // root cause analysis before fixing a failed deliverable (quality)
   q13: 'process-10', // closure: lessons learned & archiving
   q14: 'process-06', // SPI/CPI interpretation (budget & schedule performance)
-  q15: 'process-09', // retrospective improves the team's way of working
+  q15: 'business-06', // retrospective improves the team's way of working
 
   // BUSINESS
   b01: 'business-02', // new regulation impacts a deliverable, assess & comply
@@ -183,7 +183,7 @@ export const QUESTION_ECO_TASK: Record<string, string> = {
   hq35: 'process-02', // release burnup scope growing faster than delivery (scope)
   hq36: 'process-05', // CPFF vendor monitoring clauses (procurement)
   hq37: 'business-05', // cross-team dependency treated as active risk
-  hq38: 'people-07', // continuous lessons-learned capture (knowledge transfer)
+  hq38: 'business-06', // continuous lessons-learned capture (knowledge transfer)
   hq39: 'process-01', // overly strict Definition of Ready throttling flow (methodology)
   hq40: 'process-07', // quick fix vs clean fix, explicit debt decision (quality)
   hq41: 'process-06', // analyzing contingency reserve consumption (budget)

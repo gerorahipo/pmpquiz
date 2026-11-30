@@ -18,14 +18,14 @@ export const ECO2026_ETHICS_QUESTIONS: Question[] = [
       en: 'Since the July 2026 ECO update, what is the PMP exam’s 3-domain split?',
     },
     options: [
-      { fr: 'Personnes 33 %, Processus 41 %, Environnement commercial 26 %', en: 'People 33%, Process 41%, Business Environment 26%' },
+      { fr: 'Humain 33 %, Processus 41 %, Environnement commercial 26 %', en: 'People 33%, Process 41%, Business Environment 26%' },
       { fr: 'Personnes 42 %, Processus 50 %, Environnement d’affaires 8 %', en: 'People 42%, Process 50%, Business Environment 8%' },
-      { fr: 'Personnes 33 %, Processus 33 %, Environnement commercial 34 %', en: 'People 33%, Process 33%, Business Environment 34%' },
-      { fr: 'Personnes 26 %, Processus 41 %, Environnement commercial 33 %', en: 'People 26%, Process 41%, Business Environment 33%' },
+      { fr: 'Humain 33 %, Processus 33 %, Environnement commercial 34 %', en: 'People 33%, Process 33%, Business Environment 34%' },
+      { fr: 'Humain 26 %, Processus 41 %, Environnement commercial 33 %', en: 'People 26%, Process 41%, Business Environment 33%' },
     ],
     correct: 0,
     explanation: {
-      fr: "La mise à jour de juillet 2026 fixe la répartition à Personnes 33 %, Processus 41 %, Environnement commercial 26 %. L'ancienne répartition (42/50/8 %) date de l'ECO 2021 et n'est plus valide.",
+      fr: "La mise à jour de juillet 2026 fixe la répartition à Humain 33 %, Processus 41 %, Environnement commercial 26 %. L'ancienne répartition (42/50/8 %) date de l'ECO 2021 et n'est plus valide.",
       en: 'The July 2026 update sets the split at People 33%, Process 41%, Business Environment 26%. The old split (42/50/8%) is from the 2021 ECO and no longer applies.',
     },
   },
@@ -67,7 +67,7 @@ export const ECO2026_ETHICS_QUESTIONS: Question[] = [
     ],
     correct: 0,
     explanation: {
-      fr: 'L’ECO 2026 compte 26 tâches réparties 8 (Personnes) + 10 (Processus) + 8 (Environnement commercial).',
+      fr: 'L’ECO 2026 compte 26 tâches réparties 8 (Humain) + 10 (Processus) + 8 (Environnement commercial).',
       en: 'The 2026 ECO has 26 tasks split 8 (People) + 10 (Process) + 8 (Business Environment).',
     },
   },
@@ -219,8 +219,8 @@ export const ECO2026_ETHICS_QUESTIONS: Question[] = [
     ],
     correct: 0,
     explanation: {
-      fr: '41 % de 180 ≈ 74-76 questions — la documentation officielle indique 76 questions pour le domaine Processus (contre 61 pour Personnes et 48 pour Environnement commercial).',
-      en: '41% of 180 ≈ 74-76 questions — official material lists 76 questions for the Process domain (versus 61 for People and 48 for Business Environment).',
+      fr: '41 % de 180 ≈ 74 questions (73,8) : le domaine Processus est le plus important de l’examen, devant Humain (33 % ≈ 59-60) et Environnement commercial (26 % ≈ 47).',
+      en: '41% of 180 ≈ 74 questions (73.8): Process is the largest domain of the exam, ahead of People (33% ≈ 59-60) and Business Environment (26% ≈ 47).',
     },
   },
   {

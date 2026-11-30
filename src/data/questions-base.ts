@@ -647,7 +647,7 @@ export const BASE_QUESTIONS: BaseQuestion[] = [
   },
   {
     id: 'q15',
-    domain: 'process',
+    domain: 'business',
     question: {
       fr: "Quelle réunion agile sert à améliorer la façon de travailler de l'équipe ?",
       en: 'Which agile event is used to improve the way the team works?',

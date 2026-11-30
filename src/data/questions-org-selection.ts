@@ -54,7 +54,7 @@ export const ORG_SELECTION_QUESTIONS: Question[] = [
     id: 'xo03',
     domain: 'process',
     difficulty: 'easy',
-    ecoTask: 'process-03',
+    ecoTask: 'process-06',
     question: {
       fr: "Comment appelle-t-on une dépense déjà engagée et non récupérable, qui ne doit jamais influencer une décision future ?",
       en: 'What is a cost already incurred and unrecoverable, which should never influence a future decision, called?',

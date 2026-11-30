@@ -159,7 +159,7 @@ export const HARD_QUESTIONS_3: Question[] = [
   },
   {
     id: 'hq38',
-    domain: 'people',
+    domain: 'business',
     difficulty: 'hard',
     question: {
       fr: "On vous demande de reprendre les « leçons apprises » d'un projet similaire. Vous découvrez qu'elles se réduisent à un fichier rempli le dernier jour, générique et sans contexte. Pour VOTRE projet, que mettez-vous en place ?",
