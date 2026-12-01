@@ -39,7 +39,7 @@ ok('options carry notes', byIds.some((q) => q.options.some((o) => o.note && o.no
 const task = (await call('GET', '/api/questions?task=process-08&limit=60')).json
 ok('task filter (process-08) returns that task (case siblings may ride along)', task.length >= 40 && task.every((q) => q.ecoTask === 'process-08' || q.case), String(task.length))
 const all = (await call('GET', '/api/questions')).json
-ok('all questions = 700', all.length === 700, String(all.length))
+ok('all questions = 720', all.length === 720, String(all.length))
 ok('every question valid (correct idx, fr/en, ≥2 options)', all.every((q) => q.options.length >= 2 && q.correct < q.options.length && q.question.fr && q.question.en && q.explanation.fr && q.explanation.en))
 ok('concepts 41', (await call('GET', '/api/concepts')).json.length === 41)
 ok('glossary 151', (await call('GET', '/api/glossary')).json.length === 151)

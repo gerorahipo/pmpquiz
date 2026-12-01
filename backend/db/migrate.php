@@ -27,6 +27,7 @@ ensureColumn($pdo, 'questions', 'correct_multiple', 'JSON NULL');
 ensureColumn($pdo, 'questions', 'case_id', 'VARCHAR(32) NULL');
 ensureColumn($pdo, 'questions', 'case_index', 'TINYINT UNSIGNED NULL');
 ensureColumn($pdo, 'questions', 'case_total', 'TINYINT UNSIGNED NULL');
+ensureColumn($pdo, 'questions', 'exhibit_json', 'MEDIUMTEXT NULL');
 ensureColumn($pdo, 'questions', 'case_scenario_fr', 'TEXT NULL');
 ensureColumn($pdo, 'questions', 'case_scenario_en', 'TEXT NULL');
 ensureColumn($pdo, 'question_options', 'note_fr', 'TEXT NULL');
@@ -102,8 +103,8 @@ function seedContent(PDO $pdo, string $seedDir): void
     $qStmt = $pdo->prepare(
         'INSERT INTO questions
            (id, domain, difficulty, eco_task_id, correct, correct_multiple, question_fr, question_en, explanation_fr, explanation_en,
-            case_id, case_index, case_total, case_scenario_fr, case_scenario_en)
-         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)'
+            case_id, case_index, case_total, case_scenario_fr, case_scenario_en, exhibit_json)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)'
     );
     $oStmt = $pdo->prepare(
         'INSERT INTO question_options (question_id, position, text_fr, text_en, note_fr, note_en) VALUES (?, ?, ?, ?, ?, ?)'
@@ -126,6 +127,7 @@ function seedContent(PDO $pdo, string $seedDir): void
             $q['case']['total'] ?? null,
             $q['case']['scenario']['fr'] ?? null,
             $q['case']['scenario']['en'] ?? null,
+            isset($q['exhibit']) ? json_encode($q['exhibit'], JSON_UNESCAPED_UNICODE) : null,
         ]);
         foreach ($q['options'] as $i => $opt) {
             $oStmt->execute([$q['id'], $i, $opt['fr'], $opt['en'], $opt['note']['fr'] ?? null, $opt['note']['en'] ?? null]);

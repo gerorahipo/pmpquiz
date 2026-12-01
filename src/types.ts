@@ -37,7 +37,40 @@ export interface CaseInfo {
   total: number
 }
 
+/** Text that is either language-neutral (numbers, codes) or localized. */
+export type ExhibitText = string | Localized
+
+/** Graphic or table shown above a question (the real exam's "graphic" item type). */
+export type Exhibit =
+  | { kind: 'table'; title: Localized; head: ExhibitText[]; rows: ExhibitText[][] }
+  | {
+      kind: 'line'
+      title: Localized
+      xLabels: string[]
+      yLabel?: Localized
+      xLabel?: Localized
+      series: { name: Localized; values: (number | null)[]; dashed?: boolean }[]
+    }
+  | { kind: 'bar'; title: Localized; labels: ExhibitText[]; values: number[]; yLabel?: Localized; unit?: string }
+  | {
+      kind: 'network'
+      title: Localized
+      /** x/y in the 560 × 240 drawing box (node top-left) */
+      nodes: { id: string; dur: number; x: number; y: number }[]
+      edges: [string, string][]
+    }
+  | {
+      kind: 'matrix'
+      title: Localized
+      xLabel: Localized
+      yLabel: Localized
+      /** x/y from 0 (low) to 100 (high) */
+      points: { label: ExhibitText; x: number; y: number }[]
+    }
+
 export interface Question extends BaseQuestion {
+  /** graphic / table the question refers to */
+  exhibit?: Exhibit
   difficulty: Difficulty
   /** id of the PMI ECO task this question exercises, for fine-grained weak-area tracking */
   ecoTask?: string

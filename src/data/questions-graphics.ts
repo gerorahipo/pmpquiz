@@ -1,0 +1,662 @@
+import type { Question } from '../types'
+
+/**
+ * Graphic questions: the item type of the real exam where a chart, table or
+ * diagram must be read before answering. Each exhibit is drawn from data by
+ * ExhibitView (inline SVG, no image file). Figures are original and the
+ * arithmetic is checked in the explanations.
+ */
+export const GRAPHICS_QUESTIONS: Question[] = [
+  {
+    id: 'gx01',
+    domain: 'process',
+    difficulty: 'medium',
+    ecoTask: 'process-06',
+    exhibit: {
+      kind: 'table',
+      title: { fr: 'Suivi de la valeur acquise par lot de travaux (k€)', en: 'Earned value tracking by work package (k€)' },
+      head: [{ fr: 'Lot', en: 'Package' }, 'PV', 'EV', 'AC'],
+      rows: [
+        ['A', '40', '40', '35'],
+        ['B', '50', '30', '45'],
+        ['C', '30', '20', '20'],
+        [{ fr: 'Total', en: 'Total' }, '120', '90', '100'],
+      ],
+    },
+    question: {
+      fr: 'D’après le tableau, quel lot le chef de projet doit-il analyser en premier ?',
+      en: 'Based on the table, which package should the project manager analyze first?',
+    },
+    options: [
+      { fr: 'Le lot A, qui a la plus grande valeur acquise', en: 'Package A, which has the highest earned value' },
+      { fr: 'Le lot B : à la fois en dépassement de coût (CPI 0,67) et en retard (SPI 0,60)', en: 'Package B: both over cost (CPI 0.67) and behind schedule (SPI 0.60)' },
+      { fr: 'Le lot C, qui a la plus faible valeur acquise', en: 'Package C, which has the lowest earned value' },
+      { fr: 'Aucun : au total, l’écart n’est que de 10 k€', en: 'None: overall the variance is only €10k' },
+    ],
+    correct: 1,
+    explanation: {
+      fr: 'CPI = EV/AC et SPI = EV/PV. Lot A : 1,14 et 1,00. Lot B : 30/45 = 0,67 et 30/50 = 0,60. Lot C : 1,00 et 0,67. Le lot B cumule les deux pires indicateurs. Une valeur acquise faible ou un écart global ne désignent pas le lot qui dérive.',
+      en: 'CPI = EV/AC and SPI = EV/PV. Package A: 1.14 and 1.00. Package B: 30/45 = 0.67 and 30/50 = 0.60. Package C: 1.00 and 0.67. Package B has both worst indices. Low earned value or the overall variance does not point to the drifting package.',
+    },
+  },
+  {
+    id: 'gx02',
+    domain: 'process',
+    difficulty: 'hard',
+    ecoTask: 'process-06',
+    exhibit: {
+      kind: 'table',
+      title: { fr: 'Situation à la fin du mois 5 (k€)', en: 'Status at the end of month 5 (k€)' },
+      head: ['BAC', 'PV', 'EV', 'AC'],
+      rows: [['400', '180', '160', '200']],
+    },
+    question: {
+      fr: 'Si l’écart de coût observé est jugé représentatif de la suite du projet, quelle est l’estimation à terminaison (EAC) ?',
+      en: 'If the observed cost variance is judged representative of the rest of the project, what is the estimate at completion (EAC)?',
+    },
+    options: [
+      { fr: '440 k€ (AC + BAC − EV)', en: '€440k (AC + BAC − EV)' },
+      { fr: '400 k€', en: '€400k' },
+      { fr: '500 k€ (BAC / CPI, avec CPI = 0,80)', en: '€500k (BAC / CPI, with CPI = 0.80)' },
+      { fr: '300 k€', en: '€300k' },
+    ],
+    correct: 2,
+    explanation: {
+      fr: 'CPI = 160/200 = 0,80. Si la tendance se poursuit : EAC = BAC/CPI = 400/0,80 = 500 k€. La formule AC + BAC − EV (440) suppose que l’écart passé ne se reproduira pas ; 400 ignore l’écart ; 300 est le reste à faire (ETC) en tendance.',
+      en: 'CPI = 160/200 = 0.80. If the trend continues: EAC = BAC/CPI = 400/0.80 = €500k. AC + BAC − EV (440) assumes the past variance will not recur; 400 ignores the variance; 300 is the trend ETC.',
+    },
+  },
+  {
+    id: 'gx03',
+    domain: 'process',
+    difficulty: 'medium',
+    ecoTask: 'process-09',
+    exhibit: {
+      kind: 'line',
+      title: { fr: 'Burndown du sprint (points restants)', en: 'Sprint burndown (points remaining)' },
+      xLabel: { fr: 'Jour du sprint', en: 'Sprint day' },
+      xLabels: ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10'],
+      series: [
+        { name: { fr: 'Idéal', en: 'Ideal' }, values: [40, 36, 32, 28, 24, 20, 16, 12, 8, 4, 0], dashed: true },
+        { name: { fr: 'Réel', en: 'Actual' }, values: [40, 38, 38, 36, 36, 35, 35, 33, null, null, null] },
+      ],
+    },
+    question: {
+      fr: 'Nous sommes au jour 7 du sprint. Que doit faire l’équipe ?',
+      en: 'It is day 7 of the sprint. What should the team do?',
+    },
+    options: [
+      { fr: 'Prolonger le sprint de quelques jours pour rattraper le retard', en: 'Extend the sprint by a few days to catch up' },
+      { fr: 'Attendre la revue de sprint pour discuter de l’écart', en: 'Wait for the sprint review to discuss the gap' },
+      { fr: 'Ajouter rapidement des développeurs à l’équipe', en: 'Quickly add developers to the team' },
+      { fr: 'Traiter les obstacles dès la mêlée quotidienne et convenir avec le product owner du contenu à retirer pour protéger l’objectif', en: 'Address impediments at the daily scrum and agree with the product owner what to drop to protect the goal' },
+    ],
+    correct: 3,
+    explanation: {
+      fr: 'Il reste 33 points pour un idéal de 12 : le rythme actuel ne permet pas de finir. On agit tout de suite : lever les obstacles et renégocier le périmètre avec le PO. Prolonger un sprint casse la cadence, attendre la revue est trop tard et ajouter du monde ralentit à court terme.',
+      en: '33 points remain against an ideal of 12: the current pace cannot finish. Act now: remove impediments and renegotiate scope with the PO. Extending a sprint breaks cadence, waiting for the review is too late and adding people slows things down short term.',
+    },
+  },
+  {
+    id: 'gx04',
+    domain: 'process',
+    difficulty: 'medium',
+    ecoTask: 'process-02',
+    exhibit: {
+      kind: 'line',
+      title: { fr: 'Burnup de la release (points)', en: 'Release burnup (points)' },
+      xLabel: { fr: 'Sprint', en: 'Sprint' },
+      xLabels: ['1', '2', '3', '4', '5', '6'],
+      series: [
+        { name: { fr: 'Périmètre total', en: 'Total scope' }, values: [100, 100, 100, 115, 115, 130], dashed: true },
+        { name: { fr: 'Travail terminé', en: 'Work completed' }, values: [18, 36, 52, 66, 80, 94] },
+      ],
+    },
+    question: {
+      fr: 'La cadence de l’équipe est stable, pourtant la date de fin ne cesse de reculer. Quelle est la cause la plus probable et la meilleure réponse ?',
+      en: 'The team’s pace is steady, yet the end date keeps slipping. What is the most likely cause and the best response?',
+    },
+    options: [
+      { fr: 'Le périmètre a augmenté de 30 points : revoir les priorités avec le PO et traiter les ajouts par le contrôle des changements', en: 'Scope grew by 30 points: review priorities with the PO and handle additions through change control' },
+      { fr: 'L’équipe ralentit : renforcer le suivi individuel', en: 'The team is slowing down: strengthen individual monitoring' },
+      { fr: 'Les estimations sont fausses : refaire toutes les estimations', en: 'Estimates are wrong: redo all estimates' },
+      { fr: 'Le graphique est trompeur : un burndown serait plus fiable', en: 'The chart is misleading: a burndown would be more reliable' },
+    ],
+    correct: 0,
+    explanation: {
+      fr: 'Le travail terminé progresse d’environ 15 points par sprint (stable) alors que la ligne de périmètre passe de 100 à 130 : la date recule à cause de l’ajout de périmètre, pas d’un ralentissement. Le burnup est justement l’outil qui rend cet effet visible.',
+      en: 'Completed work grows about 15 points per sprint (steady) while the scope line rises from 100 to 130: the date slips because of added scope, not a slowdown. The burnup is precisely the tool that makes this visible.',
+    },
+  },
+  {
+    id: 'gx05',
+    domain: 'process',
+    difficulty: 'medium',
+    ecoTask: 'process-08',
+    exhibit: {
+      kind: 'bar',
+      title: { fr: 'Vélocité par sprint (points)', en: 'Velocity per sprint (points)' },
+      labels: ['S1', 'S2', 'S3', 'S4', 'S5', 'S6'],
+      values: [18, 22, 20, 24, 21, 23],
+    },
+    question: {
+      fr: 'Il reste 128 points au backlog. Sur la base de la vélocité moyenne des six sprints, combien de sprints faut-il prévoir ?',
+      en: '128 points remain in the backlog. Based on the average velocity of the six sprints, how many sprints should be planned?',
+    },
+    options: [
+      { fr: '5 sprints', en: '5 sprints' },
+      { fr: '7 sprints', en: '7 sprints' },
+      { fr: '6 sprints', en: '6 sprints' },
+      { fr: '4 sprints', en: '4 sprints' },
+    ],
+    correct: 2,
+    explanation: {
+      fr: 'Vélocité moyenne = (18+22+20+24+21+23)/6 = 128/6 ≈ 21,3 points. 128 / 21,3 = 6 sprints. Retenir 5 reviendrait à supposer 25 points par sprint, mieux que le meilleur sprint observé. En pratique, on présente la prévision sous forme de fourchette.',
+      en: 'Average velocity = (18+22+20+24+21+23)/6 = 128/6 ≈ 21.3 points. 128 / 21.3 = 6 sprints. Choosing 5 would assume 25 points per sprint, better than the best observed sprint. In practice the forecast is shown as a range.',
+    },
+  },
+  {
+    id: 'gx06',
+    domain: 'process',
+    difficulty: 'hard',
+    ecoTask: 'process-09',
+    exhibit: {
+      kind: 'line',
+      title: { fr: 'Diagramme de flux cumulé (éléments)', en: 'Cumulative flow diagram (items)' },
+      xLabel: { fr: 'Jour', en: 'Day' },
+      xLabels: ['1', '2', '3', '4', '5', '6'],
+      series: [
+        { name: { fr: 'Démarrés', en: 'Started' }, values: [5, 10, 15, 20, 25, 30] },
+        { name: { fr: 'Entrés en test', en: 'Entered testing' }, values: [3, 7, 11, 15, 19, 23] },
+        { name: { fr: 'Terminés', en: 'Done' }, values: [2, 4, 5, 6, 6, 7] },
+      ],
+    },
+    question: {
+      fr: 'Que révèle ce diagramme et quelle action est la plus pertinente ?',
+      en: 'What does this diagram reveal and which action is most relevant?',
+    },
+    options: [
+      { fr: 'Un goulot en phase de test : limiter le travail en cours et traiter la capacité de test avant de démarrer de nouveaux éléments', en: 'A bottleneck in testing: limit work in progress and address testing capacity before starting new items' },
+      { fr: 'Un flux sain : l’écart entre les lignes montre que l’équipe est occupée', en: 'A healthy flow: the gap between lines shows the team is busy' },
+      { fr: 'Un manque de demande : trouver de nouveaux éléments à démarrer', en: 'A lack of demand: find new items to start' },
+      { fr: 'Un problème d’analyse : ajouter une étape de validation en amont', en: 'An analysis problem: add an upstream validation step' },
+    ],
+    correct: 0,
+    explanation: {
+      fr: 'L’écart entre « Entrés en test » et « Terminés » grandit (1 → 16) alors que les arrivées continuent : le travail s’accumule en test. Le remède est de limiter le WIP et de résoudre la contrainte, pas de démarrer plus. Des lignes qui s’écartent ne signifient pas un flux sain.',
+      en: 'The gap between “Entered testing” and “Done” widens (1 → 16) while arrivals continue: work piles up in testing. The remedy is limiting WIP and resolving the constraint, not starting more. Diverging lines do not mean a healthy flow.',
+    },
+  },
+  {
+    id: 'gx07',
+    domain: 'process',
+    difficulty: 'hard',
+    ecoTask: 'process-08',
+    exhibit: {
+      kind: 'bar',
+      title: { fr: 'Délai de cycle des 12 derniers éléments terminés (jours)', en: 'Cycle time of the last 12 completed items (days)' },
+      labels: ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12'],
+      values: [5, 3, 8, 4, 6, 21, 4, 7, 10, 5, 9, 6],
+    },
+    question: {
+      fr: 'Un client demande un engagement de délai fiable à environ 85 %. Lequel de ces engagements est le mieux fondé sur les données ?',
+      en: 'A customer asks for a turnaround commitment reliable at about 85%. Which commitment is best grounded in the data?',
+    },
+    options: [
+      { fr: '5 jours, soit à peu près le délai médian', en: '5 days, about the median time' },
+      { fr: '21 jours, le délai maximal observé', en: '21 days, the maximum observed' },
+      { fr: '6 jours, la moyenne arrondie', en: '6 days, the rounded average' },
+      { fr: '10 jours : 11 éléments sur 12 ont été traités en 10 jours ou moins', en: '10 days: 11 of 12 items were completed in 10 days or less' },
+    ],
+    correct: 3,
+    explanation: {
+      fr: 'Triés : 3, 4, 4, 5, 5, 6, 6, 7, 8, 9, 10, 21. Avec 10 jours, 11/12 ≈ 92 % des éléments sont couverts ; avec 9 jours, 10/12 ≈ 83 %. Un engagement à 5 ou 6 jours serait tenu environ une fois sur deux ; 21 jours est inutilement prudent.',
+      en: 'Sorted: 3, 4, 4, 5, 5, 6, 6, 7, 8, 9, 10, 21. At 10 days, 11/12 ≈ 92% of items are covered; at 9 days, 10/12 ≈ 83%. A 5- or 6-day commitment would be met about half the time; 21 days is needlessly cautious.',
+    },
+  },
+  {
+    id: 'gx08',
+    domain: 'process',
+    difficulty: 'hard',
+    ecoTask: 'process-07',
+    exhibit: {
+      kind: 'line',
+      title: { fr: 'Carte de contrôle : défauts par livraison', en: 'Control chart: defects per delivery' },
+      xLabel: { fr: 'Livraison', en: 'Delivery' },
+      xLabels: ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15'],
+      series: [
+        { name: { fr: 'Mesure', en: 'Measure' }, values: [5, 4, 6, 5, 4, 5, 4, 6, 6, 7, 6, 7, 6, 7, 6] },
+        { name: { fr: 'Moyenne', en: 'Mean' }, values: [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], dashed: true },
+        { name: { fr: 'Limite haute (UCL)', en: 'Upper limit (UCL)' }, values: [9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9] },
+        { name: { fr: 'Limite basse (LCL)', en: 'Lower limit (LCL)' }, values: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] },
+      ],
+    },
+    question: {
+      fr: 'Aucun point ne sort des limites de contrôle. Que doit conclure le chef de projet ?',
+      en: 'No point falls outside the control limits. What should the project manager conclude?',
+    },
+    options: [
+      { fr: 'Le processus est sous contrôle : aucune action n’est nécessaire', en: 'The process is in control: no action is needed' },
+      { fr: 'Le processus est instable : huit points consécutifs au-dessus de la moyenne suggèrent une cause assignable à rechercher', en: 'The process is unstable: eight consecutive points above the mean suggest an assignable cause to look for' },
+      { fr: 'Les limites de contrôle sont mal calculées et doivent être élargies', en: 'The control limits are miscalculated and must be widened' },
+      { fr: 'Les mesures sont erronées et doivent être refaites', en: 'The measurements are wrong and must be redone' },
+    ],
+    correct: 1,
+    explanation: {
+      fr: 'Règle des sept : sept points consécutifs (ou plus) du même côté de la moyenne signalent un processus non aléatoire, même sans dépasser les limites. Ici huit points se suivent au-dessus de 5. On cherche la cause assignable. Élargir les limites ou refaire les mesures masque le signal.',
+      en: 'Rule of seven: seven or more consecutive points on one side of the mean signal a non-random process even within limits. Here eight points in a row sit above 5. Look for the assignable cause. Widening limits or redoing measures hides the signal.',
+    },
+  },
+  {
+    id: 'gx09',
+    domain: 'process',
+    difficulty: 'medium',
+    ecoTask: 'process-07',
+    exhibit: {
+      kind: 'bar',
+      title: { fr: 'Défauts par catégorie (95 au total)', en: 'Defects by category (95 in total)' },
+      labels: [
+        { fr: 'Interface', en: 'UI' },
+        { fr: 'Perf.', en: 'Perf.' },
+        { fr: 'Sécurité', en: 'Security' },
+        { fr: 'Docs', en: 'Docs' },
+        { fr: 'Autres', en: 'Other' },
+      ],
+      values: [42, 28, 12, 8, 5],
+    },
+    question: {
+      fr: 'Pour réduire le plus de défauts avec un effort limité, où concentrer l’action corrective ?',
+      en: 'To remove the most defects with limited effort, where should corrective action be concentrated?',
+    },
+    options: [
+      { fr: 'Sur chaque catégorie à parts égales', en: 'On each category equally' },
+      { fr: 'Sur la sécurité, car son impact potentiel est le plus grave', en: 'On security, since its potential impact is the most serious' },
+      { fr: 'Sur l’interface et la performance : environ 74 % des défauts (70 sur 95)', en: 'On UI and performance: about 74% of defects (70 of 95)' },
+      { fr: 'Sur les catégories les moins fréquentes, plus faciles à éliminer', en: 'On the least frequent categories, easier to eliminate' },
+    ],
+    correct: 2,
+    explanation: {
+      fr: 'C’est le principe du diagramme de Pareto : peu de causes expliquent l’essentiel des défauts. 42 + 28 = 70, soit 74 % de 95. Répartir l’effort ou viser les petites catégories dilue le gain ; la gravité peut justifier un traitement spécifique mais ne répond pas à la question posée.',
+      en: 'This is the Pareto principle: a few causes explain most defects. 42 + 28 = 70, i.e. 74% of 95. Spreading effort or targeting small categories dilutes the gain; severity may justify specific handling but does not answer the question asked.',
+    },
+  },
+  {
+    id: 'gx10',
+    domain: 'business',
+    difficulty: 'medium',
+    ecoTask: 'business-05',
+    exhibit: {
+      kind: 'matrix',
+      title: { fr: 'Matrice probabilité / impact', en: 'Probability / impact matrix' },
+      xLabel: { fr: 'Impact', en: 'Impact' },
+      yLabel: { fr: 'Probabilité', en: 'Probability' },
+      points: [
+        { label: 'R1', x: 85, y: 80 },
+        { label: 'R2', x: 90, y: 20 },
+        { label: 'R3', x: 20, y: 85 },
+        { label: 'R4', x: 18, y: 18 },
+      ],
+    },
+    question: {
+      fr: 'Quel risque doit recevoir en priorité une réponse planifiée, et que faire de R2 ?',
+      en: 'Which risk should receive a planned response first, and what should be done about R2?',
+    },
+    options: [
+      { fr: 'R3, car il est le plus probable ; R2 est ignoré', en: 'R3, since it is the most likely; R2 is ignored' },
+      { fr: 'R4, car il est le plus facile à traiter ; R2 est transféré', en: 'R4, since it is the easiest to handle; R2 is transferred' },
+      { fr: 'R2, car son impact est le plus fort ; R1 est accepté', en: 'R2, since its impact is the strongest; R1 is accepted' },
+      { fr: 'R1, à la fois probable et à fort impact ; R2 mérite une réponse de secours ou un transfert', en: 'R1, both likely and high-impact; R2 deserves a contingency or transfer response' },
+    ],
+    correct: 3,
+    explanation: {
+      fr: 'R1 se situe dans la zone haute de la matrice (probabilité et impact élevés) : priorité absolue. R2, peu probable mais dévastateur, appelle un plan de secours ou un transfert (assurance, contrat). R3 est probable mais d’impact faible ; R4 peut être surveillé.',
+      en: 'R1 sits in the top zone of the matrix (high probability and impact): top priority. R2, unlikely but devastating, calls for a contingency or transfer (insurance, contract). R3 is likely but low impact; R4 can be monitored.',
+    },
+  },
+  {
+    id: 'gx11',
+    domain: 'people',
+    difficulty: 'medium',
+    ecoTask: 'people-04',
+    exhibit: {
+      kind: 'matrix',
+      title: { fr: 'Grille pouvoir / intérêt des parties prenantes', en: 'Stakeholder power / interest grid' },
+      xLabel: { fr: 'Intérêt', en: 'Interest' },
+      yLabel: { fr: 'Pouvoir', en: 'Power' },
+      points: [
+        { label: { fr: 'Sponsor', en: 'Sponsor' }, x: 88, y: 90 },
+        { label: { fr: 'Régulateur', en: 'Regulator' }, x: 22, y: 85 },
+        { label: { fr: 'Utilisateurs', en: 'End users' }, x: 85, y: 22 },
+        { label: { fr: 'Fournisseur', en: 'Vendor rep' }, x: 20, y: 18 },
+      ],
+    },
+    question: {
+      fr: 'Quelle stratégie d’engagement convient le mieux au régulateur ?',
+      en: 'Which engagement strategy suits the regulator best?',
+    },
+    options: [
+      { fr: 'Le tenir informé en détail de chaque décision d’équipe', en: 'Keep them informed in detail of every team decision' },
+      { fr: 'Le consulter sur les exigences de conformité aux étapes clés, sans le surcharger de détails opérationnels', en: 'Consult them on compliance requirements at key milestones, without overloading them with operational detail' },
+      { fr: 'Le surveiller à distance sans le contacter', en: 'Monitor them from a distance without contact' },
+      { fr: 'L’associer aux réunions quotidiennes de l’équipe', en: 'Involve them in the team’s daily meetings' },
+    ],
+    correct: 1,
+    explanation: {
+      fr: 'Pouvoir élevé et intérêt faible : « tenir satisfait ». On le consulte aux moments qui comptent pour la conformité, sans le noyer d’information. Le tenir informé en détail ou le faire assister aux réunions quotidiennes convient à une partie prenante à intérêt élevé ; l’ignorer est risqué vu son pouvoir.',
+      en: 'High power, low interest: “keep satisfied”. Consult at the moments that matter for compliance without flooding them with information. Detailed updates or daily meetings suit a high-interest stakeholder; ignoring them is risky given their power.',
+    },
+  },
+  {
+    id: 'gx12',
+    domain: 'process',
+    difficulty: 'medium',
+    ecoTask: 'process-04',
+    exhibit: {
+      kind: 'line',
+      title: { fr: 'Histogramme de charge : heures de développement par semaine', en: 'Resource load: development hours per week' },
+      xLabel: { fr: 'Semaine', en: 'Week' },
+      xLabels: ['1', '2', '3', '4', '5', '6', '7', '8'],
+      series: [
+        { name: { fr: 'Demande', en: 'Demand' }, values: [30, 35, 52, 60, 58, 45, 38, 32] },
+        { name: { fr: 'Capacité', en: 'Capacity' }, values: [40, 40, 40, 40, 40, 40, 40, 40], dashed: true },
+      ],
+    },
+    question: {
+      fr: 'Quel est le problème visible et quelle est la première réponse appropriée ?',
+      en: 'What is the visible problem and what is the first appropriate response?',
+    },
+    options: [
+      { fr: 'Surcharge des semaines 3 à 6 : lisser la charge en décalant les tâches qui ont de la marge', en: 'Overload in weeks 3 to 6: level the load by shifting tasks that have float' },
+      { fr: 'Sous-utilisation des semaines 1 et 8 : réduire la capacité', en: 'Under-use in weeks 1 and 8: reduce capacity' },
+      { fr: 'Capacité mal estimée : relever la capacité à 60 heures', en: 'Capacity misjudged: raise capacity to 60 hours' },
+      { fr: 'Aucun problème : la moyenne de la demande reste proche de la capacité', en: 'No problem: average demand stays close to capacity' },
+    ],
+    correct: 0,
+    explanation: {
+      fr: 'La demande dépasse la capacité de 40 h pendant les semaines 3 à 6 (jusqu’à 60 h). Le nivellement des ressources décale les tâches non critiques dans leur marge pour réduire le pic. La moyenne masque la surcharge ; relever la capacité sur le papier ne la crée pas.',
+      en: 'Demand exceeds the 40 h capacity in weeks 3 to 6 (up to 60 h). Resource leveling shifts non-critical tasks within their float to reduce the peak. The average hides the overload; raising capacity on paper does not create it.',
+    },
+  },
+  {
+    id: 'gx13',
+    domain: 'process',
+    difficulty: 'hard',
+    ecoTask: 'process-08',
+    exhibit: {
+      kind: 'network',
+      title: { fr: 'Réseau d’activités (durées en jours)', en: 'Activity network (durations in days)' },
+      nodes: [
+        { id: 'A', dur: 3, x: 20, y: 95 },
+        { id: 'B', dur: 4, x: 150, y: 25 },
+        { id: 'C', dur: 6, x: 150, y: 165 },
+        { id: 'D', dur: 5, x: 300, y: 25 },
+        { id: 'E', dur: 2, x: 300, y: 165 },
+        { id: 'F', dur: 3, x: 440, y: 95 },
+      ],
+      edges: [
+        ['A', 'B'],
+        ['A', 'C'],
+        ['B', 'D'],
+        ['C', 'D'],
+        ['C', 'E'],
+        ['D', 'F'],
+        ['E', 'F'],
+      ],
+    },
+    question: {
+      fr: 'Quelle est la durée minimale du projet et quelle activité dispose d’une marge totale de 2 jours ?',
+      en: 'What is the minimum project duration and which activity has a total float of 2 days?',
+    },
+    options: [
+      { fr: '15 jours ; l’activité E', en: '15 days; activity E' },
+      { fr: '17 jours ; l’activité B', en: '17 days; activity B' },
+      { fr: '17 jours ; l’activité E', en: '17 days; activity E' },
+      { fr: '14 jours ; l’activité B', en: '14 days; activity B' },
+    ],
+    correct: 1,
+    explanation: {
+      fr: 'A-B-D-F = 15 ; A-C-D-F = 3+6+5+3 = 17 (chemin critique) ; A-C-E-F = 14. Durée minimale : 17 jours. B se trouve sur un chemin de 15 : marge de 2 jours. E se trouve sur un chemin de 14 : marge de 3 jours.',
+      en: 'A-B-D-F = 15; A-C-D-F = 3+6+5+3 = 17 (critical path); A-C-E-F = 14. Minimum duration: 17 days. B sits on a 15-day path: 2 days of float. E sits on a 14-day path: 3 days of float.',
+    },
+  },
+  {
+    id: 'gx14',
+    domain: 'people',
+    difficulty: 'medium',
+    ecoTask: 'people-03',
+    exhibit: {
+      kind: 'table',
+      title: { fr: 'Matrice RACI du projet', en: 'Project RACI matrix' },
+      head: [
+        { fr: 'Activité', en: 'Activity' },
+        'PO',
+        { fr: 'Resp. technique', en: 'Tech lead' },
+        'QA',
+        'Sponsor',
+      ],
+      rows: [
+        [{ fr: 'Prioriser le backlog', en: 'Prioritize the backlog' }, 'A/R', 'C', 'I', 'I'],
+        [{ fr: 'Réaliser la recette', en: 'Run acceptance testing' }, 'C', 'C', 'A/R', 'I'],
+        [{ fr: 'Approuver la mise en production', en: 'Approve the release' }, 'A', 'R', 'C', 'A'],
+        [{ fr: 'Gérer les environnements', en: 'Manage environments' }, 'I', 'A/R', 'C', '—'],
+      ],
+    },
+    question: {
+      fr: 'Quelle anomalie le chef de projet doit-il corriger dans cette matrice ?',
+      en: 'Which anomaly should the project manager fix in this matrix?',
+    },
+    options: [
+      { fr: 'Le sponsor n’intervient pas dans la gestion des environnements', en: 'The sponsor is not involved in managing environments' },
+      { fr: 'Le responsable technique est consulté trop souvent', en: 'The tech lead is consulted too often' },
+      { fr: 'L’approbation de la mise en production a deux responsables finaux (A) : n’en garder qu’un', en: 'Release approval has two accountable owners (A): keep only one' },
+      { fr: 'La QA devrait être responsable de toutes les activités', en: 'QA should be responsible for all activities' },
+    ],
+    correct: 2,
+    explanation: {
+      fr: 'Dans une RACI, chaque activité a un seul « A » (celui qui répond du résultat). Deux « A » créent un flou de responsabilité et des décisions bloquées. Un « — » pour le sponsor ou des « C » nombreux ne sont pas des anomalies.',
+      en: 'In a RACI, each activity has exactly one “A” (who answers for the outcome). Two “A”s blur accountability and block decisions. A “—” for the sponsor or many “C”s are not anomalies.',
+    },
+  },
+  {
+    id: 'gx15',
+    domain: 'business',
+    difficulty: 'hard',
+    ecoTask: 'business-05',
+    exhibit: {
+      kind: 'table',
+      title: { fr: 'Options d’approvisionnement (k€)', en: 'Sourcing options (k€)' },
+      head: [
+        { fr: 'Option', en: 'Option' },
+        { fr: 'Probabilité de succès', en: 'Success probability' },
+        { fr: 'Gain si succès', en: 'Gain if success' },
+        { fr: 'Perte si échec', en: 'Loss if failure' },
+      ],
+      rows: [
+        [{ fr: 'Développer en interne', en: 'Build in-house' }, '60 %', '+500', '−100'],
+        [{ fr: 'Acheter une solution', en: 'Buy a solution' }, '80 %', '+350', '−50'],
+        [{ fr: 'Externaliser', en: 'Outsource' }, '90 %', '+250', '0'],
+      ],
+    },
+    question: {
+      fr: 'En vous fondant sur la valeur monétaire attendue (EMV), quelle option est la plus avantageuse ?',
+      en: 'Based on expected monetary value (EMV), which option is the most advantageous?',
+    },
+    options: [
+      { fr: 'Développer en interne, pour le gain potentiel le plus élevé', en: 'Build in-house, for the highest potential gain' },
+      { fr: 'Externaliser, pour la probabilité de succès la plus forte', en: 'Outsource, for the highest probability of success' },
+      { fr: 'Acheter une solution : EMV de 270 k€', en: 'Buy a solution: EMV of €270k' },
+      { fr: 'Développer en interne et acheter : EMV identiques', en: 'Build in-house and buy: identical EMVs' },
+    ],
+    correct: 2,
+    explanation: {
+      fr: 'EMV interne = 0,6×500 + 0,4×(−100) = 260. Achat = 0,8×350 + 0,2×(−50) = 270. Externalisation = 0,9×250 + 0,1×0 = 225. Le gain maximal ou la probabilité seule ne suffisent pas : on combine les deux.',
+      en: 'In-house EMV = 0.6×500 + 0.4×(−100) = 260. Buy = 0.8×350 + 0.2×(−50) = 270. Outsource = 0.9×250 + 0.1×0 = 225. Maximum gain or probability alone is not enough: combine both.',
+    },
+  },
+  {
+    id: 'gx16',
+    domain: 'process',
+    difficulty: 'hard',
+    ecoTask: 'process-06',
+    exhibit: {
+      kind: 'line',
+      title: { fr: 'Courbes en S du projet (k€ cumulés)', en: 'Project S-curves (cumulative k€)' },
+      xLabel: { fr: 'Mois', en: 'Month' },
+      xLabels: ['1', '2', '3', '4', '5', '6', '7', '8'],
+      series: [
+        { name: { fr: 'Valeur planifiée (PV)', en: 'Planned value (PV)' }, values: [10, 25, 45, 70, 100, 130, 160, 190], dashed: true },
+        { name: { fr: 'Valeur acquise (EV)', en: 'Earned value (EV)' }, values: [8, 20, 35, 55, 78, 100, 125, 150] },
+        { name: { fr: 'Coût réel (AC)', en: 'Actual cost (AC)' }, values: [10, 27, 48, 76, 105, 140, 172, 205] },
+      ],
+    },
+    question: {
+      fr: 'Quelle lecture du mois 8 est correcte ?',
+      en: 'Which reading of month 8 is correct?',
+    },
+    options: [
+      { fr: 'En avance sur le planning mais en dépassement de budget', en: 'Ahead of schedule but over budget' },
+      { fr: 'En retard (SPI ≈ 0,79) et en dépassement de coût (CPI ≈ 0,73)', en: 'Behind schedule (SPI ≈ 0.79) and over cost (CPI ≈ 0.73)' },
+      { fr: 'En retard mais sous le budget', en: 'Behind schedule but under budget' },
+      { fr: 'Conforme : les trois courbes évoluent dans la même direction', en: 'On track: the three curves move in the same direction' },
+    ],
+    correct: 1,
+    explanation: {
+      fr: 'EV (150) < PV (190) : retard, SPI = 150/190 ≈ 0,79. AC (205) > EV (150) : dépassement, CPI = 150/205 ≈ 0,73. L’écart de coût se mesure entre EV et AC, pas entre PV et AC. Des courbes qui montent toutes ne disent rien de l’écart.',
+      en: 'EV (150) < PV (190): behind, SPI = 150/190 ≈ 0.79. AC (205) > EV (150): over cost, CPI = 150/205 ≈ 0.73. Cost variance is measured between EV and AC, not PV and AC. Curves that all rise say nothing about the gap.',
+    },
+  },
+  {
+    id: 'gx17',
+    domain: 'business',
+    difficulty: 'medium',
+    ecoTask: 'business-06',
+    exhibit: {
+      kind: 'line',
+      title: { fr: 'Bénéfices cumulés (k€) — livraison faite au mois 3', en: 'Cumulative benefits (k€) — delivery done in month 3' },
+      xLabel: { fr: 'Mois', en: 'Month' },
+      xLabels: ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12'],
+      series: [
+        { name: { fr: 'Bénéfices prévus', en: 'Planned benefits' }, values: [0, 0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200], dashed: true },
+        { name: { fr: 'Bénéfices réalisés', en: 'Realized benefits' }, values: [0, 0, 5, 10, 12, 15, 16, 18, 19, 20, 21, 22] },
+      ],
+    },
+    question: {
+      fr: 'Le projet a livré à temps et dans le budget, mais les bénéfices restent loin du plan. Quelle est la meilleure démarche ?',
+      en: 'The project delivered on time and on budget, but benefits remain far from plan. What is the best approach?',
+    },
+    options: [
+      { fr: 'Considérer le projet comme réussi : les livrables sont conformes', en: 'Consider the project successful: deliverables conform' },
+      { fr: 'Attribuer l’écart à des prévisions trop optimistes et les corriger', en: 'Attribute the gap to over-optimistic forecasts and correct them' },
+      { fr: 'Analyser avec le responsable des bénéfices les causes (adoption, usage, processus) et convenir d’actions pour les réaliser', en: 'Analyze with the benefits owner the causes (adoption, usage, processes) and agree actions to realize them' },
+      { fr: 'Attendre l’année suivante pour confirmer la tendance', en: 'Wait until next year to confirm the trend' },
+    ],
+    correct: 2,
+    explanation: {
+      fr: 'Livrer n’est pas réaliser la valeur : à 22 k€ pour 200 prévus, le gain n’est pas là. On cherche avec le responsable des bénéfices ce qui freine (adoption, usage) et on agit. Conclure au succès, réécrire les prévisions ou attendre ne règle rien.',
+      en: 'Delivering is not realizing value: at €22k versus €200k planned, the gain is missing. Find with the benefits owner what holds it back (adoption, usage) and act. Declaring success, rewriting forecasts or waiting solves nothing.',
+    },
+  },
+  {
+    id: 'gx18',
+    domain: 'people',
+    difficulty: 'medium',
+    ecoTask: 'people-03',
+    exhibit: {
+      kind: 'bar',
+      title: { fr: 'Enquête d’équipe (score moyen sur 5)', en: 'Team survey (average score out of 5)' },
+      labels: [
+        { fr: 'Clarté des objectifs', en: 'Goal clarity' },
+        { fr: 'Collaboration', en: 'Collaboration' },
+        { fr: 'Sécurité psych.', en: 'Psych. safety' },
+        { fr: 'Charge', en: 'Workload' },
+        { fr: 'Évolution', en: 'Growth' },
+      ],
+      values: [4.2, 3.9, 2.1, 3.0, 3.6],
+    },
+    question: {
+      fr: 'Quelle priorité de leadership ressort de cette enquête ?',
+      en: 'Which leadership priority emerges from this survey?',
+    },
+    options: [
+      { fr: 'Clarifier davantage les objectifs, dimension la mieux notée', en: 'Clarify objectives further, the best-rated dimension' },
+      { fr: 'Renforcer la sécurité psychologique : instaurer des échanges où l’on peut parler sans crainte et en montrer l’exemple', en: 'Strengthen psychological safety: set up exchanges where people can speak without fear and model it' },
+      { fr: 'Ne rien changer : la moyenne générale est supérieure à 3', en: 'Change nothing: the overall average is above 3' },
+      { fr: 'Réduire l’enquête, qui crée de l’inquiétude', en: 'Reduce the survey, which creates anxiety' },
+    ],
+    correct: 1,
+    explanation: {
+      fr: 'La sécurité psychologique, à 2,1/5, est la dimension la plus faible : sans elle, les problèmes ne remontent pas. Le leader crée des espaces d’expression et montre l’exemple. Une moyenne globale correcte masque la faiblesse ; ce qui va bien n’a pas besoin d’effort supplémentaire.',
+      en: 'Psychological safety, at 2.1/5, is the weakest dimension: without it problems do not surface. The leader creates spaces for expression and models it. A decent overall average hides the weakness; what is going well needs no extra effort.',
+    },
+  },
+  {
+    id: 'gx19',
+    domain: 'business',
+    difficulty: 'medium',
+    ecoTask: 'business-07',
+    exhibit: {
+      kind: 'bar',
+      title: { fr: 'Taux d’adoption du nouvel outil par service (cible 70 %)', en: 'Adoption rate of the new tool by department (target 70%)' },
+      labels: [
+        { fr: 'RH', en: 'HR' },
+        { fr: 'Finance', en: 'Finance' },
+        { fr: 'Opérations', en: 'Operations' },
+        { fr: 'Ventes', en: 'Sales' },
+      ],
+      values: [82, 38, 76, 71],
+      unit: ' %',
+    },
+    question: {
+      fr: 'Comment le chef de projet doit-il agir face à ces résultats ?',
+      en: 'How should the project manager act on these results?',
+    },
+    options: [
+      { fr: 'Féliciter les quatre services : la moyenne dépasse la cible', en: 'Congratulate all four departments: the average exceeds the target' },
+      { fr: 'Rendre l’outil obligatoire pour tous sous peine de sanction', en: 'Make the tool mandatory for all under threat of sanction' },
+      { fr: 'Retirer l’outil de la Finance, qui n’en a visiblement pas besoin', en: 'Withdraw the tool from Finance, which clearly does not need it' },
+      { fr: 'Comprendre les freins de la Finance et lui apporter un accompagnement ciblé (formation, relais, ajustements)', en: 'Understand Finance’s barriers and provide targeted support (training, champions, adjustments)' },
+    ],
+    correct: 3,
+    explanation: {
+      fr: 'La Finance (38 %) est loin de la cible alors que les autres services l’atteignent. On identifie les obstacles propres à ce service et on adapte l’accompagnement. La moyenne masque l’écart ; la contrainte ou le retrait ne traitent pas les causes.',
+      en: 'Finance (38%) is far from the target while the others reach it. Identify this department’s specific obstacles and adapt support. The average hides the gap; coercion or withdrawal does not address causes.',
+    },
+  },
+  {
+    id: 'gx20',
+    domain: 'process',
+    difficulty: 'hard',
+    ecoTask: 'process-02',
+    exhibit: {
+      kind: 'table',
+      title: { fr: 'Éléments du backlog à prioriser (valeur selon le PO)', en: 'Backlog items to prioritize (value per the PO)' },
+      head: [
+        { fr: 'Élément', en: 'Item' },
+        { fr: 'Valeur (k€/an)', en: 'Value (k€/yr)' },
+        { fr: 'Effort (points)', en: 'Effort (points)' },
+        { fr: 'Dépendance', en: 'Dependency' },
+      ],
+      rows: [
+        ['F1', '120', '20', '—'],
+        ['F2', '90', '5', '—'],
+        ['F3', '150', '30', 'F4'],
+        ['F4', '30', '10', '—'],
+      ],
+    },
+    question: {
+      fr: 'Le sprint peut absorber 15 points. Quel élément prendre en premier selon la valeur par point d’effort ?',
+      en: 'The sprint can absorb 15 points. Which item should be taken first based on value per effort point?',
+    },
+    options: [
+      { fr: 'F3, qui a la plus grande valeur absolue', en: 'F3, which has the highest absolute value' },
+      { fr: 'F2 : 18 k€ par point, et il tient dans le sprint', en: 'F2: €18k per point, and it fits in the sprint' },
+      { fr: 'F1, plus rentable que F2 une fois les dépendances prises en compte', en: 'F1, more profitable than F2 once dependencies are considered' },
+      { fr: 'F4, car F3 en dépend', en: 'F4, since F3 depends on it' },
+    ],
+    correct: 1,
+    explanation: {
+      fr: 'Valeur par point : F1 = 6, F2 = 18, F3 = 5, F4 = 3. F2 est de loin le plus rentable et ne coûte que 5 points. F3 est grand, peu rentable par point et dépend de F4 ; F4 n’a de sens qu’en tant que prérequis de F3.',
+      en: 'Value per point: F1 = 6, F2 = 18, F3 = 5, F4 = 3. F2 is by far the most profitable and costs only 5 points. F3 is large, weak per point and depends on F4; F4 only makes sense as F3’s prerequisite.',
+    },
+  },
+]

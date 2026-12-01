@@ -62,6 +62,12 @@ final class Questions
                     'scenario' => ['fr' => $r['case_scenario_fr'], 'en' => $r['case_scenario_en']],
                 ];
             }
+            if (!empty($r['exhibit_json'])) {
+                $ex = json_decode((string) $r['exhibit_json'], true);
+                if (is_array($ex)) {
+                    $item['exhibit'] = $ex;
+                }
+            }
             if (!empty($r['correct_multiple'])) {
                 $decoded = json_decode((string) $r['correct_multiple'], true);
                 if (is_array($decoded)) {

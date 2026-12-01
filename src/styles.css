@@ -2288,3 +2288,49 @@ select:focus-visible {
   white-space: pre-line;
   font-size: 0.95rem;
 }
+
+/* ───────── exhibits (graphics & tables attached to a question) ───────── */
+.exhibit {
+  margin: 0 0 1rem;
+  padding: 0.75rem 0.9rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #fff;
+}
+.exhibit figcaption {
+  margin: 0 0 0.4rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--primary-dark);
+}
+.exhibit-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.exhibit-svg .ex-grid { stroke: var(--border); stroke-width: 1; }
+.exhibit-svg .ex-tick { fill: var(--text-muted); font-size: 12px; }
+.exhibit-svg .ex-axis { fill: var(--text-muted); font-size: 12px; font-style: italic; }
+.exhibit-svg .ex-val { fill: var(--text); font-size: 13px; font-weight: 700; }
+.exhibit-svg .ex-matrix { fill: var(--primary-soft); stroke: var(--border); }
+.exhibit-svg .ex-node { fill: var(--primary-soft); stroke: var(--primary); stroke-width: 1.5; }
+.exhibit-svg .ex-node-line { stroke: var(--primary); stroke-width: 1; }
+.exhibit-svg .ex-node-id { fill: var(--text); font-size: 14px; font-weight: 700; }
+.exhibit-svg .ex-edge { stroke: var(--text-muted); stroke-width: 1.6; }
+.exhibit-svg .ex-arrowhead { fill: var(--text-muted); }
+.exhibit-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1.1rem;
+  margin: 0.2rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+.exhibit-legend li { display: inline-flex; align-items: center; gap: 0.4rem; }
+.exhibit-table-wrap { overflow-x: auto; }
+.exhibit-table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+.exhibit-table th,
+.exhibit-table td { padding: 0.35rem 0.6rem; border: 1px solid var(--border); text-align: left; }
+.exhibit-table th { background: var(--primary-soft); color: var(--text); }
