@@ -268,6 +268,11 @@ const fr = {
 
   // readiness
   whyOthersWrong: 'Pourquoi les autres réponses sont fausses',
+  tutorButton: 'Explique-moi',
+  tutorThinking: 'Le tuteur réfléchit…',
+  tutorPlaceholder: 'Une question de plus ? (ex. : pourquoi pas la B ?)',
+  tutorSend: 'Envoyer',
+  tutorNote: "Réponse générée par une IA : vérifiez avec l'explication officielle. Messages restants aujourd'hui : {n}.",
   aiTitle: 'Débrief personnalisé (IA)',
   aiIntro:
     "Une analyse de vos résultats par l'IA : schémas d'erreurs, points forts, priorités par tâche ECO et plan pour les 7 prochains jours.",
@@ -587,6 +592,11 @@ const en: typeof fr = {
 
   // readiness
   whyOthersWrong: 'Why the other answers are wrong',
+  tutorButton: 'Explain it to me',
+  tutorThinking: 'The tutor is thinking…',
+  tutorPlaceholder: 'Another question? (e.g. why not B?)',
+  tutorSend: 'Send',
+  tutorNote: 'AI-generated answer: double-check against the official explanation. Messages left today: {n}.',
   aiTitle: 'Personalised debrief (AI)',
   aiIntro:
     'An AI analysis of your results: mistake patterns, strengths, priorities by ECO task and a plan for the next 7 days.',

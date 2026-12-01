@@ -90,6 +90,11 @@ export interface DebriefItem {
   chosen: string[]
 }
 
+export interface TutorMessage {
+  role: 'user' | 'assistant'
+  content: string
+}
+
 export interface ExamDebrief {
   summary: string
   readiness: 'not_ready' | 'progressing' | 'close' | 'ready'
@@ -137,6 +142,8 @@ export const api = {
   dueReview: () => request<ReviewItem[]>('/api/review/due'),
   allReview: () => request<ReviewItem[]>('/api/review/all'),
   taskStats: () => request<TaskStat[]>('/api/task-stats'),
+  aiTutor: (body: { questionId: string; lang: string; chosen: string[]; thread: TutorMessage[] }) =>
+    request<{ reply: string; remaining: number }>('/api/ai/tutor', { method: 'POST', body }),
   examDebrief: (body: { lang: string; mode: string; durationSec?: number; items: DebriefItem[] }) =>
     request<ExamDebrief>('/api/ai/exam-debrief', { method: 'POST', body }),
 

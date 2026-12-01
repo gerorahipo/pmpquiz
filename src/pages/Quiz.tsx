@@ -3,6 +3,7 @@ import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import { useI18n } from '../i18n'
 import { api } from '../api'
 import AiDebrief from '../components/AiDebrief'
+import AiTutor from '../components/AiTutor'
 import CaseBox from '../components/CaseBox'
 import { loadEcoTasks, loadConcepts } from '../content'
 import { MODE_LABEL_KEYS, parseMode, formatDuration, MODE_TIME_LIMIT, isExamMode } from '../modeMeta'
@@ -633,6 +634,11 @@ export default function Quiz() {
               {L(current.explanation)}
             </p>
             <OptionNotes question={current} correctSet={correctSet} />
+            <AiTutor
+              key={current.id}
+              questionId={current.id}
+              chosen={(selections[index] ?? []).map((oi) => L(current.options[oi]))}
+            />
           </div>
         )}
 

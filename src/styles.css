@@ -2345,3 +2345,11 @@ select:focus-visible {
 .ai-patterns li strong { display: block; }
 .ai-task { font-weight: 700; }
 .ai-note { margin-top: 1rem; font-size: 0.8rem; }
+.ai-tutor { margin-top: 0.8rem; }
+.ai-thread { display: grid; gap: 0.5rem; }
+.ai-msg { margin: 0; padding: 0.6rem 0.8rem; border-radius: 10px; white-space: pre-wrap; line-height: 1.5; }
+.ai-msg-assistant { background: #fff; border: 1px solid var(--border); }
+.ai-msg-user { background: var(--primary-soft); justify-self: end; max-width: 90%; }
+.ai-followup { display: flex; gap: 0.5rem; }
+.ai-followup input { flex: 1; min-width: 0; padding: 0.5rem 0.7rem; border: 1px solid var(--border); border-radius: 8px; font: inherit; }
+.ai-error { margin: 0.5rem 0 0; }

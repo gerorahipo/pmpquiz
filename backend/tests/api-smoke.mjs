@@ -69,6 +69,9 @@ ok('list attempts', Array.isArray(list.json) && list.json.length === 1 && list.j
 ok('ai debrief requires auth', (await call('POST', '/api/ai/exam-debrief', { items: [] })).status === 401)
 const aiBad = (await call('POST', '/api/ai/exam-debrief', { items: [] }, token)).status
 ok('ai debrief rejects empty input (422) or reports no key (503)', aiBad === 422 || aiBad === 503, String(aiBad))
+ok('ai tutor requires auth', (await call('POST', '/api/ai/tutor', {})).status === 401)
+const tutorBad = (await call('POST', '/api/ai/tutor', { questionId: 'does-not-exist' }, token)).status
+ok('ai tutor rejects unknown question (422) or reports no key (503)', tutorBad === 422 || tutorBad === 503, String(tutorBad))
 const qid = all.find((q) => q.ecoTask === 'process-04').id
 ok('record wrong answer', (await call('POST', '/api/answers', { questionId: qid, correct: false }, token)).status < 300)
 ok('record right answer', (await call('POST', '/api/answers', { questionId: all[3].id, correct: true }, token)).status < 300)

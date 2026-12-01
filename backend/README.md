@@ -123,6 +123,8 @@ curl -s $API/api/review/all -H "Authorization: Bearer $TOKEN" | head -c 300
 
 ## Débrief IA (optionnel)
 
+`POST /api/ai/tutor` (JWT) : tuteur « Explique-moi » après une réponse (explication ciblée sur l'option choisie + 4 questions de suivi).
+
 `POST /api/ai/exam-debrief` (JWT) analyse un examen blanc avec l'API Claude : schémas d'erreurs, points forts, priorités par tâche ECO, plan à 7 jours. La clé reste côté serveur ; le prompt est construit depuis la banque de questions (ni nom ni e-mail) ; plafond par utilisateur et par 24 h.
 
 | Variable | Rôle | Défaut |
@@ -130,6 +132,7 @@ curl -s $API/api/review/all -H "Authorization: Bearer $TOKEN" | head -c 300
 | `ANTHROPIC_API_KEY` | clé API (sans elle : 503 `ai-unavailable`, l'interface l'indique) | — |
 | `AI_MODEL` | modèle utilisé | `claude-sonnet-5-5` |
 | `AI_DAILY_LIMIT` | débriefs max par utilisateur / 24 h | `5` |
+| `AI_TUTOR_DAILY_LIMIT` | messages max du tuteur « Explique-moi » par utilisateur / 24 h | `30` |
 
 Sous DDEV, créer `.ddev/config.local.yaml` (ignoré par git) :
 

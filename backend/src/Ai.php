@@ -27,11 +27,17 @@ final class Ai
         return max(1, (int) Config::env('AI_DAILY_LIMIT', '5'));
     }
 
+    /** Maximum tutor replies per user per rolling 24 h (short answers, so a higher cap). */
+    public static function tutorLimit(): int
+    {
+        return max(1, (int) Config::env('AI_TUTOR_DAILY_LIMIT', '30'));
+    }
+
     /**
-     * Single-turn completion. Returns the text of the reply.
+     * Completion from a single user message or a full message list. Returns the text of the reply.
      * @throws \RuntimeException on transport / API errors (message never contains the key)
      */
-    public static function complete(string $system, string $user, int $maxTokens = 1800): string
+    public static function complete(string $system, string|array $user, int $maxTokens = 1800): string
     {
         $key = self::apiKey();
         if ($key === null) {
@@ -42,7 +48,7 @@ final class Ai
             'model' => self::model(),
             'max_tokens' => $maxTokens,
             'system' => $system,
-            'messages' => [['role' => 'user', 'content' => $user]],
+            'messages' => is_array($user) ? $user : [['role' => 'user', 'content' => $user]],
         ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
 
         $ch = curl_init($base . '/v1/messages');
