@@ -4,6 +4,7 @@ import { useI18n } from '../i18n'
 import { api } from '../api'
 import { loadEcoTasks } from '../content'
 import type { EcoTask } from '../data/ecoTasks'
+import AiTutor from '../components/AiTutor'
 import CaseBox from '../components/CaseBox'
 import type { Domain, MissedEntry, Question, TaskStat } from '../types'
 
@@ -151,6 +152,7 @@ export default function Missed() {
                       <div className="feedback feedback-good missed-answer">
                         <p className="feedback-title">{L(question.options[question.correct])}</p>
                         <p>{L(question.explanation)}</p>
+                        <AiTutor questionId={question.id} chosen={[]} />
                       </div>
                     )}
                   </div>

@@ -155,3 +155,16 @@ CREATE TABLE IF NOT EXISTS ai_usage (
   CONSTRAINT fk_ai_usage_user FOREIGN KEY (user_id)
     REFERENCES users (id) ON DELETE CASCADE ON UPDATE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- ─────────────────────── personalised study plan (latest only) ───────────────────────
+CREATE TABLE IF NOT EXISTS study_plans (
+  user_id         BIGINT UNSIGNED NOT NULL,
+  exam_date       DATE NOT NULL,
+  hours_per_week  TINYINT UNSIGNED NOT NULL,
+  lang            CHAR(2) NOT NULL DEFAULT 'fr',
+  plan_json       MEDIUMTEXT NOT NULL,
+  generated_at    TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (user_id),
+  CONSTRAINT fk_studyplans_user FOREIGN KEY (user_id)
+    REFERENCES users (id) ON DELETE CASCADE ON UPDATE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

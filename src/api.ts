@@ -95,6 +95,36 @@ export interface TutorMessage {
   content: string
 }
 
+export interface PlanSession {
+  day: string
+  minutes: number
+  type: 'drill' | 'review' | 'confusions' | 'sheet' | 'exam' | 'expert' | 'rest'
+  task: string | null
+  title: string
+}
+
+export interface PlanWeek {
+  week: number
+  focus: string
+  hours: number
+  sessions: PlanSession[]
+}
+
+export interface StudyPlanData {
+  summary: string
+  strategy: string
+  weeks: PlanWeek[]
+  milestones: { week: number; title: string }[]
+}
+
+export interface StudyPlanResponse {
+  examDate?: string
+  hoursPerWeek?: number
+  generatedAt?: string
+  plan: StudyPlanData | null
+  remaining?: number
+}
+
 export interface ExamDebrief {
   summary: string
   readiness: 'not_ready' | 'progressing' | 'close' | 'ready'
@@ -142,6 +172,9 @@ export const api = {
   dueReview: () => request<ReviewItem[]>('/api/review/due'),
   allReview: () => request<ReviewItem[]>('/api/review/all'),
   taskStats: () => request<TaskStat[]>('/api/task-stats'),
+  getStudyPlan: () => request<StudyPlanResponse>('/api/study-plan'),
+  createStudyPlan: (body: { lang: string; examDate: string; hoursPerWeek: number }) =>
+    request<StudyPlanResponse>('/api/ai/study-plan', { method: 'POST', body }),
   aiTutor: (body: { questionId: string; lang: string; chosen: string[]; thread: TutorMessage[] }) =>
     request<{ reply: string; remaining: number }>('/api/ai/tutor', { method: 'POST', body }),
   examDebrief: (body: { lang: string; mode: string; durationSec?: number; items: DebriefItem[] }) =>

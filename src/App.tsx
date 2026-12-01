@@ -18,6 +18,7 @@ import Stats from './pages/Stats'
 import Auth from './pages/Auth'
 import Profile from './pages/Profile'
 import Confusions from './pages/Confusions'
+import StudyPlan from './pages/StudyPlan'
 import Avatar from './components/Avatar'
 
 function Logo() {
@@ -115,6 +116,7 @@ export default function App() {
           <Route path="/stats" element={<Stats />} />
           <Route path="/profile" element={<Profile />} />
           <Route path="/confusions" element={<Confusions />} />
+          <Route path="/plan" element={<StudyPlan />} />
         </Routes>
       </main>
 

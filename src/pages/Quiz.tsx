@@ -423,6 +423,7 @@ export default function Quiz() {
                       {L(q.explanation)}
                     </p>
                     <OptionNotes question={q} correctSet={correctSet} />
+                    <AiTutor questionId={q.id} chosen={sel.map((oi) => L(q.options[oi]))} />
                   </div>
                 </details>
               )

@@ -100,6 +100,17 @@ export default function Home() {
 
         <section className="card feature-card">
           <svg viewBox="0 0 24 24" className="feature-icon" aria-hidden="true">
+            <path d="M4 5h16v15H4zM4 10h16M8 3v4M16 3v4M8 14h3" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+          <h2>{t('planCardTitle')}</h2>
+          <p>{t('planCardText')}</p>
+          <Link className="btn btn-secondary" to="/plan">
+            {t('planCardButton')}
+          </Link>
+        </section>
+
+        <section className="card feature-card">
+          <svg viewBox="0 0 24 24" className="feature-icon" aria-hidden="true">
             <path d="M7 7h10M7 12h10M7 17h6M4 4h16v16H4z" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
           <h2>{t('confusionsTitle')}</h2>

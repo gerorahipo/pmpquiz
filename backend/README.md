@@ -123,6 +123,8 @@ curl -s $API/api/review/all -H "Authorization: Bearer $TOKEN" | head -c 300
 
 ## Débrief IA (optionnel)
 
+`POST /api/ai/study-plan` (JWT) + `GET /api/study-plan` : plan d'étude semaine par semaine (date d'examen, heures par semaine, résultats par tâche ECO, file de révision) ; 3 générations par 24 h, dernier plan conservé dans `study_plans`.
+
 `POST /api/ai/tutor` (JWT) : tuteur « Explique-moi » après une réponse (explication ciblée sur l'option choisie + 4 questions de suivi).
 
 `POST /api/ai/exam-debrief` (JWT) analyse un examen blanc avec l'API Claude : schémas d'erreurs, points forts, priorités par tâche ECO, plan à 7 jours. La clé reste côté serveur ; le prompt est construit depuis la banque de questions (ni nom ni e-mail) ; plafond par utilisateur et par 24 h.

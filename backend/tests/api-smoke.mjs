@@ -72,6 +72,11 @@ ok('ai debrief rejects empty input (422) or reports no key (503)', aiBad === 422
 ok('ai tutor requires auth', (await call('POST', '/api/ai/tutor', {})).status === 401)
 const tutorBad = (await call('POST', '/api/ai/tutor', { questionId: 'does-not-exist' }, token)).status
 ok('ai tutor rejects unknown question (422) or reports no key (503)', tutorBad === 422 || tutorBad === 503, String(tutorBad))
+ok('study plan requires auth', (await call('GET', '/api/study-plan')).status === 401)
+const sp = await call('GET', '/api/study-plan', undefined, token)
+ok('study plan empty for a new user', sp.status === 200 && sp.json.plan === null)
+const spBad = (await call('POST', '/api/ai/study-plan', { examDate: '2020-01-01', hoursPerWeek: 8 }, token)).status
+ok('study plan rejects a past date (422) or reports no key (503)', spBad === 422 || spBad === 503, String(spBad))
 const qid = all.find((q) => q.ecoTask === 'process-04').id
 ok('record wrong answer', (await call('POST', '/api/answers', { questionId: qid, correct: false }, token)).status < 300)
 ok('record right answer', (await call('POST', '/api/answers', { questionId: all[3].id, correct: true }, token)).status < 300)

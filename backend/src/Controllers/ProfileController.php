@@ -120,7 +120,7 @@ final class ProfileController
 
         $pdo = Database::pdo();
         $pdo->beginTransaction();
-        foreach (['attempts', 'missed', 'task_stats'] as $table) {
+        foreach (['attempts', 'missed', 'task_stats', 'study_plans'] as $table) {
             $pdo->prepare("DELETE FROM $table WHERE user_id = ?")->execute([$userId]);
         }
         $pdo->commit();

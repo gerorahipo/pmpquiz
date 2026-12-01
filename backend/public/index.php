@@ -61,6 +61,8 @@ $router->get('/api/task-stats', [$quiz, 'taskStats']);
 // ── AI (auth required; needs ANTHROPIC_API_KEY on the server) ──
 $router->post('/api/ai/exam-debrief', [$ai, 'examDebrief']);
 $router->post('/api/ai/tutor', [$ai, 'tutor']);
+$router->post('/api/ai/study-plan', [$ai, 'studyPlan']);
+$router->get('/api/study-plan', [$ai, 'getStudyPlan']);
 
 try {
     $router->dispatch(Request::capture());
