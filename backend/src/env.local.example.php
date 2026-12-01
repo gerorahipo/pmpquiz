@@ -25,6 +25,10 @@ $overrides = [
     'JWT_TTL' => (string) (7 * 24 * 3600),
     // The production origin serving the frontend, e.g. https://quiz.example.com
     'CORS_ALLOW_ORIGIN' => 'change-me',
+    // Optional AI debrief (Anthropic API key, server-side only). Leave empty to disable.
+    'ANTHROPIC_API_KEY' => '',
+    'AI_MODEL' => 'claude-sonnet-5-5',
+    'AI_DAILY_LIMIT' => '5',
 ];
 
 foreach ($overrides as $key => $value) {

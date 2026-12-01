@@ -143,3 +143,15 @@ CREATE TABLE IF NOT EXISTS task_stats (
   CONSTRAINT fk_taskstats_task FOREIGN KEY (task_id)
     REFERENCES eco_tasks (id) ON DELETE CASCADE ON UPDATE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- ─────────────────────── AI usage (per-user daily cap) ───────────────────────
+CREATE TABLE IF NOT EXISTS ai_usage (
+  id         BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+  user_id    BIGINT UNSIGNED NOT NULL,
+  kind       VARCHAR(32) NOT NULL,
+  created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (id),
+  KEY idx_ai_usage_user (user_id, kind, created_at),
+  CONSTRAINT fk_ai_usage_user FOREIGN KEY (user_id)
+    REFERENCES users (id) ON DELETE CASCADE ON UPDATE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

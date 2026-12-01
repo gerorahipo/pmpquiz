@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import { useI18n } from '../i18n'
 import { api } from '../api'
+import AiDebrief from '../components/AiDebrief'
 import CaseBox from '../components/CaseBox'
 import { loadEcoTasks, loadConcepts } from '../content'
 import { MODE_LABEL_KEYS, parseMode, formatDuration, MODE_TIME_LIMIT, isExamMode } from '../modeMeta'
@@ -370,6 +371,22 @@ export default function Quiz() {
             </Link>
           </div>
         </div>
+
+        {total >= 20 && answeredCount >= 10 && (
+          <AiDebrief
+            mode={mode}
+            durationSec={timeLimitSec ? Math.min(elapsedSec, timeLimitSec) : undefined}
+            items={questions.map((q, i) => {
+              const sel = selections[i] ?? []
+              return {
+                id: q.id,
+                answered: sel.length > 0,
+                correct: isAnswerCorrect(q, sel),
+                chosen: sel.map((oi) => L(q.options[oi])),
+              }
+            })}
+          />
+        )}
 
         {/* full answer review, most useful after an exam simulation */}
         <div className="card review-answers">

@@ -2,6 +2,7 @@
 
 declare(strict_types=1);
 
+use App\Controllers\AiController;
 use App\Controllers\AuthController;
 use App\Controllers\ContentController;
 use App\Controllers\ProfileController;
@@ -24,6 +25,7 @@ $auth = new AuthController();
 $content = new ContentController();
 $quiz = new QuizController();
 $profile = new ProfileController();
+$ai = new AiController();
 
 // health check
 $router->get('/api/health', static fn () => Response::json(['status' => 'ok']));
@@ -55,6 +57,9 @@ $router->post('/api/answers', [$quiz, 'recordAnswer']);
 $router->get('/api/review/due', [$quiz, 'dueReview']);
 $router->get('/api/review/all', [$quiz, 'allReview']);
 $router->get('/api/task-stats', [$quiz, 'taskStats']);
+
+// ── AI (auth required; needs ANTHROPIC_API_KEY on the server) ──
+$router->post('/api/ai/exam-debrief', [$ai, 'examDebrief']);
 
 try {
     $router->dispatch(Request::capture());

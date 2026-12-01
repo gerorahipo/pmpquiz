@@ -2334,3 +2334,14 @@ select:focus-visible {
 .exhibit-table th,
 .exhibit-table td { padding: 0.35rem 0.6rem; border: 1px solid var(--border); text-align: left; }
 .exhibit-table th { background: var(--primary-soft); color: var(--text); }
+
+/* ───────── AI debrief ───────── */
+.ai-debrief h3 { margin: 1rem 0 0.3rem; font-size: 1rem; color: var(--primary-dark); }
+.ai-debrief ul, .ai-debrief ol { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.4rem; }
+.ai-summary { font-size: 1.05rem; line-height: 1.5; }
+.ai-ready { display: inline-block; padding: 0.2rem 0.7rem; border-radius: 999px; font-weight: 700; font-size: 0.85rem; background: var(--primary-soft); color: var(--primary-dark); }
+.ai-ready-ready { background: #d1fae5; color: #065f46; }
+.ai-ready-not_ready { background: #fee2e2; color: #991b1b; }
+.ai-patterns li strong { display: block; }
+.ai-task { font-weight: 700; }
+.ai-note { margin-top: 1rem; font-size: 0.8rem; }

@@ -82,6 +82,24 @@ export interface ReviewItem {
   question: Question
 }
 
+export interface DebriefItem {
+  id: string
+  answered: boolean
+  correct: boolean
+  /** texts of the options the user picked (the server holds the authoritative question data) */
+  chosen: string[]
+}
+
+export interface ExamDebrief {
+  summary: string
+  readiness: 'not_ready' | 'progressing' | 'close' | 'ready'
+  strengths: string[]
+  patterns: { title: string; detail: string }[]
+  priorities: { task: string; action: string }[]
+  plan: string[]
+  remaining: number
+}
+
 export const api = {
   // ── auth ──
   register: (email: string, password: string) =>
@@ -119,6 +137,8 @@ export const api = {
   dueReview: () => request<ReviewItem[]>('/api/review/due'),
   allReview: () => request<ReviewItem[]>('/api/review/all'),
   taskStats: () => request<TaskStat[]>('/api/task-stats'),
+  examDebrief: (body: { lang: string; mode: string; durationSec?: number; items: DebriefItem[] }) =>
+    request<ExamDebrief>('/api/ai/exam-debrief', { method: 'POST', body }),
 
   /**
    * Draw the question set for a quiz mode (missed mode pulls the SR due
