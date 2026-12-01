@@ -268,6 +268,8 @@ const fr = {
 
   // readiness
   whyOthersWrong: 'Pourquoi les autres réponses sont fausses',
+  caseLabel: 'Cas pratique',
+  caseProgress: 'question {i} sur {n}',
   confusionsTitle: 'Confusions fréquentes',
   confusionsSubtitle: 'Les notions que l’examen adore mélanger : le contraste en un coup d’œil, puis un entraînement ciblé.',
   confusionRule: 'À retenir :',
@@ -568,6 +570,8 @@ const en: typeof fr = {
 
   // readiness
   whyOthersWrong: 'Why the other answers are wrong',
+  caseLabel: 'Case study',
+  caseProgress: 'question {i} of {n}',
   confusionsTitle: 'Frequent confusions',
   confusionsSubtitle: 'The concepts the exam loves to mix up: the contrast at a glance, then targeted practice.',
   confusionRule: 'Remember:',

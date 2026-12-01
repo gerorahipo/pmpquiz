@@ -19,6 +19,8 @@ final class ContentController
     /** ECO 2026 exam ratios over 180 questions: People 33%, Process 41%, Business Environment 26%. */
     private const EXAM_DISTRIBUTION = ['people' => 60, 'process' => 74, 'business' => 46];
     private const EXAM_TOTAL = 180;
+    /** Number of multi-question case studies drawn per domain in a mock exam. */
+    private const EXAM_CASES = ['people' => 2, 'process' => 3, 'business' => 2];
 
     public function questions(Request $req): void
     {
@@ -52,7 +54,9 @@ final class ContentController
             $rows = $pdo->query('SELECT * FROM questions')->fetchAll(PDO::FETCH_ASSOC);
         }
 
-        Response::json(Questions::hydrate($pdo, $rows));
+        // Explicit id lists (drills) keep every requested question; random draws keep their size.
+        $trim = $ids === null || $ids === '';
+        Response::json(Questions::hydrate($pdo, $this->keepCasesTogether($pdo, $rows, $trim)));
     }
 
     public function concepts(Request $req): void
@@ -162,36 +166,108 @@ final class ContentController
         return $stmt->fetchAll(PDO::FETCH_ASSOC);
     }
 
-    /** @return array<int,array<string,mixed>> */
+    /**
+     * Mock exam: exact per-domain quotas, including a few multi-question case studies
+     * (whose questions stay contiguous); the rest is filled with standalone questions.
+     * @return array<int,array<string,mixed>>
+     */
     private function drawExam(PDO $pdo): array
     {
-        $picked = [];
+        $blocks = []; // each block = rows that must stay together
+        $have = [];
         foreach (self::EXAM_DISTRIBUTION as $domain => $n) {
-            $stmt = $pdo->prepare('SELECT * FROM questions WHERE domain = ? ORDER BY RAND() LIMIT ?');
+            $used = 0;
+            $caseIds = $pdo->prepare(
+                'SELECT DISTINCT case_id FROM questions WHERE domain = ? AND case_id IS NOT NULL ORDER BY RAND() LIMIT ?'
+            );
+            $caseIds->bindValue(1, $domain);
+            $caseIds->bindValue(2, self::EXAM_CASES[$domain] ?? 0, PDO::PARAM_INT);
+            $caseIds->execute();
+            foreach ($caseIds->fetchAll(PDO::FETCH_COLUMN) as $cid) {
+                $rows = $this->caseRows($pdo, (string) $cid);
+                if ($used + count($rows) > $n) {
+                    continue;
+                }
+                $blocks[] = $rows;
+                $used += count($rows);
+                foreach ($rows as $r) {
+                    $have[] = $r['id'];
+                }
+            }
+            $stmt = $pdo->prepare('SELECT * FROM questions WHERE domain = ? AND case_id IS NULL ORDER BY RAND() LIMIT ?');
             $stmt->bindValue(1, $domain);
-            $stmt->bindValue(2, $n, PDO::PARAM_INT);
+            $stmt->bindValue(2, $n - $used, PDO::PARAM_INT);
             $stmt->execute();
             foreach ($stmt->fetchAll(PDO::FETCH_ASSOC) as $row) {
-                $picked[] = $row;
+                $blocks[] = [$row];
+                $have[] = $row['id'];
             }
         }
         // top up from anywhere if a domain pool was short
-        if (count($picked) < self::EXAM_TOTAL) {
-            $have = array_column($picked, 'id');
+        $count = array_sum(array_map('count', $blocks));
+        if ($count < self::EXAM_TOTAL) {
             $placeholders = $have ? implode(',', array_fill(0, count($have), '?')) : "''";
-            $sql = "SELECT * FROM questions WHERE id NOT IN ($placeholders) ORDER BY RAND() LIMIT ?";
-            $stmt = $pdo->prepare($sql);
+            $stmt = $pdo->prepare("SELECT * FROM questions WHERE case_id IS NULL AND id NOT IN ($placeholders) ORDER BY RAND() LIMIT ?");
             $i = 1;
             foreach ($have as $id) {
                 $stmt->bindValue($i++, $id);
             }
-            $stmt->bindValue($i, self::EXAM_TOTAL - count($picked), PDO::PARAM_INT);
+            $stmt->bindValue($i, self::EXAM_TOTAL - $count, PDO::PARAM_INT);
             $stmt->execute();
             foreach ($stmt->fetchAll(PDO::FETCH_ASSOC) as $row) {
-                $picked[] = $row;
+                $blocks[] = [$row];
             }
         }
-        shuffle($picked);
-        return $picked;
+        shuffle($blocks);
+        return $blocks === [] ? [] : array_merge(...$blocks);
+    }
+
+    /**
+     * All questions of one case study, in order.
+     * @return array<int,array<string,mixed>>
+     */
+    private function caseRows(PDO $pdo, string $caseId): array
+    {
+        $stmt = $pdo->prepare('SELECT * FROM questions WHERE case_id = ? ORDER BY case_index');
+        $stmt->execute([$caseId]);
+        return $stmt->fetchAll(PDO::FETCH_ASSOC);
+    }
+
+    /**
+     * Whatever the draw mode, a case study is never split: every question drawn from a case
+     * brings its siblings along, placed contiguously (in order) where the first one appeared.
+     * With $trim, the result keeps the size of the original draw by dropping trailing
+     * standalone questions made redundant by the siblings that were added.
+     * @param array<int,array<string,mixed>> $rows
+     * @return array<int,array<string,mixed>>
+     */
+    private function keepCasesTogether(PDO $pdo, array $rows, bool $trim = false): array
+    {
+        $target = count($rows);
+        $out = [];
+        $done = [];
+        foreach ($rows as $row) {
+            $cid = $row['case_id'] ?? null;
+            if ($cid === null || $cid === '') {
+                $out[] = $row;
+                continue;
+            }
+            if (isset($done[$cid])) {
+                continue;
+            }
+            $done[$cid] = true;
+            foreach ($this->caseRows($pdo, (string) $cid) as $sibling) {
+                $out[] = $sibling;
+            }
+        }
+        if ($trim) {
+            for ($i = count($out) - 1; $i >= 0 && count($out) > $target; $i--) {
+                $caseId = $out[$i]['case_id'] ?? null;
+                if ($caseId === null || $caseId === '') {
+                    array_splice($out, $i, 1);
+                }
+            }
+        }
+        return $out;
     }
 }

@@ -37,7 +37,13 @@ CREATE TABLE IF NOT EXISTS questions (
   question_en    TEXT NOT NULL,
   explanation_fr TEXT NOT NULL,
   explanation_en TEXT NOT NULL,
+  case_id        VARCHAR(32) NULL,           -- multi-question case study: shared id, scenario repeated on each row
+  case_index     TINYINT UNSIGNED NULL,      -- 1-based position inside the case
+  case_total     TINYINT UNSIGNED NULL,
+  case_scenario_fr TEXT NULL,
+  case_scenario_en TEXT NULL,
   PRIMARY KEY (id),
+  KEY idx_questions_case (case_id),
   KEY idx_questions_difficulty (difficulty),
   KEY idx_questions_domain (domain),
   KEY idx_questions_eco_task (eco_task_id),

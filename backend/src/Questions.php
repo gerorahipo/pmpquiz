@@ -54,6 +54,14 @@ final class Questions
             if (!empty($r['eco_task_id'])) {
                 $item['ecoTask'] = $r['eco_task_id'];
             }
+            if (!empty($r['case_id'])) {
+                $item['case'] = [
+                    'id' => $r['case_id'],
+                    'index' => (int) $r['case_index'],
+                    'total' => (int) $r['case_total'],
+                    'scenario' => ['fr' => $r['case_scenario_fr'], 'en' => $r['case_scenario_en']],
+                ];
+            }
             if (!empty($r['correct_multiple'])) {
                 $decoded = json_decode((string) $r['correct_multiple'], true);
                 if (is_array($decoded)) {

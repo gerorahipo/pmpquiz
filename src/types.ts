@@ -28,10 +28,21 @@ export interface BaseQuestion {
   explanation: Localized
 }
 
+/** Multi-question case study: the scenario is shared by every sub-question of the case. */
+export interface CaseInfo {
+  id: string
+  scenario: Localized
+  /** 1-based position of this question inside the case */
+  index: number
+  total: number
+}
+
 export interface Question extends BaseQuestion {
   difficulty: Difficulty
   /** id of the PMI ECO task this question exercises, for fine-grained weak-area tracking */
   ecoTask?: string
+  /** present when the question is one part of a case study */
+  case?: CaseInfo
 }
 
 /**

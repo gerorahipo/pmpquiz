@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import { useI18n } from '../i18n'
 import { api } from '../api'
+import CaseBox from '../components/CaseBox'
 import { loadEcoTasks, loadConcepts } from '../content'
 import { MODE_LABEL_KEYS, parseMode, formatDuration, MODE_TIME_LIMIT, isExamMode } from '../modeMeta'
 import { isMultiSelect, selectCount, isAnswerCorrect, shuffleOptions } from '../quizLogic'
@@ -387,6 +388,7 @@ export default function Quiz() {
                     <span className="review-summary-text">{L(q.question)}</span>
                   </summary>
                   <div className="review-body">
+                    <CaseBox question={q} />
                     {q.options.map((opt, oi) => {
                       let cls = 'review-option'
                       if (correctSet.has(oi)) cls += ' right'
@@ -505,7 +507,8 @@ export default function Quiz() {
             </button>
           </div>
 
-          <h1 className="question-text">{L(current.question)}</h1>
+          <CaseBox question={current} />
+        <h1 className="question-text">{L(current.question)}</h1>
           {currentMulti && (
             <p className="select-hint">{t('selectCountHint', { n: currentMax })}</p>
           )}
@@ -573,6 +576,7 @@ export default function Quiz() {
       </div>
 
       <div className="card question-card">
+        <CaseBox question={current} />
         <h1 className="question-text">{L(current.question)}</h1>
         {currentMulti && !isRevealed && (
           <p className="select-hint">{t('selectCountHint', { n: currentMax })}</p>

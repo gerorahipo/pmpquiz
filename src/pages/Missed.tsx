@@ -4,6 +4,7 @@ import { useI18n } from '../i18n'
 import { api } from '../api'
 import { loadEcoTasks } from '../content'
 import type { EcoTask } from '../data/ecoTasks'
+import CaseBox from '../components/CaseBox'
 import type { Domain, MissedEntry, Question, TaskStat } from '../types'
 
 const DOMAIN_LABEL_KEYS = {
@@ -137,6 +138,7 @@ export default function Missed() {
                         {isDue ? t('dueNow') : t('scheduled')}
                       </span>
                     </div>
+                    <CaseBox question={question} />
                     <p className="missed-question">{L(question.question)}</p>
                     <button
                       className="btn btn-secondary btn-small"
