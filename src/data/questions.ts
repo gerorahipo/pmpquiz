@@ -26,12 +26,13 @@ import { ECO2026_ENABLERS_QUESTIONS } from './questions-eco2026-enablers'
 import { AGILE_HYBRID_QUESTIONS } from './questions-agile-hybrid'
 import { AGILE_MORE_QUESTIONS } from './questions-agile-more'
 import { AGILE_PRACTICE_QUESTIONS } from './questions-agile-practice'
+import { EXAM_PRACTICE_QUESTIONS } from './questions-exam-practice'
 import { GRAPHICS_QUESTIONS } from './questions-graphics'
 import { CASE_STUDIES, flattenCases } from './cases'
 import { QUESTION_ECO_TASK } from './questionEcoTags'
 
 /** Bump this version whenever the question bank changes (used by the API seed). */
-export const QUESTIONS_VERSION = 26
+export const QUESTIONS_VERSION = 27
 
 /** Difficulty assignment for the original (v1) question bank. */
 const BASE_EASY_IDS = new Set([
@@ -73,6 +74,7 @@ const RAW_QUESTIONS: Question[] = [
   ...AGILE_HYBRID_QUESTIONS,
   ...AGILE_MORE_QUESTIONS,
   ...AGILE_PRACTICE_QUESTIONS,
+  ...EXAM_PRACTICE_QUESTIONS,
   ...GRAPHICS_QUESTIONS,
   ...flattenCases(CASE_STUDIES),
 ]
