@@ -27285,6 +27285,1378 @@
     "agileTheme": "events"
   },
   {
+    "id": "ag01",
+    "domain": "people",
+    "difficulty": "easy",
+    "ecoTask": "people-03",
+    "question": {
+      "fr": "Associez chaque responsabilité à celui qui la porte dans une équipe Scrum.",
+      "en": "Match each responsibility with who owns it in a Scrum team."
+    },
+    "options": [
+      {
+        "fr": "Product owner",
+        "en": "Product owner"
+      },
+      {
+        "fr": "Scrum Master",
+        "en": "Scrum Master"
+      },
+      {
+        "fr": "Développeurs",
+        "en": "Developers"
+      },
+      {
+        "fr": "Sponsor",
+        "en": "Sponsor"
+      }
+    ],
+    "correct": 0,
+    "correctMultiple": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": {
+      "fr": "Le product owner porte la valeur et l’ordre du backlog, le Scrum Master l’efficacité de l’équipe, les développeurs la façon de réaliser. Le sponsor n’est pas un rôle Scrum mais reste la source du financement et de l’appui.",
+      "en": "The product owner owns value and backlog order, the Scrum Master team effectiveness, the developers how the work is done. The sponsor is not a Scrum role but remains the source of funding and support."
+    },
+    "matching": {
+      "prompts": [
+        {
+          "fr": "Ordonner le backlog de produit selon la valeur",
+          "en": "Order the product backlog by value"
+        },
+        {
+          "fr": "Aider l’équipe à devenir efficace et à appliquer Scrum",
+          "en": "Help the team become effective and apply Scrum"
+        },
+        {
+          "fr": "Décider comment transformer les éléments choisis en incrément",
+          "en": "Decide how to turn the selected items into an increment"
+        },
+        {
+          "fr": "Financer le produit et appuyer les décisions au niveau de l’organisation",
+          "en": "Fund the product and back decisions at organisation level"
+        }
+      ]
+    },
+    "approach": "agile",
+    "agileTheme": "roles"
+  },
+  {
+    "id": "ag02",
+    "domain": "process",
+    "difficulty": "medium",
+    "ecoTask": "process-03",
+    "question": {
+      "fr": "Un directeur commercial demande directement à un développeur d’ajouter une fonctionnalité « urgente » pendant le sprint. Que doit faire le développeur ?",
+      "en": "A sales director asks a developer directly to add an “urgent” feature during the sprint. What should the developer do?"
+    },
+    "options": [
+      {
+        "fr": "L’ajouter si elle tient dans la capacité restante",
+        "en": "Add it if it fits in the remaining capacity"
+      },
+      {
+        "fr": "Orienter la demande vers le product owner",
+        "en": "Redirect the request to the product owner"
+      },
+      {
+        "fr": "Demander au Scrum Master de la chiffrer et de décider",
+        "en": "Ask the Scrum Master to size it and decide"
+      },
+      {
+        "fr": "La refuser et attendre la fin du projet pour en reparler",
+        "en": "Refuse it and wait until the project ends"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "Le product owner est le seul à ordonner le travail. Le développeur ne l’accepte pas en direct et ne ferme pas la porte non plus.",
+      "en": "Only the product owner orders the work. The developer neither takes it on directly nor shuts the door."
+    },
+    "approach": "agile",
+    "agileTheme": "roles"
+  },
+  {
+    "id": "ag03",
+    "domain": "people",
+    "difficulty": "medium",
+    "ecoTask": "people-03",
+    "question": {
+      "fr": "Les développeurs demandent au Scrum Master de répartir les tâches du sprint entre eux. Quelle est la meilleure réponse ?",
+      "en": "The developers ask the Scrum Master to share out the sprint tasks among them. What is the best response?"
+    },
+    "options": [
+      {
+        "fr": "Répartir les tâches selon les compétences de chacun",
+        "en": "Share out the tasks according to each person’s skills"
+      },
+      {
+        "fr": "Demander au product owner de faire la répartition à chaque planification",
+        "en": "Ask the product owner to allocate the work at every planning"
+      },
+      {
+        "fr": "Les aider à s’organiser et à choisir eux-mêmes leur travail",
+        "en": "Help them self-organise and pick their own work"
+      },
+      {
+        "fr": "Tirer les tâches au sort pour que ce soit équitable",
+        "en": "Draw lots so that it is fair"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "fr": "L’équipe se gère elle-même : le Scrum Master facilite et fait grandir cette autonomie au lieu de distribuer le travail.",
+      "en": "The team is self-managing: the Scrum Master facilitates and grows that autonomy instead of handing out work."
+    },
+    "approach": "agile",
+    "agileTheme": "roles"
+  },
+  {
+    "id": "ag04",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-03",
+    "question": {
+      "fr": "Au milieu d’un sprint, une décision stratégique rend l’objectif du sprint totalement inutile. Qui peut annuler le sprint ?",
+      "en": "Mid-sprint, a strategic decision makes the sprint goal completely pointless. Who can cancel the sprint?"
+    },
+    "options": [
+      {
+        "fr": "Le product owner",
+        "en": "The product owner"
+      },
+      {
+        "fr": "Le Scrum Master",
+        "en": "The Scrum Master"
+      },
+      {
+        "fr": "Le sponsor, par écrit",
+        "en": "The sponsor, in writing"
+      },
+      {
+        "fr": "Les développeurs, par vote",
+        "en": "The developers, by vote"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "fr": "Seul le product owner a l’autorité d’annuler un sprint, quand son objectif devient caduc. D’autres peuvent l’influencer.",
+      "en": "Only the product owner has authority to cancel a sprint, when its goal becomes obsolete. Others may influence the decision."
+    },
+    "approach": "agile",
+    "agileTheme": "roles"
+  },
+  {
+    "id": "ag05",
+    "domain": "people",
+    "difficulty": "medium",
+    "ecoTask": "people-03",
+    "question": {
+      "fr": "Qui est responsable d’estimer la taille des éléments du backlog que l’équipe va réaliser ?",
+      "en": "Who is responsible for sizing the backlog items the team will build?"
+    },
+    "options": [
+      {
+        "fr": "Le product owner, qui connaît le mieux le besoin",
+        "en": "The product owner, who knows the need best"
+      },
+      {
+        "fr": "Le Scrum Master, garant du processus",
+        "en": "The Scrum Master, guardian of the process"
+      },
+      {
+        "fr": "L’architecte le plus expérimenté de l’organisation",
+        "en": "The most experienced architect in the organisation"
+      },
+      {
+        "fr": "Les développeurs qui feront le travail",
+        "en": "The developers who will do the work"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "fr": "Ceux qui réalisent estiment. Le product owner peut éclairer les compromis, mais ne fixe pas la taille.",
+      "en": "Those who do the work size it. The product owner can clarify trade-offs but does not set the size."
+    },
+    "approach": "agile",
+    "agileTheme": "roles"
+  },
+  {
+    "id": "ag06",
+    "domain": "people",
+    "difficulty": "hard",
+    "ecoTask": "people-04",
+    "question": {
+      "fr": "Un product owner très pris demande à un analyste de rédiger et d’affiner les éléments du backlog. Quelle affirmation est juste ?",
+      "en": "A very busy product owner asks an analyst to write and refine backlog items. Which statement is right?"
+    },
+    "options": [
+      {
+        "fr": "C’est interdit : lui seul peut écrire dans le backlog",
+        "en": "It is forbidden: only they may write in the backlog"
+      },
+      {
+        "fr": "Il peut déléguer ce travail, mais en reste redevable",
+        "en": "They may delegate the work but remain accountable"
+      },
+      {
+        "fr": "L’analyste devient alors un second product owner",
+        "en": "The analyst then becomes a second product owner"
+      },
+      {
+        "fr": "La redevabilité passe au Scrum Master pendant ce temps",
+        "en": "Accountability moves to the Scrum Master meanwhile"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "La rédaction peut être déléguée ; la redevabilité sur le backlog et sa priorité reste au product owner, qui est une personne et non un comité.",
+      "en": "Writing may be delegated; accountability for the backlog and its order stays with the product owner, who is one person, not a committee."
+    },
+    "approach": "agile",
+    "agileTheme": "roles"
+  },
+  {
+    "id": "ag07",
+    "domain": "business",
+    "difficulty": "medium",
+    "ecoTask": "business-04",
+    "question": {
+      "fr": "L’équipe attend depuis une semaine un accès que seul un autre service peut ouvrir. Quel est le rôle du Scrum Master ?",
+      "en": "The team has waited a week for an access only another department can grant. What is the Scrum Master’s role?"
+    },
+    "options": [
+      {
+        "fr": "Demander à l’équipe de contourner la règle de sécurité",
+        "en": "Ask the team to work around the security rule"
+      },
+      {
+        "fr": "Noter l’obstacle et attendre la prochaine rétrospective",
+        "en": "Log the impediment and wait for the retrospective"
+      },
+      {
+        "fr": "Faire lever l’obstacle auprès du service, en escaladant au besoin",
+        "en": "Get the department to remove it, escalating if needed"
+      },
+      {
+        "fr": "Confier à chaque développeur la relance du service à tour de rôle",
+        "en": "Have each developer chase the department in turn"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "fr": "Lever les obstacles hors de portée de l’équipe fait partie du rôle : agir tout de suite, avec la bonne personne, sans contourner les règles.",
+      "en": "Removing impediments beyond the team’s reach is part of the role: act now, with the right person, without bypassing rules."
+    },
+    "approach": "agile",
+    "agileTheme": "roles"
+  },
+  {
+    "id": "ag08",
+    "domain": "people",
+    "difficulty": "medium",
+    "ecoTask": "people-03",
+    "question": {
+      "fr": "Un chef de projet rejoint une organisation agile et veut valider chaque décision technique avant sa mise en œuvre. Quelle posture adopter ?",
+      "en": "A project manager joins an agile organisation and wants to approve every technical decision first. Which stance should they take?"
+    },
+    "options": [
+      {
+        "fr": "Maintenir la validation jusqu’à la fin du premier produit",
+        "en": "Keep approvals until the first product ships"
+      },
+      {
+        "fr": "Déléguer ces validations au product owner",
+        "en": "Delegate those approvals to the product owner"
+      },
+      {
+        "fr": "Valider seulement les décisions des profils juniors",
+        "en": "Approve only decisions made by junior members"
+      },
+      {
+        "fr": "Convenir de limites claires et laisser l’équipe décider",
+        "en": "Agree clear boundaries and let the team decide"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "fr": "Le leadership au service de l’équipe fixe le cadre et l’objectif, puis laisse décider ceux qui ont l’information.",
+      "en": "Servant leadership sets the frame and goal, then lets those who hold the information decide."
+    },
+    "approach": "agile",
+    "agileTheme": "roles"
+  },
+  {
+    "id": "ag09",
+    "domain": "people",
+    "difficulty": "medium",
+    "ecoTask": "people-01",
+    "question": {
+      "fr": "Les développeurs construisent des fonctionnalités correctes, mais personne ne sait à quoi sert le produit à long terme. Qui doit d’abord clarifier ce point ?",
+      "en": "Developers build sound features, but nobody knows what the product is for in the long run. Who should clarify this first?"
+    },
+    "options": [
+      {
+        "fr": "Le product owner, avec les parties prenantes",
+        "en": "The product owner, with stakeholders"
+      },
+      {
+        "fr": "Le Scrum Master, seul, dans un document",
+        "en": "The Scrum Master alone, in a document"
+      },
+      {
+        "fr": "Les développeurs, en rétrospective technique",
+        "en": "The developers, in a technical retrospective"
+      },
+      {
+        "fr": "Le PMO, dans son modèle de charte standard",
+        "en": "The PMO, in its standard charter template"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "fr": "Le product owner porte le but du produit et le communique. Il le construit avec les parties prenantes pour obtenir une vision partagée.",
+      "en": "The product owner owns and communicates the product goal, built with stakeholders so the vision is shared."
+    },
+    "approach": "agile",
+    "agileTheme": "roles"
+  },
+  {
+    "id": "ag10",
+    "domain": "people",
+    "difficulty": "hard",
+    "ecoTask": "people-04",
+    "question": {
+      "fr": "Un comité de cinq directeurs prétend jouer ensemble le rôle de product owner. Les priorités changent à chaque réunion. Que recommander ?",
+      "en": "A committee of five directors claims to act jointly as product owner. Priorities change at every meeting. What do you recommend?"
+    },
+    "options": [
+      {
+        "fr": "Faire voter les priorités à la majorité des directeurs avant chaque sprint",
+        "en": "Have the directors vote on priorities by majority before each sprint"
+      },
+      {
+        "fr": "Désigner un seul product owner mandaté, que le comité alimente",
+        "en": "Appoint one empowered product owner whom the committee feeds"
+      },
+      {
+        "fr": "Laisser les développeurs arbitrer entre les directeurs",
+        "en": "Let the developers arbitrate between directors"
+      },
+      {
+        "fr": "Donner à chaque directeur un sprint sur cinq à tour de rôle",
+        "en": "Give each director one sprint in five in turn"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "Le product owner est une seule personne dont les décisions sont respectées. Le comité conseille et influence, par son intermédiaire.",
+      "en": "The product owner is a single person whose decisions are respected. The committee advises and influences through them."
+    },
+    "approach": "agile",
+    "agileTheme": "roles"
+  },
+  {
+    "id": "ag11",
+    "domain": "business",
+    "difficulty": "medium",
+    "ecoTask": "business-07",
+    "question": {
+      "fr": "Lors d’une transformation agile, des chefs de service demandent ce que devient leur rôle. Quelle approche est la plus utile ?",
+      "en": "During an agile transformation, line managers ask what happens to their role. Which approach helps most?"
+    },
+    "options": [
+      {
+        "fr": "Les tenir à l’écart tant que les équipes ne sont pas stables",
+        "en": "Keep them away until teams are stable"
+      },
+      {
+        "fr": "Leur confier l’animation et le compte rendu de toutes les réunions quotidiennes",
+        "en": "Put them in charge of running and minuting every daily meeting"
+      },
+      {
+        "fr": "Définir avec eux leur nouveau rôle d’appui et de développement",
+        "en": "Define with them a new role of support and people development"
+      },
+      {
+        "fr": "Supprimer leur rôle dès le premier sprint de la transformation",
+        "en": "Remove their role from the first transformation sprint"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "fr": "Ignorer l’encadrement crée de la résistance. On clarifie ce qu’il apporte : développer les personnes, lever les obstacles organisationnels.",
+      "en": "Ignoring managers breeds resistance. Clarify what they bring: developing people, removing organisational impediments."
+    },
+    "approach": "agile",
+    "agileTheme": "roles"
+  },
+  {
+    "id": "ag12",
+    "domain": "people",
+    "difficulty": "hard",
+    "ecoTask": "people-03",
+    "question": {
+      "fr": "Le Scrum Master est aussi le chef hiérarchique de deux développeurs, qui n’osent plus parler de leurs difficultés. Quelle est la meilleure action ?",
+      "en": "The Scrum Master is also the line manager of two developers, who no longer dare raise difficulties. What is the best action?"
+    },
+    "options": [
+      {
+        "fr": "Demander aux deux développeurs de parler en dernier",
+        "en": "Ask the two developers to speak last"
+      },
+      {
+        "fr": "Faire les rétrospectives sans les deux développeurs",
+        "en": "Hold retrospectives without those two developers"
+      },
+      {
+        "fr": "Garder les deux casquettes et promettre la confidentialité",
+        "en": "Keep both hats and promise confidentiality"
+      },
+      {
+        "fr": "Reconnaître le conflit de rôles et chercher à les séparer",
+        "en": "Acknowledge the role conflict and seek to separate the roles"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "fr": "Évaluer des personnes et protéger leur parole sont difficiles à concilier. On nomme le problème et on agit sur la cause.",
+      "en": "Appraising people and protecting their voice are hard to combine. Name the problem and act on its cause."
+    },
+    "approach": "agile",
+    "agileTheme": "roles"
+  },
+  {
+    "id": "ag13",
+    "domain": "people",
+    "difficulty": "medium",
+    "ecoTask": "people-05",
+    "question": {
+      "fr": "Une partie prenante juge que le product owner a mal classé sa demande et vient voir le chef de projet pour la faire remonter. Que faire ?",
+      "en": "A stakeholder thinks the product owner ranked their request badly and asks the project manager to move it up. What should be done?"
+    },
+    "options": [
+      {
+        "fr": "L’aider à en discuter avec le product owner, valeur à l’appui",
+        "en": "Help them discuss it with the product owner, backed by value"
+      },
+      {
+        "fr": "Remonter soi-même la demande en tête du backlog pour préserver la relation",
+        "en": "Move the request to the top of the backlog yourself to protect the relationship"
+      },
+      {
+        "fr": "Demander aux développeurs de la traiter en parallèle",
+        "en": "Ask the developers to handle it on the side"
+      },
+      {
+        "fr": "Lui répondre que le classement ne peut jamais évoluer",
+        "en": "Reply that the ranking can never change"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "fr": "La priorité appartient au product owner. On facilite l’échange avec des éléments de valeur au lieu de le contourner.",
+      "en": "Priority belongs to the product owner. Facilitate the conversation with value evidence instead of going around them."
+    },
+    "approach": "agile",
+    "agileTheme": "roles"
+  },
+  {
+    "id": "ag14",
+    "domain": "process",
+    "difficulty": "medium",
+    "ecoTask": "process-07",
+    "question": {
+      "fr": "Le product owner veut présenter comme livré un élément qui ne respecte pas la définition de terminé, pour tenir une annonce. Que se passe-t-il ?",
+      "en": "The product owner wants to present as delivered an item that misses the definition of done, to honour an announcement. What happens?"
+    },
+    "options": [
+      {
+        "fr": "Il est livré avec une note listant les contrôles manquants",
+        "en": "It ships with a note listing the missing checks"
+      },
+      {
+        "fr": "Il ne fait pas partie de l’incrément et retourne au backlog",
+        "en": "It is not part of the increment and returns to the backlog"
+      },
+      {
+        "fr": "Il est compté à moitié dans la vélocité du sprint",
+        "en": "Half of it counts towards sprint velocity"
+      },
+      {
+        "fr": "La définition de terminé est allégée pour cette fois",
+        "en": "The definition of done is relaxed this once"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "Sans définition de terminé respectée, il n’y a pas d’incrément. Le product owner ne peut pas la contourner.",
+      "en": "Without meeting the definition of done there is no increment. The product owner cannot bypass it."
+    },
+    "approach": "agile",
+    "agileTheme": "roles"
+  },
+  {
+    "id": "ag15",
+    "domain": "people",
+    "difficulty": "medium",
+    "ecoTask": "people-03",
+    "question": {
+      "fr": "Sélectionnez les DEUX comportements qui relèvent du leadership au service de l’équipe.",
+      "en": "Select the TWO behaviours that reflect servant leadership."
+    },
+    "options": [
+      {
+        "fr": "Protéger l’équipe des interruptions extérieures",
+        "en": "Shield the team from outside interruptions"
+      },
+      {
+        "fr": "Fixer soi-même les estimations quand l’équipe hésite",
+        "en": "Set the estimates yourself when the team hesitates"
+      },
+      {
+        "fr": "Développer les compétences et l’autonomie des membres",
+        "en": "Develop members’ skills and autonomy"
+      },
+      {
+        "fr": "Exiger un compte rendu individuel chaque soir",
+        "en": "Require an individual report every evening"
+      }
+    ],
+    "correct": 0,
+    "correctMultiple": [
+      0,
+      2
+    ],
+    "explanation": {
+      "fr": "Servir l’équipe, c’est créer les conditions de sa réussite : la protéger et la faire grandir, sans décider ni contrôler à sa place.",
+      "en": "Serving the team means creating conditions for success: shield and grow it, without deciding or policing for it."
+    },
+    "approach": "agile",
+    "agileTheme": "roles"
+  },
+  {
+    "id": "ag16",
+    "domain": "business",
+    "difficulty": "hard",
+    "ecoTask": "business-01",
+    "question": {
+      "fr": "Dans une organisation agile, le sponsor demande qui approuve les changements de priorité à l’intérieur du budget accordé. Que répondre ?",
+      "en": "In an agile organisation, the sponsor asks who approves priority changes within the granted budget. What do you answer?"
+    },
+    "options": [
+      {
+        "fr": "Le comité de maîtrise des changements, à chaque fois",
+        "en": "The change control board, every time"
+      },
+      {
+        "fr": "Le sponsor lui-même, par signature",
+        "en": "The sponsor personally, by signature"
+      },
+      {
+        "fr": "Le product owner, dans les limites convenues",
+        "en": "The product owner, within agreed limits"
+      },
+      {
+        "fr": "Le Scrum Master, après un vote de l’équipe",
+        "en": "The Scrum Master, after a team vote"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "fr": "La gouvernance agile délègue la repriorisation au product owner et réserve l’escalade au franchissement des seuils (budget, objectif).",
+      "en": "Agile governance delegates reprioritisation to the product owner and escalates only beyond thresholds (budget, goal)."
+    },
+    "approach": "agile",
+    "agileTheme": "roles"
+  },
+  {
+    "id": "ag17",
+    "domain": "people",
+    "difficulty": "medium",
+    "ecoTask": "people-03",
+    "question": {
+      "fr": "Une équipe compte des spécialistes cloisonnés : quand le testeur est absent, rien n’est terminé. Quelle évolution encourager ?",
+      "en": "A team of siloed specialists finishes nothing when the tester is away. Which change should be encouraged?"
+    },
+    "options": [
+      {
+        "fr": "Recruter un second testeur pour chaque équipe",
+        "en": "Hire a second tester for every team"
+      },
+      {
+        "fr": "Reporter les tests au sprint suivant",
+        "en": "Push testing into the next sprint"
+      },
+      {
+        "fr": "Demander au Scrum Master de faire les tests",
+        "en": "Ask the Scrum Master to do the testing"
+      },
+      {
+        "fr": "Élargir les compétences par le binômage et l’entraide",
+        "en": "Broaden skills through pairing and mutual help"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "fr": "Des profils « en T » réduisent les points de blocage : chacun garde sa spécialité et sait aider ailleurs.",
+      "en": "“T-shaped” people reduce bottlenecks: each keeps a speciality and can help elsewhere."
+    },
+    "approach": "agile",
+    "agileTheme": "roles"
+  },
+  {
+    "id": "ag18",
+    "domain": "people",
+    "difficulty": "medium",
+    "ecoTask": "people-08",
+    "question": {
+      "fr": "Le sponsor demande au Scrum Master un rapport individuel de productivité par développeur. Quelle est la meilleure réponse ?",
+      "en": "The sponsor asks the Scrum Master for an individual productivity report per developer. What is the best response?"
+    },
+    "options": [
+      {
+        "fr": "Clarifier son besoin et proposer des mesures au niveau de l’équipe",
+        "en": "Clarify the need and offer team-level measures"
+      },
+      {
+        "fr": "Fournir chaque mois le détail des points terminés par chaque développeur de l’équipe",
+        "en": "Provide a monthly breakdown of story points completed by each developer"
+      },
+      {
+        "fr": "Demander à chacun d’évaluer ses collègues",
+        "en": "Ask everyone to rate their colleagues"
+      },
+      {
+        "fr": "Refuser toute information sur l’avancement",
+        "en": "Refuse any information about progress"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "fr": "Mesurer les individus détruit la collaboration. On cherche la question réelle du sponsor et on y répond avec des indicateurs d’équipe.",
+      "en": "Measuring individuals destroys collaboration. Find the sponsor’s real question and answer it with team measures."
+    },
+    "approach": "agile",
+    "agileTheme": "roles"
+  },
+  {
+    "id": "ag19",
+    "domain": "business",
+    "difficulty": "hard",
+    "ecoTask": "business-04",
+    "question": {
+      "fr": "Sélectionnez les DEUX situations que le Scrum Master doit traiter comme des obstacles à lever.",
+      "en": "Select the TWO situations the Scrum Master should treat as impediments to remove."
+    },
+    "options": [
+      {
+        "fr": "Une story demande plus de réflexion que prévu",
+        "en": "A story needs more thought than expected"
+      },
+      {
+        "fr": "Un autre service ne répond pas et bloque la livraison",
+        "en": "Another department is silent and blocks delivery"
+      },
+      {
+        "fr": "Deux développeurs débattent d’un choix de conception",
+        "en": "Two developers debate a design choice"
+      },
+      {
+        "fr": "Des managers retirent des membres en plein sprint",
+        "en": "Managers pull members away mid-sprint"
+      }
+    ],
+    "correct": 1,
+    "correctMultiple": [
+      1,
+      3
+    ],
+    "explanation": {
+      "fr": "Un obstacle empêche d’avancer et dépasse l’équipe. La difficulté normale du travail et le débat technique lui appartiennent.",
+      "en": "An impediment blocks progress beyond the team’s reach. Normal work difficulty and design debate belong to the team."
+    },
+    "approach": "agile",
+    "agileTheme": "roles"
+  },
+  {
+    "id": "ag20",
+    "domain": "people",
+    "difficulty": "medium",
+    "ecoTask": "people-04",
+    "question": {
+      "fr": "Le product owner ne vient plus aux échanges avec les développeurs, qui devinent le besoin. Que doit faire le Scrum Master en premier ?",
+      "en": "The product owner stops joining developers, who now guess the need. What should the Scrum Master do first?"
+    },
+    "options": [
+      {
+        "fr": "Désigner un développeur comme product owner remplaçant",
+        "en": "Appoint a developer as stand-in product owner"
+      },
+      {
+        "fr": "En parler avec lui, montrer l’effet et convenir de disponibilités",
+        "en": "Talk with them, show the effect and agree availability"
+      },
+      {
+        "fr": "Signaler son absence au comité de pilotage sans le prévenir",
+        "en": "Report the absence to the steering committee without warning"
+      },
+      {
+        "fr": "Demander à l’équipe de continuer avec ses hypothèses",
+        "en": "Tell the team to carry on with its assumptions"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "On traite d’abord directement avec la personne, avec des faits, avant toute escalade.",
+      "en": "Deal with the person directly first, with facts, before any escalation."
+    },
+    "approach": "agile",
+    "agileTheme": "roles"
+  },
+  {
+    "id": "ag21",
+    "domain": "process",
+    "difficulty": "medium",
+    "ecoTask": "process-01",
+    "question": {
+      "fr": "Pendant la planification, qui détermine combien d’éléments entrent dans le sprint ?",
+      "en": "During planning, who determines how many items go into the sprint?"
+    },
+    "options": [
+      {
+        "fr": "Le product owner, selon la date annoncée",
+        "en": "The product owner, based on the announced date"
+      },
+      {
+        "fr": "Le Scrum Master, selon la vélocité moyenne",
+        "en": "The Scrum Master, based on average velocity"
+      },
+      {
+        "fr": "Les développeurs, selon leur capacité",
+        "en": "The developers, based on their capacity"
+      },
+      {
+        "fr": "Les parties prenantes présentes à la réunion",
+        "en": "The stakeholders attending the meeting"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "fr": "Le product owner propose ce qui a le plus de valeur ; les développeurs choisissent la quantité qu’ils peuvent tenir.",
+      "en": "The product owner proposes what is most valuable; developers choose how much they can take on."
+    },
+    "approach": "agile",
+    "agileTheme": "roles"
+  },
+  {
+    "id": "ag22",
+    "domain": "people",
+    "difficulty": "easy",
+    "ecoTask": "people-08",
+    "question": {
+      "fr": "Quel est le but principal de la réunion quotidienne ?",
+      "en": "What is the main purpose of the daily Scrum?"
+    },
+    "options": [
+      {
+        "fr": "Rendre compte de ses heures au chef de projet",
+        "en": "Report hours to the project manager"
+      },
+      {
+        "fr": "Résoudre en détail les problèmes techniques",
+        "en": "Solve technical problems in detail"
+      },
+      {
+        "fr": "Présenter l’incrément aux parties prenantes",
+        "en": "Show the increment to stakeholders"
+      },
+      {
+        "fr": "Inspecter l’avancée vers l’objectif et ajuster le plan",
+        "en": "Inspect progress to the goal and adapt the plan"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "fr": "C’est un point de 15 minutes des développeurs pour eux-mêmes, tourné vers l’objectif du sprint. Les sujets de fond se traitent ensuite.",
+      "en": "It is a 15-minute event by and for the developers, focused on the sprint goal. Deep topics follow afterwards."
+    },
+    "approach": "agile",
+    "agileTheme": "events"
+  },
+  {
+    "id": "ag23",
+    "domain": "people",
+    "difficulty": "medium",
+    "ecoTask": "people-03",
+    "question": {
+      "fr": "La réunion quotidienne est devenue un rapport : chacun parle au Scrum Master, qui note tout. Que doit-il faire ?",
+      "en": "The daily has become a status report: each person talks to the Scrum Master, who writes it all down. What should they do?"
+    },
+    "options": [
+      {
+        "fr": "Amener l’équipe à animer l’échange entre elle, autour du tableau",
+        "en": "Get the team to run it among themselves, around the board"
+      },
+      {
+        "fr": "Poser des questions plus précises à chaque personne",
+        "en": "Ask each person more precise questions"
+      },
+      {
+        "fr": "Remplacer ce point par une réunion hebdomadaire plus longue et mieux préparée",
+        "en": "Replace it with a longer and better prepared weekly meeting"
+      },
+      {
+        "fr": "Remplacer la réunion par un courriel au chef de projet",
+        "en": "Replace it with an email to the project manager"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "fr": "La réunion appartient aux développeurs. Se mettre en retrait et centrer sur le travail visible rend l’échange à l’équipe.",
+      "en": "The event belongs to the developers. Stepping back and focusing on visible work hands it back."
+    },
+    "approach": "agile",
+    "agileTheme": "events"
+  },
+  {
+    "id": "ag24",
+    "domain": "process",
+    "difficulty": "medium",
+    "ecoTask": "process-09",
+    "question": {
+      "fr": "La revue de sprint se limite à une démonstration que les invités regardent en silence. Quelle amélioration est la plus utile ?",
+      "en": "The sprint review is a demo that guests watch in silence. Which improvement helps most?"
+    },
+    "options": [
+      {
+        "fr": "Allonger la démonstration pour tout montrer",
+        "en": "Lengthen the demo to show everything"
+      },
+      {
+        "fr": "En faire une séance de travail : essais, retours, suite à donner",
+        "en": "Make it a working session: trials, feedback, next steps"
+      },
+      {
+        "fr": "Envoyer une vidéo commentée et recueillir les remarques par courriel ensuite",
+        "en": "Send a narrated video and collect comments by email afterwards"
+      },
+      {
+        "fr": "Réserver la revue à l’équipe et au product owner",
+        "en": "Restrict the review to the team and product owner"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "La revue inspecte le résultat avec les parties prenantes et adapte le backlog : c’est un échange, pas une présentation.",
+      "en": "The review inspects the outcome with stakeholders and adapts the backlog: a conversation, not a presentation."
+    },
+    "approach": "agile",
+    "agileTheme": "events"
+  },
+  {
+    "id": "ag25",
+    "domain": "business",
+    "difficulty": "medium",
+    "ecoTask": "business-06",
+    "question": {
+      "fr": "L’équipe veut supprimer les rétrospectives pendant deux sprints « pour livrer plus ». Que doit faire le Scrum Master ?",
+      "en": "The team wants to drop retrospectives for two sprints “to deliver more”. What should the Scrum Master do?"
+    },
+    "options": [
+      {
+        "fr": "Accepter, puisque l’équipe s’organise elle-même",
+        "en": "Agree, since the team is self-managing"
+      },
+      {
+        "fr": "Imposer la réunion sans en discuter",
+        "en": "Impose the meeting without discussion"
+      },
+      {
+        "fr": "Chercher ce qui la rend peu utile et en revoir la forme",
+        "en": "Find out why it adds little and rework its format"
+      },
+      {
+        "fr": "La remplacer par un questionnaire en fin de projet",
+        "en": "Replace it with an end-of-project survey"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "fr": "Le Scrum Master garantit l’amélioration continue. On traite la cause : un événement jugé inutile doit changer, pas disparaître.",
+      "en": "The Scrum Master protects continuous improvement. Tackle the cause: a useless-feeling event should change, not vanish."
+    },
+    "approach": "agile",
+    "agileTheme": "events"
+  },
+  {
+    "id": "ag26",
+    "domain": "process",
+    "difficulty": "medium",
+    "ecoTask": "process-01",
+    "question": {
+      "fr": "La planification du sprint s’achève avec une liste d’éléments, mais sans objectif. Quel risque est le plus probable ?",
+      "en": "Sprint planning ends with a list of items but no goal. What is the most likely risk?"
+    },
+    "options": [
+      {
+        "fr": "La vélocité de l’équipe ne pourra plus être calculée à la fin",
+        "en": "The team’s velocity can no longer be calculated at the end"
+      },
+      {
+        "fr": "La revue de sprint devra être annulée",
+        "en": "The sprint review will have to be cancelled"
+      },
+      {
+        "fr": "Le product owner perdra la main sur le backlog",
+        "en": "The product owner will lose control of the backlog"
+      },
+      {
+        "fr": "Aucun repère pour arbitrer quand l’imprévu survient",
+        "en": "No compass for trade-offs when surprises arise"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "fr": "L’objectif donne la cohérence et la marge de manœuvre : on peut ajuster le périmètre tout en protégeant le but.",
+      "en": "The goal gives coherence and room to manoeuvre: scope can flex while the purpose is protected."
+    },
+    "approach": "agile",
+    "agileTheme": "events"
+  },
+  {
+    "id": "ag27",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-01",
+    "question": {
+      "fr": "Au quatrième jour, les développeurs découvrent qu’un élément est bien plus gros qu’estimé. Quelle est la meilleure action ?",
+      "en": "On day four, developers find an item far bigger than estimated. What is the best action?"
+    },
+    "options": [
+      {
+        "fr": "Renégocier le périmètre avec le product owner sans toucher à l’objectif",
+        "en": "Renegotiate scope with the product owner, keeping the goal"
+      },
+      {
+        "fr": "Prolonger le sprint de quelques jours afin de tenir tous les engagements pris au départ",
+        "en": "Extend the sprint by a few days so that every initial commitment is met"
+      },
+      {
+        "fr": "Terminer l’élément en sautant une partie des tests",
+        "en": "Finish the item by skipping some testing"
+      },
+      {
+        "fr": "Attendre la revue de sprint pour l’annoncer",
+        "en": "Wait for the sprint review to announce it"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "fr": "La durée et la qualité restent fixes ; le contenu se renégocie dès qu’on en apprend plus.",
+      "en": "Timebox and quality stay fixed; content is renegotiated as soon as more is learned."
+    },
+    "approach": "agile",
+    "agileTheme": "events"
+  },
+  {
+    "id": "ag28",
+    "domain": "business",
+    "difficulty": "medium",
+    "ecoTask": "business-06",
+    "question": {
+      "fr": "Sélectionnez les DEUX pratiques qui rendent une rétrospective réellement utile.",
+      "en": "Select the TWO practices that make a retrospective genuinely useful."
+    },
+    "options": [
+      {
+        "fr": "Inviter la direction pour noter les performances",
+        "en": "Invite management to rate performance"
+      },
+      {
+        "fr": "Retenir peu d’actions, avec un porteur et une échéance",
+        "en": "Keep few actions, each with an owner and date"
+      },
+      {
+        "fr": "Garder le même format quoi qu’il arrive",
+        "en": "Keep the same format whatever happens"
+      },
+      {
+        "fr": "Vérifier au début le suivi des actions précédentes",
+        "en": "Check previous actions at the start"
+      }
+    ],
+    "correct": 1,
+    "correctMultiple": [
+      1,
+      3
+    ],
+    "explanation": {
+      "fr": "L’amélioration vient du suivi : peu d’actions, assumées, puis vérifiées. La présence hiérarchique évaluative freine la parole.",
+      "en": "Improvement comes from follow-through: few owned actions, then checked. Evaluative managers silence the room."
+    },
+    "approach": "agile",
+    "agileTheme": "events"
+  },
+  {
+    "id": "ag29",
+    "domain": "process",
+    "difficulty": "medium",
+    "ecoTask": "process-02",
+    "question": {
+      "fr": "Les planifications de sprint durent des heures car les éléments sont découverts en séance. Que manque-t-il ?",
+      "en": "Sprint planning takes hours because items are discovered in the room. What is missing?"
+    },
+    "options": [
+      {
+        "fr": "Une réunion quotidienne plus longue",
+        "en": "A longer daily Scrum"
+      },
+      {
+        "fr": "Un affinage régulier du backlog en amont",
+        "en": "Regular backlog refinement beforehand"
+      },
+      {
+        "fr": "Une seconde revue de sprint à mi-parcours",
+        "en": "A second sprint review midway"
+      },
+      {
+        "fr": "Un cahier des charges signé avant chaque sprint",
+        "en": "A signed specification before each sprint"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "L’affinage est une activité continue qui clarifie et découpe les éléments à venir avant qu’on les planifie.",
+      "en": "Refinement is an ongoing activity that clarifies and splits upcoming items before they are planned."
+    },
+    "approach": "agile",
+    "agileTheme": "events"
+  },
+  {
+    "id": "ag30",
+    "domain": "people",
+    "difficulty": "medium",
+    "ecoTask": "people-04",
+    "question": {
+      "fr": "Des parties prenantes clés ne viennent plus aux revues de sprint. Quelle est la meilleure première action ?",
+      "en": "Key stakeholders stop attending sprint reviews. What is the best first action?"
+    },
+    "options": [
+      {
+        "fr": "Leur envoyer le burndown après chaque revue",
+        "en": "Send them the burndown after each review"
+      },
+      {
+        "fr": "Rendre leur présence obligatoire par note de direction",
+        "en": "Make attendance mandatory by management memo"
+      },
+      {
+        "fr": "Comprendre pourquoi et adapter la revue à leurs attentes",
+        "en": "Learn why and adapt the review to their expectations"
+      },
+      {
+        "fr": "Supprimer les revues faute de participants",
+        "en": "Cancel reviews for lack of attendees"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "fr": "Une absence est un signal : horaire, contenu ou valeur perçue. On comprend avant d’agir.",
+      "en": "Absence is a signal: timing, content or perceived value. Understand before acting."
+    },
+    "approach": "agile",
+    "agileTheme": "events"
+  },
+  {
+    "id": "ag31",
+    "domain": "people",
+    "difficulty": "hard",
+    "ecoTask": "people-02",
+    "question": {
+      "fr": "En rétrospective, un seul membre parle et les autres approuvent. Quelle technique de facilitation est la plus adaptée ?",
+      "en": "In the retrospective one person talks and the others nod. Which facilitation technique fits best?"
+    },
+    "options": [
+      {
+        "fr": "Demander à ce membre de ne plus venir",
+        "en": "Ask that person to stop attending"
+      },
+      {
+        "fr": "Laisser faire, le silence vaut accord",
+        "en": "Let it be: silence means agreement"
+      },
+      {
+        "fr": "Faire un tour de table en lui donnant la parole en premier à chaque fois",
+        "en": "Go round the table, always giving them the first turn to speak"
+      },
+      {
+        "fr": "Faire écrire chacun en silence avant de partager",
+        "en": "Have everyone write silently before sharing"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "fr": "L’écriture individuelle préalable évite l’ancrage sur la voix dominante et donne une place à chacun.",
+      "en": "Silent writing first avoids anchoring on the dominant voice and gives everyone a say."
+    },
+    "approach": "agile",
+    "agileTheme": "events"
+  },
+  {
+    "id": "ag32",
+    "domain": "business",
+    "difficulty": "easy",
+    "ecoTask": "business-06",
+    "question": {
+      "fr": "Quel événement sert à inspecter la façon de travailler et à décider des améliorations ?",
+      "en": "Which event inspects the way of working and decides on improvements?"
+    },
+    "options": [
+      {
+        "fr": "La rétrospective de sprint",
+        "en": "The sprint retrospective"
+      },
+      {
+        "fr": "La revue de sprint",
+        "en": "The sprint review"
+      },
+      {
+        "fr": "La planification de sprint",
+        "en": "Sprint planning"
+      },
+      {
+        "fr": "La réunion quotidienne",
+        "en": "The daily Scrum"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "fr": "La revue porte sur le produit, la rétrospective sur le fonctionnement de l’équipe.",
+      "en": "The review is about the product, the retrospective about how the team works."
+    },
+    "approach": "agile",
+    "agileTheme": "events"
+  },
+  {
+    "id": "ag33",
+    "domain": "process",
+    "difficulty": "medium",
+    "ecoTask": "process-02",
+    "question": {
+      "fr": "Un élément du backlog dit seulement « améliorer la recherche ». Qu’ajouter pour que l’équipe sache quand il est terminé ?",
+      "en": "A backlog item just says “improve search”. What should be added so the team knows when it is finished?"
+    },
+    "options": [
+      {
+        "fr": "Le nom du développeur chargé de l’élément",
+        "en": "The name of the developer in charge"
+      },
+      {
+        "fr": "Des critères d’acceptation vérifiables",
+        "en": "Verifiable acceptance criteria"
+      },
+      {
+        "fr": "Une estimation en heures imposée par le manager",
+        "en": "An hour estimate set by the manager"
+      },
+      {
+        "fr": "La date de la revue de sprint concernée",
+        "en": "The date of the related sprint review"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "Les critères d’acceptation précisent le résultat attendu de cet élément ; la définition de terminé s’applique à tous.",
+      "en": "Acceptance criteria state the expected result of this item; the definition of done applies to all."
+    },
+    "approach": "agile",
+    "agileTheme": "backlog"
+  },
+  {
+    "id": "ag34",
+    "domain": "process",
+    "difficulty": "medium",
+    "ecoTask": "process-03",
+    "question": {
+      "fr": "À quel niveau de détail le backlog de produit doit-il être décrit ?",
+      "en": "How detailed should the product backlog be?"
+    },
+    "options": [
+      {
+        "fr": "Tout détaillé avant de commencer le premier sprint",
+        "en": "Everything detailed before the first sprint"
+      },
+      {
+        "fr": "Des titres seulement, détaillés pendant le sprint",
+        "en": "Titles only, detailed during the sprint"
+      },
+      {
+        "fr": "Fin pour le haut, plus grossier pour la suite",
+        "en": "Fine at the top, coarser further down"
+      },
+      {
+        "fr": "Même niveau de détail pour chaque élément",
+        "en": "The same level of detail for every item"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "fr": "On détaille au plus tard ce qui arrive bientôt ; décrire finement le lointain produit du gaspillage.",
+      "en": "Detail what is coming soon, as late as sensible; detailing the distant future creates waste."
+    },
+    "approach": "agile",
+    "agileTheme": "backlog"
+  },
+  {
+    "id": "ag35",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-03",
+    "question": {
+      "fr": "Le backlog compte 300 éléments, dont beaucoup datent de deux ans et ne seront jamais faits. Que conseiller au product owner ?",
+      "en": "The backlog holds 300 items, many two years old and never going to be built. What should you advise the product owner?"
+    },
+    "options": [
+      {
+        "fr": "Les conserver pour garder la trace des demandes",
+        "en": "Keep them as a record of requests"
+      },
+      {
+        "fr": "Les regrouper dans un sprint de rattrapage avant la prochaine version",
+        "en": "Group them into a catch-up sprint before the next release"
+      },
+      {
+        "fr": "Demander à l’équipe de tous les réestimer",
+        "en": "Ask the team to re-estimate them all"
+      },
+      {
+        "fr": "Retirer ce qui n’a plus de valeur et l’expliquer",
+        "en": "Remove what no longer adds value and say why"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "fr": "Un backlog est vivant. Le nettoyer rend les priorités lisibles ; informer les demandeurs préserve la confiance.",
+      "en": "A backlog is living. Pruning keeps priorities readable; telling requesters preserves trust."
+    },
+    "approach": "agile",
+    "agileTheme": "backlog"
+  },
+  {
+    "id": "ag36",
+    "domain": "process",
+    "difficulty": "medium",
+    "ecoTask": "process-02",
+    "question": {
+      "fr": "Une story est trop grosse pour un sprint. Quel découpage est le plus utile ?",
+      "en": "A story is too big for one sprint. Which split is most useful?"
+    },
+    "options": [
+      {
+        "fr": "En tranches fines qui apportent chacune une valeur testable",
+        "en": "Thin slices that each deliver testable value"
+      },
+      {
+        "fr": "Une story pour l’analyse, une pour le code, une pour les tests",
+        "en": "One story for analysis, one for code, one for testing"
+      },
+      {
+        "fr": "Une story par couche : base de données, serveur, écran",
+        "en": "One story per layer: database, server, screen"
+      },
+      {
+        "fr": "Une story par développeur disponible",
+        "en": "One story per available developer"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "fr": "Un découpage « vertical » livre à chaque fois quelque chose d’utilisable et de vérifiable.",
+      "en": "A “vertical” split delivers something usable and verifiable each time."
+    },
+    "approach": "agile",
+    "agileTheme": "backlog"
+  },
+  {
+    "id": "ag37",
+    "domain": "process",
+    "difficulty": "hard",
+    "ecoTask": "process-03",
+    "question": {
+      "fr": "Sélectionnez les DEUX raisons valables de remonter un élément de dette technique dans le backlog.",
+      "en": "Select the TWO sound reasons to move a technical debt item up the backlog."
+    },
+    "options": [
+      {
+        "fr": "Un développeur préfère une nouvelle bibliothèque",
+        "en": "A developer prefers a new library"
+      },
+      {
+        "fr": "Il ralentit nettement chaque nouvelle évolution",
+        "en": "It markedly slows every new change"
+      },
+      {
+        "fr": "Il expose le produit à un risque de sécurité",
+        "en": "It exposes the product to a security risk"
+      },
+      {
+        "fr": "Il est le plus ancien de la liste",
+        "en": "It is the oldest on the list"
+      }
+    ],
+    "correct": 1,
+    "correctMultiple": [
+      1,
+      2
+    ],
+    "explanation": {
+      "fr": "La dette se priorise comme le reste : par son effet sur la valeur et le risque, rendu visible au product owner.",
+      "en": "Debt is prioritised like everything else: by its effect on value and risk, made visible to the product owner."
+    },
+    "approach": "agile",
+    "agileTheme": "backlog"
+  },
+  {
+    "id": "ag38",
+    "domain": "process",
+    "difficulty": "medium",
+    "ecoTask": "process-03",
+    "question": {
+      "fr": "Pour un produit minimum viable, que doit contenir la première version ?",
+      "en": "What should the first version of a minimum viable product contain?"
+    },
+    "options": [
+      {
+        "fr": "Toutes les fonctions demandées, en version simplifiée",
+        "en": "Every requested feature, in simplified form"
+      },
+      {
+        "fr": "Le plus petit ensemble utile pour apprendre des utilisateurs",
+        "en": "The smallest useful set to learn from users"
+      },
+      {
+        "fr": "Les fonctions les plus faciles à développer",
+        "en": "The features easiest to build"
+      },
+      {
+        "fr": "Une maquette montrée au sponsor seulement",
+        "en": "A mock-up shown only to the sponsor"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "fr": "Le MVP sert à valider des hypothèses avec de vrais utilisateurs, au moindre coût.",
+      "en": "The MVP validates assumptions with real users at the lowest cost."
+    },
+    "approach": "agile",
+    "agileTheme": "backlog"
+  },
+  {
     "id": "gx01",
     "domain": "process",
     "difficulty": "medium",

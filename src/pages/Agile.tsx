@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useI18n } from '../i18n'
 import { api } from '../api'
+import { AGILE_TRAPS } from '../data/agileTraps'
 import { AGILE_THEMES, MIN_ANSWERS, WEAK_PCT, themePct, weakThemes } from '../lib/agile'
 import type { AgileThemeStat } from '../types'
 
@@ -121,6 +122,21 @@ export default function Agile() {
                 <div className="bar-track" aria-hidden="true">
                   <div className="bar-fill" style={{ width: `${pct}%` }} />
                 </div>
+                <details className="agile-traps">
+                  <summary>{t('agileTraps')}</summary>
+                  <ul>
+                    {AGILE_TRAPS[theme.id].map((x) => (
+                      <li key={x.trap.fr}>
+                        <span className="agile-trap">
+                          <strong>{t('agileTrapLabel')}</strong> {L(x.trap)}
+                        </span>
+                        <span>
+                          <strong>{t('agileExpectedLabel')}</strong> {L(x.expected)}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                </details>
               </div>
               <button className="btn btn-secondary" onClick={() => practise(theme.id)} aria-label={`${t('agileTrain')} : ${L(theme.label)}`}>
                 {t('agileTrain')}

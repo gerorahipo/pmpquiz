@@ -7,9 +7,12 @@ import type { AgileTheme, Approach } from '../types'
  * "general" (applies whatever the approach).
  */
 const AGILE: Record<Exclude<AgileTheme, 'hybrid'>, string> = {
-  roles: `ep03 hp14 pd020 xm08 xf02 xp08 xa11 cs03c xn02`,
-  events: `xz21 p10 q07 q15 mp09 hp23 hq20 hq42 pd001 pd011 xy16 xi49 xi48 xj08 xj34 xj44 xa03 xj04 xt18`,
-  backlog: `q06 hq32 hq34 hq39 xm06 xs10 xr02 xr06 xr09 xr10 xa23 xa25 xa26 xj10 xj23 xj25 xn12 xn13 xu10 xu11
+  roles: `ag01 ag02 ag03 ag04 ag05 ag06 ag07 ag08 ag09 ag10 ag11 ag12 ag13 ag14 ag15 ag16 ag17 ag18 ag19 ag20 ag21
+    ep03 hp14 pd020 xm08 xf02 xp08 xa11 cs03c xn02`,
+  events: `ag22 ag23 ag24 ag25 ag26 ag27 ag28 ag29 ag30 ag31 ag32
+    xz21 p10 q07 q15 mp09 hp23 hq20 hq42 pd001 pd011 xy16 xi49 xi48 xj08 xj34 xj44 xa03 xj04 xt18`,
+  backlog: `ag33 ag34 ag35 ag36 ag37 ag38
+    q06 hq32 hq34 hq39 xm06 xs10 xr02 xr06 xr09 xr10 xa23 xa25 xa26 xj10 xj23 xj25 xn12 xn13 xu10 xu11
     xy06 xy14 xy32 xj24 gx20 xi19`,
   metrics: `p11 mq07 hp28 hp29 hq09 hq23 hq35 hq57 xm09 xt11 xz04 xz25 xy34 xa30 xa34 xa38 xa39 xa40 xa41 xj03
     xj15 xj19 xj20 xj01 xj02 xu14 xu16 xu17 xn18 xn22 xn29 gx03 gx04 gx05 gx07 xi08 cs05a cs05b cs09a cs09c`,

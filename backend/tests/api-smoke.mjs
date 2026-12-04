@@ -41,9 +41,9 @@ ok('options carry notes', byIds.some((q) => q.options.some((o) => o.note && o.no
 const task = (await call('GET', '/api/questions?task=process-08&limit=60')).json
 ok('task filter (process-08) returns that task (case siblings may ride along)', task.length >= 40 && task.every((q) => q.ecoTask === 'process-08' || q.case), String(task.length))
 const all = (await call('GET', '/api/questions')).json
-ok('all questions = 815', all.length === 815, String(all.length))
+ok('all questions = 853', all.length === 853, String(all.length))
 const matching = all.filter((q) => q.matching)
-ok('matching items: one distinct answer per prompt', matching.length === 2 && matching.every((q) => q.matching.prompts.length === q.options.length && new Set(q.correctMultiple).size === q.options.length), String(matching.length))
+ok('matching items: one distinct answer per prompt', matching.length === 3 && matching.every((q) => q.matching.prompts.length === q.options.length && new Set(q.correctMultiple).size === q.options.length), String(matching.length))
 ok('every question valid (correct idx, fr/en, ≥2 options)', all.every((q) => q.options.length >= 2 && q.correct < q.options.length && q.question.fr && q.question.en && q.explanation.fr && q.explanation.en))
 ok('agile/hybrid items carry a theme, the others none', all.every((q) => (q.approach === 'agile' || q.approach === 'hybrid') === !!q.agileTheme))
 const themed = (await call('GET', '/api/questions?agile=events,roles')).json
