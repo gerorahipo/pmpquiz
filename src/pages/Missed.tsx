@@ -6,6 +6,7 @@ import { loadEcoTasks } from '../content'
 import type { EcoTask } from '../data/ecoTasks'
 import AiTutor from '../components/AiTutor'
 import CaseBox from '../components/CaseBox'
+import MatchingInput from '../components/MatchingInput'
 import type { Domain, MissedEntry, Question, TaskStat } from '../types'
 
 const DOMAIN_LABEL_KEYS = {
@@ -150,7 +151,13 @@ export default function Missed() {
                     </button>
                     {open && (
                       <div className="feedback feedback-good missed-answer">
-                        <p className="feedback-title">{L(question.options[question.correct])}</p>
+                        {question.matching ? (
+                          <MatchingInput question={question} selected={question.correctMultiple ?? []} revealed />
+                        ) : (
+                          <p className="feedback-title">
+                            {(question.correctMultiple ?? [question.correct]).map((i) => L(question.options[i])).join(' · ')}
+                          </p>
+                        )}
                         <p>{L(question.explanation)}</p>
                         <AiTutor questionId={question.id} chosen={[]} />
                       </div>

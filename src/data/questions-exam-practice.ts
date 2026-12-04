@@ -1,7 +1,7 @@
 import type { Difficulty, Exhibit, Question } from '../types'
 
 /**
- * Mock-exam batch (xi01–xi48), written from a topic checklist of full-length
+ * Mock-exam batch (xi01–xi50), written from a topic checklist of full-length
  * practice exams: graphic items, earned value and schedule calculations, AI
  * projects, compliance, procurement, governance and change, stakeholders.
  * Contexts, figures and wording are original.
@@ -33,7 +33,84 @@ function q(
   }
 }
 
+/** Matching item: each pair is [situation, answer]. */
+function matchingQuestion(
+  id: string,
+  ecoTask: string,
+  difficulty: Difficulty,
+  question: Text,
+  pairs: [Text, Text][],
+  explanation: Text,
+): Question {
+  const loc = ([fr, en]: Text) => ({ fr, en })
+  const base = q(id, ecoTask, difficulty, question, pairs.map(([, answer]) => answer), pairs.map((_, i) => i), explanation)
+  return { ...base, matching: { prompts: pairs.map(([prompt]) => loc(prompt)) } }
+}
+
 export const EXAM_PRACTICE_QUESTIONS: Question[] = [
+  // ═══════════════════ ASSOCIATION ═══════════════════
+  matchingQuestion(
+    'xi49',
+    'process-09',
+    'medium',
+    [
+      'Une équipe agile développe un portail de réservation. Associez chaque situation à l’événement le plus approprié pour la traiter.',
+      'An agile team is building a booking portal. Match each situation with the most appropriate event to handle it.',
+    ],
+    [
+      [
+        ['Un développeur signale qu’il est bloqué depuis hier par un accès manquant', 'A developer reports being blocked since yesterday by a missing access right'],
+        ['Réunion quotidienne', 'Daily standup'],
+      ],
+      [
+        ['Les parties prenantes essaient l’incrément et suggèrent de nouveaux besoins', 'Stakeholders try the increment and suggest new needs'],
+        ['Revue d’itération', 'Iteration review'],
+      ],
+      [
+        ['L’équipe choisit le travail qu’elle prendra selon sa capacité des deux prochaines semaines', 'The team selects work according to its capacity for the next two weeks'],
+        ['Planification d’itération', 'Iteration planning'],
+      ],
+      [
+        ['L’équipe cherche pourquoi tant d’éléments ont été terminés le dernier jour et décide quoi changer', 'The team looks into why so many items finished on the last day and decides what to change'],
+        ['Rétrospective', 'Retrospective'],
+      ],
+    ],
+    [
+      'Le daily fait remonter les obstacles du jour ; la revue inspecte le produit avec les parties prenantes ; la planification engage le travail à venir ; la rétrospective améliore la façon de travailler.',
+      'The daily surfaces today’s impediments; the review inspects the product with stakeholders; planning commits upcoming work; the retrospective improves the way of working.',
+    ],
+  ),
+  matchingQuestion(
+    'xi50',
+    'process-07',
+    'medium',
+    [
+      'Associez chaque situation à la pratique de développement qu’elle illustre.',
+      'Match each situation with the development practice it illustrates.',
+    ],
+    [
+      [
+        ['Un test automatisé est écrit et échoue avant que le code correspondant soit produit', 'An automated test is written and fails before the matching code is produced'],
+        ['Développement piloté par les tests (TDD)', 'Test-driven development (TDD)'],
+      ],
+      [
+        ['Le métier et l’équipe décrivent ensemble des scénarios « étant donné, quand, alors »', 'Business and team jointly describe “given, when, then” scenarios'],
+        ['Développement piloté par le comportement (BDD)', 'Behavior-driven development (BDD)'],
+      ],
+      [
+        ['Avant de s’engager, l’équipe explore pendant deux jours si une technologie tient la charge', 'Before committing, the team spends two days exploring whether a technology can bear the load'],
+        ['Spike', 'Spike'],
+      ],
+      [
+        ['Chaque modification validée est intégrée et reste prête à être mise en production à tout moment', 'Every validated change is integrated and stays ready to release at any time'],
+        ['Livraison continue', 'Continuous delivery'],
+      ],
+    ],
+    [
+      'TDD : le test précède le code. BDD : le comportement attendu est formulé avec le métier. Spike : une exploration limitée dans le temps réduit l’incertitude. Livraison continue : le produit reste déployable.',
+      'TDD: the test precedes the code. BDD: expected behavior is expressed with the business. Spike: time-boxed exploration reduces uncertainty. Continuous delivery: the product stays deployable.',
+    ],
+  ),
   // ═══════════════════ GRAPHIQUES & CALCULS ═══════════════════
   q(
     'xi01',

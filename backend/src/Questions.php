@@ -68,6 +68,12 @@ final class Questions
                     $item['exhibit'] = $ex;
                 }
             }
+            if (!empty($r['matching_json'])) {
+                $matching = json_decode((string) $r['matching_json'], true);
+                if (is_array($matching)) {
+                    $item['matching'] = $matching;
+                }
+            }
             if (!empty($r['correct_multiple'])) {
                 $decoded = json_decode((string) $r['correct_multiple'], true);
                 if (is_array($decoded)) {

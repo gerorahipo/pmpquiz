@@ -121,6 +121,9 @@ const fr = {
   reviewAnswers: 'Revoir les réponses',
   focusedPractice: 'Entraînement ciblé',
   selectCountHint: 'Choisissez {n} réponses',
+  matchingHint: 'Associez chaque situation à une réponse',
+  matchingChoose: 'Choisir…',
+  matchingExpected: 'Réponse attendue',
   drillThisSheet: 'Réviser les questions liées',
   drillNoQuestions: 'Pas encore de questions liées à cette fiche.',
 
@@ -471,6 +474,9 @@ const en: typeof fr = {
   reviewAnswers: 'Review your answers',
   focusedPractice: 'Focused practice',
   selectCountHint: 'Select {n} answers',
+  matchingHint: 'Match each situation with an answer',
+  matchingChoose: 'Choose…',
+  matchingExpected: 'Expected answer',
   drillThisSheet: 'Review related questions',
   drillNoQuestions: 'No related questions yet for this sheet.',
 

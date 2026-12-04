@@ -233,5 +233,5 @@ console.log('agile/hybrid cues:', a, ((100 * a) / q.length).toFixed(0) + '%', '|
 const themes = { 'IA / AI': /\bia\b|intelligence artificielle|\bai\b|artificial/, 'durabilité': /durabilité|durable|empreinte|esg|carbone|sobriété/, 'cas / scénario détaillé': /\b(contexte|scénario)\b/, 'graphique/tableau (data given)': /tableau|graphique|courbe|diagramme de flux|burnup|burndown|cfd|spi =|cpi =|ev =|pv =/ }
 console.log('\n=== NEW 2026 THEMES (questions mentioning) ===')
 for (const [k, re] of Object.entries(themes)) console.log(k.padEnd(34), q.filter((x) => re.test(text(x))).length)
-const multi = q.filter((x) => x.correctMultiple).length
+const multi = q.filter((x) => x.correctMultiple && !x.matching).length
 console.log('multi-response questions:', multi, ((100 * multi) / q.length).toFixed(0) + '%')

@@ -69,6 +69,11 @@ export type Exhibit =
     }
 
 export interface Question extends BaseQuestion {
+  /**
+   * "Match each situation" item: `options` are the choices and
+   * `correctMultiple[i]` is the option matching `matching.prompts[i]`.
+   */
+  matching?: { prompts: Localized[] }
   /** graphic / table the question refers to */
   exhibit?: Exhibit
   difficulty: Difficulty

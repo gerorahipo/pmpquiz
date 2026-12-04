@@ -24245,6 +24245,124 @@
     }
   },
   {
+    "id": "xi49",
+    "domain": "process",
+    "difficulty": "medium",
+    "ecoTask": "process-09",
+    "question": {
+      "fr": "Une équipe agile développe un portail de réservation. Associez chaque situation à l’événement le plus approprié pour la traiter.",
+      "en": "An agile team is building a booking portal. Match each situation with the most appropriate event to handle it."
+    },
+    "options": [
+      {
+        "fr": "Réunion quotidienne",
+        "en": "Daily standup"
+      },
+      {
+        "fr": "Revue d’itération",
+        "en": "Iteration review"
+      },
+      {
+        "fr": "Planification d’itération",
+        "en": "Iteration planning"
+      },
+      {
+        "fr": "Rétrospective",
+        "en": "Retrospective"
+      }
+    ],
+    "correct": 0,
+    "correctMultiple": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": {
+      "fr": "Le daily fait remonter les obstacles du jour ; la revue inspecte le produit avec les parties prenantes ; la planification engage le travail à venir ; la rétrospective améliore la façon de travailler.",
+      "en": "The daily surfaces today’s impediments; the review inspects the product with stakeholders; planning commits upcoming work; the retrospective improves the way of working."
+    },
+    "matching": {
+      "prompts": [
+        {
+          "fr": "Un développeur signale qu’il est bloqué depuis hier par un accès manquant",
+          "en": "A developer reports being blocked since yesterday by a missing access right"
+        },
+        {
+          "fr": "Les parties prenantes essaient l’incrément et suggèrent de nouveaux besoins",
+          "en": "Stakeholders try the increment and suggest new needs"
+        },
+        {
+          "fr": "L’équipe choisit le travail qu’elle prendra selon sa capacité des deux prochaines semaines",
+          "en": "The team selects work according to its capacity for the next two weeks"
+        },
+        {
+          "fr": "L’équipe cherche pourquoi tant d’éléments ont été terminés le dernier jour et décide quoi changer",
+          "en": "The team looks into why so many items finished on the last day and decides what to change"
+        }
+      ]
+    }
+  },
+  {
+    "id": "xi50",
+    "domain": "process",
+    "difficulty": "medium",
+    "ecoTask": "process-07",
+    "question": {
+      "fr": "Associez chaque situation à la pratique de développement qu’elle illustre.",
+      "en": "Match each situation with the development practice it illustrates."
+    },
+    "options": [
+      {
+        "fr": "Développement piloté par les tests (TDD)",
+        "en": "Test-driven development (TDD)"
+      },
+      {
+        "fr": "Développement piloté par le comportement (BDD)",
+        "en": "Behavior-driven development (BDD)"
+      },
+      {
+        "fr": "Spike",
+        "en": "Spike"
+      },
+      {
+        "fr": "Livraison continue",
+        "en": "Continuous delivery"
+      }
+    ],
+    "correct": 0,
+    "correctMultiple": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": {
+      "fr": "TDD : le test précède le code. BDD : le comportement attendu est formulé avec le métier. Spike : une exploration limitée dans le temps réduit l’incertitude. Livraison continue : le produit reste déployable.",
+      "en": "TDD: the test precedes the code. BDD: expected behavior is expressed with the business. Spike: time-boxed exploration reduces uncertainty. Continuous delivery: the product stays deployable."
+    },
+    "matching": {
+      "prompts": [
+        {
+          "fr": "Un test automatisé est écrit et échoue avant que le code correspondant soit produit",
+          "en": "An automated test is written and fails before the matching code is produced"
+        },
+        {
+          "fr": "Le métier et l’équipe décrivent ensemble des scénarios « étant donné, quand, alors »",
+          "en": "Business and team jointly describe “given, when, then” scenarios"
+        },
+        {
+          "fr": "Avant de s’engager, l’équipe explore pendant deux jours si une technologie tient la charge",
+          "en": "Before committing, the team spends two days exploring whether a technology can bear the load"
+        },
+        {
+          "fr": "Chaque modification validée est intégrée et reste prête à être mise en production à tout moment",
+          "en": "Every validated change is integrated and stays ready to release at any time"
+        }
+      ]
+    }
+  },
+  {
     "id": "xi01",
     "domain": "process",
     "difficulty": "hard",

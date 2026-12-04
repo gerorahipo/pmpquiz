@@ -62,7 +62,7 @@ final class AiController
             $claims[$it['id']] = [
                 'answered' => (bool) ($it['answered'] ?? false),
                 'correct' => (bool) ($it['correct'] ?? false),
-                'chosen' => array_slice($chosen, 0, 3),
+                'chosen' => array_slice($chosen, 0, 4),
             ];
         }
         if (count($claims) < 5) {
@@ -146,7 +146,7 @@ final class AiController
                 $chosen[] = mb_substr($c, 0, 250);
             }
         }
-        $chosen = array_slice($chosen, 0, 3);
+        $chosen = array_slice($chosen, 0, 4);
 
         // Conversation: server-made opening request, then the validated thread.
         $opening = $lang === 'en'
@@ -189,12 +189,16 @@ final class AiController
         $language = $lang === 'en' ? 'English' : 'French';
         $correctIdx = ($q['correctMultiple'] ?? null) ?: [$q['correct']];
         $lines = ['QUESTION: ' . $q['question'][$lang]];
+        $isMatching = isset($q['matching']);
         foreach ($q['options'] as $i => $o) {
-            $mark = in_array($i, $correctIdx, true) ? ' [CORRECT]' : '';
+            $mark = !$isMatching && in_array($i, $correctIdx, true) ? ' [CORRECT]' : '';
             $lines[] = chr(65 + $i) . '. ' . $o[$lang] . $mark;
             if (!empty($o['note'][$lang]) && $mark === '') {
                 $lines[] = '   why wrong: ' . $o['note'][$lang];
             }
+        }
+        if ($isMatching) {
+            $lines[] = 'MATCHING ITEM. CORRECT PAIRS: ' . implode(' ; ', self::correctTexts($q, $lang));
         }
         $lines[] = 'OFFICIAL EXPLANATION: ' . $q['explanation'][$lang];
         $lines[] = 'ECO TASK: ' . ($q['ecoTask'] ?? 'n/a') . ', domain: ' . $q['domain'];
@@ -505,13 +509,29 @@ TXT;
         }
         $lines[] = 'MISSED QUESTIONS (up to ' . self::MAX_LISTED_MISSES . '):';
         foreach (array_slice($misses, 0, self::MAX_LISTED_MISSES) as [$qq, $c]) {
-            $correctIdx = ($qq['correctMultiple'] ?? null) ?: [$qq['correct']];
-            $good = array_map(static fn ($i) => mb_substr($qq['options'][$i][$lang] ?? '', 0, 160), $correctIdx);
+            $good = array_map(static fn ($x) => mb_substr($x, 0, 160), self::correctTexts($qq, $lang));
             $lines[] = '- [' . $qq['id'] . ' | ' . ($qq['ecoTask'] ?? '?') . '] ' . mb_substr($qq['question'][$lang], 0, 260);
             $lines[] = '  picked: ' . ($c['chosen'] ? implode(' / ', array_map(static fn ($x) => mb_substr($x, 0, 160), $c['chosen'])) : '(unknown)');
             $lines[] = '  correct: ' . implode(' / ', $good);
         }
         return "<data>\n" . implode("\n", $lines) . "\n</data>";
+    }
+
+    /**
+     * Correct answer(s) as text; matching items give "choice → situation" pairs.
+     *
+     * @param array<string,mixed> $q hydrated question
+     * @return string[]
+     */
+    private static function correctTexts(array $q, string $lang): array
+    {
+        $out = [];
+        foreach (($q['correctMultiple'] ?? null) ?: [$q['correct']] as $row => $i) {
+            $text = $q['options'][$i][$lang] ?? '';
+            $prompt = $q['matching']['prompts'][$row][$lang] ?? null;
+            $out[] = $prompt === null ? $text : $text . ' → ' . $prompt;
+        }
+        return $out;
     }
 
     /** Keep only the expected shape/sizes so the UI can render it safely. */

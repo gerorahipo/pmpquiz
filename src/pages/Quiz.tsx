@@ -5,9 +5,10 @@ import { api } from '../api'
 import AiDebrief from '../components/AiDebrief'
 import AiTutor from '../components/AiTutor'
 import CaseBox from '../components/CaseBox'
+import MatchingInput from '../components/MatchingInput'
 import { loadEcoTasks, loadConcepts } from '../content'
 import { MODE_LABEL_KEYS, parseMode, formatDuration, MODE_TIME_LIMIT, isExamMode } from '../modeMeta'
-import { isMultiSelect, selectCount, isAnswerCorrect, shuffleOptions } from '../quizLogic'
+import { isMultiSelect, selectCount, isAnswerCorrect, isComplete, answerTexts, shuffleOptions } from '../quizLogic'
 import type { Attempt, Domain, DomainScore, Localized, Question } from '../types'
 
 const DOMAIN_LABEL_KEYS = {
@@ -174,7 +175,7 @@ export default function Quiz() {
   }, [loading, done, timeLimitSec])
 
   const current = questions[index]
-  const isAnswered = (i: number) => (selections[i]?.length ?? 0) === selectCount(questions[i])
+  const isAnswered = (i: number) => isComplete(questions[i], selections[i] ?? [])
   const answeredCount = questions.reduce((n, _q, i) => n + (isAnswered(i) ? 1 : 0), 0)
 
   const finalize = () => {
@@ -215,6 +216,15 @@ export default function Quiz() {
       const next = [...prev]
       next[index] = toggleSelection(next[index] ?? [], i, selectCount(current))
       return next
+    })
+  }
+
+  // matching items replace the whole selection (one option index per prompt)
+  const setMatching = (next: number[]) => {
+    setSelections((prev) => {
+      const copy = [...prev]
+      copy[index] = next
+      return copy
     })
   }
 
@@ -381,9 +391,9 @@ export default function Quiz() {
               const sel = selections[i] ?? []
               return {
                 id: q.id,
-                answered: sel.length > 0,
+                answered: sel.some((oi) => oi >= 0),
                 correct: isAnswerCorrect(q, sel),
-                chosen: sel.map((oi) => L(q.options[oi])),
+                chosen: answerTexts(q, sel, L),
               }
             })}
           />
@@ -400,14 +410,15 @@ export default function Quiz() {
               return (
                 <details key={q.id} className="review-item">
                   <summary>
-                    <span className={`review-dot ${sel.length === 0 ? 'skipped' : good ? 'good' : 'bad'}`}>
+                    <span className={`review-dot ${!sel.some((oi) => oi >= 0) ? 'skipped' : good ? 'good' : 'bad'}`}>
                       {i + 1}
                     </span>
                     <span className="review-summary-text">{L(q.question)}</span>
                   </summary>
                   <div className="review-body">
                     <CaseBox question={q} />
-                    {q.options.map((opt, oi) => {
+                    {q.matching && <MatchingInput question={q} selected={sel} revealed />}
+                    {!q.matching && q.options.map((opt, oi) => {
                       let cls = 'review-option'
                       if (correctSet.has(oi)) cls += ' right'
                       else if (sel.includes(oi)) cls += ' wrong'
@@ -423,7 +434,7 @@ export default function Quiz() {
                       {L(q.explanation)}
                     </p>
                     <OptionNotes question={q} correctSet={correctSet} />
-                    <AiTutor questionId={q.id} chosen={sel.map((oi) => L(q.options[oi]))} />
+                    <AiTutor questionId={q.id} chosen={answerTexts(q, sel, L)} />
                   </div>
                 </details>
               )
@@ -531,7 +542,13 @@ export default function Quiz() {
           {currentMulti && (
             <p className="select-hint">{t('selectCountHint', { n: currentMax })}</p>
           )}
-          <div className="options" role={currentMulti ? 'group' : 'radiogroup'} aria-label={L(current.question)}>
+          {current.matching && (
+            <>
+              <p className="select-hint">{t('matchingHint')}</p>
+              <MatchingInput key={current.id} question={current} selected={selections[index] ?? []} onChange={setMatching} />
+            </>
+          )}
+          <div hidden={!!current.matching} className="options" role={currentMulti ? 'group' : 'radiogroup'} aria-label={L(current.question)}>
             {current.options.map((opt, i) => {
               const picked = (selections[index] ?? []).includes(i)
               return (
@@ -600,7 +617,13 @@ export default function Quiz() {
         {currentMulti && !isRevealed && (
           <p className="select-hint">{t('selectCountHint', { n: currentMax })}</p>
         )}
-        <div className="options" role={currentMulti ? 'group' : 'radiogroup'} aria-label={L(current.question)}>
+        {current.matching && (
+          <>
+            {!isRevealed && <p className="select-hint">{t('matchingHint')}</p>}
+            <MatchingInput key={current.id} question={current} selected={selectedNow} onChange={setMatching} revealed={isRevealed} />
+          </>
+        )}
+        <div hidden={!!current.matching} className="options" role={currentMulti ? 'group' : 'radiogroup'} aria-label={L(current.question)}>
           {current.options.map((opt, i) => {
             let cls = 'option'
             const picked = selectedNow.includes(i)
@@ -638,7 +661,7 @@ export default function Quiz() {
             <AiTutor
               key={current.id}
               questionId={current.id}
-              chosen={(selections[index] ?? []).map((oi) => L(current.options[oi]))}
+              chosen={answerTexts(current, selections[index] ?? [], L)}
             />
           </div>
         )}

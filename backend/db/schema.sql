@@ -40,6 +40,7 @@ CREATE TABLE IF NOT EXISTS questions (
   case_id        VARCHAR(32) NULL,           -- multi-question case study: shared id, scenario repeated on each row
   case_index     TINYINT UNSIGNED NULL,      -- 1-based position inside the case
   case_total     TINYINT UNSIGNED NULL,
+  matching_json  MEDIUMTEXT NULL,           -- matching items: {"prompts":[...]}; correct_multiple[i] answers prompt i
   exhibit_json   MEDIUMTEXT NULL,            -- optional graphic/table (JSON) shown with the question
   case_scenario_fr TEXT NULL,
   case_scenario_en TEXT NULL,
