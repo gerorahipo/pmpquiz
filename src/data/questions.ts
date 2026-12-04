@@ -30,9 +30,10 @@ import { EXAM_PRACTICE_QUESTIONS } from './questions-exam-practice'
 import { GRAPHICS_QUESTIONS } from './questions-graphics'
 import { CASE_STUDIES, flattenCases } from './cases'
 import { QUESTION_ECO_TASK } from './questionEcoTags'
+import { QUESTION_APPROACH } from './questionApproach'
 
 /** Bump this version whenever the question bank changes (used by the API seed). */
-export const QUESTIONS_VERSION = 28
+export const QUESTIONS_VERSION = 29
 
 /** Difficulty assignment for the original (v1) question bank. */
 const BASE_EASY_IDS = new Set([
@@ -79,8 +80,9 @@ const RAW_QUESTIONS: Question[] = [
   ...flattenCases(CASE_STUDIES),
 ]
 
-/** Attach the ECO task tag (for fine-grained weak-area tracking) to each question. */
+/** Attach the ECO task tag (weak-area tracking) and the development approach to each question. */
 export const QUESTIONS: Question[] = RAW_QUESTIONS.map((q) => ({
   ...q,
   ecoTask: QUESTION_ECO_TASK[q.id] ?? q.ecoTask,
+  ...(QUESTION_APPROACH[q.id] ?? { approach: 'general' as const }),
 }))

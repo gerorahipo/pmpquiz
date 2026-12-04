@@ -57,6 +57,7 @@ $router->post('/api/answers', [$quiz, 'recordAnswer']);
 $router->get('/api/review/due', [$quiz, 'dueReview']);
 $router->get('/api/review/all', [$quiz, 'allReview']);
 $router->get('/api/task-stats', [$quiz, 'taskStats']);
+$router->get('/api/agile-stats', [$quiz, 'agileStats']);
 
 // ── AI (auth required; needs ANTHROPIC_API_KEY on the server) ──
 $router->post('/api/ai/exam-debrief', [$ai, 'examDebrief']);

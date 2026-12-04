@@ -19,6 +19,11 @@ final class ContentController
     /** ECO 2026 exam ratios over 180 questions: People 33%, Process 41%, Business Environment 26%. */
     private const EXAM_DISTRIBUTION = ['people' => 60, 'process' => 74, 'business' => 46];
     private const EXAM_TOTAL = 180;
+    /** ECO 2026: about 60 % of the exam is agile or hybrid (108 of 180), spread over the domains. */
+    private const EXAM_AGILE = ['people' => 36, 'process' => 44, 'business' => 28];
+    private const IS_AGILE = "approach IN ('agile','hybrid')";
+    /** Questions per theme in the agile diagnostic. */
+    private const DIAGNOSTIC_PER_THEME = 3;
     /** Number of multi-question case studies drawn per domain in a mock exam. */
     private const EXAM_CASES = ['people' => 2, 'process' => 3, 'business' => 2];
 
@@ -32,9 +37,12 @@ final class ContentController
         $limit = (int) ($req->query('limit') ?? '0');
 
         $ids = $req->query('ids');
+        $agile = $req->query('agile');
 
         if ($ids !== null && $ids !== '') {
             $rows = $this->drawByIds($pdo, array_values(array_filter(array_map('trim', explode(',', $ids)))));
+        } elseif ($agile !== null && $agile !== '') {
+            $rows = $this->drawAgile($pdo, $agile, $limit > 0 ? min($limit, 60) : 15);
         } elseif ($tasks !== null && $tasks !== '') {
             $taskIds = array_values(array_filter(array_map('trim', explode(',', $tasks))));
             $rows = $this->drawByTasks($pdo, $taskIds, $limit > 0 ? $limit : 15);
@@ -167,8 +175,49 @@ final class ContentController
     }
 
     /**
+     * Agile menu: 'all', a comma-separated list of themes, or 'diagnostic' (a few of each theme).
+     * @return array<int,array<string,mixed>>
+     */
+    private function drawAgile(PDO $pdo, string $spec, int $count): array
+    {
+        if ($spec === 'diagnostic') {
+            $rows = [];
+            $themes = $pdo->query('SELECT DISTINCT agile_theme FROM questions WHERE agile_theme IS NOT NULL')
+                ->fetchAll(PDO::FETCH_COLUMN);
+            $stmt = $pdo->prepare(
+                'SELECT * FROM questions WHERE agile_theme = ? AND case_id IS NULL ORDER BY RAND() LIMIT ' . self::DIAGNOSTIC_PER_THEME
+            );
+            foreach ($themes as $theme) {
+                $stmt->execute([$theme]);
+                array_push($rows, ...$stmt->fetchAll(PDO::FETCH_ASSOC));
+            }
+            shuffle($rows);
+            return $rows;
+        }
+
+        $where = 'agile_theme IS NOT NULL';
+        $themes = [];
+        if ($spec !== 'all') {
+            $themes = array_values(array_filter(array_map('trim', explode(',', $spec))));
+            if ($themes === []) {
+                return [];
+            }
+            $where = 'agile_theme IN (' . implode(',', array_fill(0, count($themes), '?')) . ')';
+        }
+        $stmt = $pdo->prepare("SELECT * FROM questions WHERE $where ORDER BY RAND() LIMIT ?");
+        $i = 1;
+        foreach ($themes as $theme) {
+            $stmt->bindValue($i++, $theme);
+        }
+        $stmt->bindValue($i, $count, PDO::PARAM_INT);
+        $stmt->execute();
+        return $stmt->fetchAll(PDO::FETCH_ASSOC);
+    }
+
+    /**
      * Mock exam: exact per-domain quotas, including a few multi-question case studies
-     * (whose questions stay contiguous); the rest is filled with standalone questions.
+     * (whose questions stay contiguous); the rest is filled with standalone questions so that
+     * each domain also meets its agile/hybrid quota.
      * @return array<int,array<string,mixed>>
      */
     private function drawExam(PDO $pdo): array
@@ -177,6 +226,7 @@ final class ContentController
         $have = [];
         foreach (self::EXAM_DISTRIBUTION as $domain => $n) {
             $used = 0;
+            $usedAgile = 0;
             $caseIds = $pdo->prepare(
                 'SELECT DISTINCT case_id FROM questions WHERE domain = ? AND case_id IS NOT NULL ORDER BY RAND() LIMIT ?'
             );
@@ -192,15 +242,19 @@ final class ContentController
                 $used += count($rows);
                 foreach ($rows as $r) {
                     $have[] = $r['id'];
+                    $usedAgile += in_array($r['approach'], ['agile', 'hybrid'], true) ? 1 : 0;
                 }
             }
-            $stmt = $pdo->prepare('SELECT * FROM questions WHERE domain = ? AND case_id IS NULL ORDER BY RAND() LIMIT ?');
-            $stmt->bindValue(1, $domain);
-            $stmt->bindValue(2, $n - $used, PDO::PARAM_INT);
-            $stmt->execute();
-            foreach ($stmt->fetchAll(PDO::FETCH_ASSOC) as $row) {
-                $blocks[] = [$row];
-                $have[] = $row['id'];
+            $agile = max(0, min($n - $used, (self::EXAM_AGILE[$domain] ?? 0) - $usedAgile));
+            foreach ([self::IS_AGILE => $agile, 'NOT ' . self::IS_AGILE => $n - $used - $agile] as $filter => $wanted) {
+                $stmt = $pdo->prepare("SELECT * FROM questions WHERE domain = ? AND case_id IS NULL AND $filter ORDER BY RAND() LIMIT ?");
+                $stmt->bindValue(1, $domain);
+                $stmt->bindValue(2, $wanted, PDO::PARAM_INT);
+                $stmt->execute();
+                foreach ($stmt->fetchAll(PDO::FETCH_ASSOC) as $row) {
+                    $blocks[] = [$row];
+                    $have[] = $row['id'];
+                }
             }
         }
         // top up from anywhere if a domain pool was short

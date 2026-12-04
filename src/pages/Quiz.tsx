@@ -7,6 +7,7 @@ import AiTutor from '../components/AiTutor'
 import CaseBox from '../components/CaseBox'
 import MatchingInput from '../components/MatchingInput'
 import { loadEcoTasks, loadConcepts } from '../content'
+import { agileBadge } from '../lib/agile'
 import { MODE_LABEL_KEYS, parseMode, formatDuration, MODE_TIME_LIMIT, isExamMode } from '../modeMeta'
 import { isMultiSelect, selectCount, isAnswerCorrect, isComplete, answerTexts, shuffleOptions } from '../quizLogic'
 import type { Attempt, Domain, DomainScore, Localized, Question } from '../types'
@@ -67,6 +68,7 @@ export default function Quiz() {
   const idsParam = searchParams.get('ids')
   const questionIds = idsParam ? idsParam.split(',').filter(Boolean) : undefined
   const conceptId = searchParams.get('concept') || undefined
+  const agile = searchParams.get('agile') || undefined
   const examSim = isExamMode(mode)
   const timeLimitSec = MODE_TIME_LIMIT[mode]
 
@@ -98,7 +100,7 @@ export default function Quiz() {
     setLoading(true)
     setError(false)
     api
-      .questionsForMode(mode, taskId, taskIds, questionIds)
+      .questionsForMode(mode, taskId, taskIds, questionIds, agile)
       .then((qs) => {
         if (cancelled) return
         const prepared = qs.map(shuffleOptions)
@@ -120,7 +122,7 @@ export default function Quiz() {
       cancelled = true
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [mode, taskId, taskIdsParam, idsParam, timeLimitSec])
+  }, [mode, taskId, taskIdsParam, idsParam, agile, timeLimitSec])
 
   // resolve the ECO task label for the focused-practice badge
   useEffect(() => {
@@ -321,7 +323,7 @@ export default function Quiz() {
     const pct = Math.round((correctCount / total) * 100)
     const message = pct >= 80 ? t('greatJob') : pct >= 60 ? t('goodJob') : t('keepGoing')
     const unanswered = total - answeredCount
-    const badgeLabel = conceptTitle ? L(conceptTitle) : taskId || questionIds ? t('focusedPractice') : t(MODE_LABEL_KEYS[mode])
+    const badgeLabel = conceptTitle ? L(conceptTitle) : agile ? L(agileBadge(agile)) : taskId || questionIds ? t('focusedPractice') : t(MODE_LABEL_KEYS[mode])
     return (
       <div className="page">
         <div className="card results">
@@ -593,7 +595,7 @@ export default function Quiz() {
   const correctSet = new Set(current.correctMultiple ?? [current.correct])
   const answeredCorrectly = isRevealed && isAnswerCorrect(current, selectedNow)
   const progressPct = Math.round((index / questions.length) * 100)
-  const badgeLabel = conceptTitle ? L(conceptTitle) : null
+  const badgeLabel = conceptTitle ? L(conceptTitle) : agile ? L(agileBadge(agile)) : null
 
   return (
     <div className="page quiz-page">

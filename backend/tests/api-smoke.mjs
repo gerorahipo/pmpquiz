@@ -29,6 +29,8 @@ const exam = (await call('GET', '/api/questions?mode=exam')).json
 const dom = {}; exam.forEach((q) => (dom[q.domain] = (dom[q.domain] || 0) + 1))
 ok('exam 180 questions', exam.length === 180, String(exam.length))
 ok('exam split 60/74/46 (33/41/26 %)', dom.people === 60 && dom.process === 74 && dom.business === 46, JSON.stringify(dom))
+const agileCount = exam.filter((q) => q.agileTheme).length
+ok('exam is 60 % agile/hybrid (108 of 180)', agileCount === 108, String(agileCount))
 ok('exam has no duplicate ids', new Set(exam.map((q) => q.id)).size === exam.length)
 const caseGroups = {}
 exam.forEach((q, i) => { if (q.case) (caseGroups[q.case.id] ||= []).push({ i, idx: q.case.index, total: q.case.total }) })
@@ -43,6 +45,11 @@ ok('all questions = 815', all.length === 815, String(all.length))
 const matching = all.filter((q) => q.matching)
 ok('matching items: one distinct answer per prompt', matching.length === 2 && matching.every((q) => q.matching.prompts.length === q.options.length && new Set(q.correctMultiple).size === q.options.length), String(matching.length))
 ok('every question valid (correct idx, fr/en, ≥2 options)', all.every((q) => q.options.length >= 2 && q.correct < q.options.length && q.question.fr && q.question.en && q.explanation.fr && q.explanation.en))
+ok('agile/hybrid items carry a theme, the others none', all.every((q) => (q.approach === 'agile' || q.approach === 'hybrid') === !!q.agileTheme))
+const themed = (await call('GET', '/api/questions?agile=events,roles')).json
+ok('agile theme filter', themed.length === 15 && themed.every((q) => ['events', 'roles'].includes(q.agileTheme) || q.case), String(themed.length))
+const diag = (await call('GET', '/api/questions?agile=diagnostic')).json
+ok('agile diagnostic covers 8 themes x 3', diag.length === 24 && new Set(diag.map((q) => q.agileTheme)).size === 8, String(diag.length))
 ok('concepts 41', (await call('GET', '/api/concepts')).json.length === 41)
 ok('glossary 151', (await call('GET', '/api/glossary')).json.length === 151)
 ok('eco-tasks 26 (ECO 2026)', (await call('GET', '/api/eco-tasks')).json.length === 26)
@@ -88,6 +95,13 @@ const allMissed = await call('GET', '/api/review/all', undefined, token)
 ok('review/all lists the missed question', allMissed.json.some((m) => m.question.id === qid))
 ok('review/due is an array', Array.isArray((await call('GET', '/api/review/due', undefined, token)).json))
 
+ok('agile stats require auth', (await call('GET', '/api/agile-stats')).status === 401)
+const themedId = all.find((q) => q.agileTheme === 'events').id
+await call('POST', '/api/answers', { questionId: themedId, correct: true }, token)
+const ag = (await call('GET', '/api/agile-stats', undefined, token)).json
+const ev = ag.find((x) => x.theme === 'events')
+ok('agile stats: 8 themes, answer counted', ag.length === 8 && ev.total === 1 && ev.correct === 1, JSON.stringify(ev))
+
 // profile
 const nm = await call('PUT', '/api/profile', { displayName: 'Test User' }, token)
 ok('profile: update name', nm.json?.user?.displayName === 'Test User')
@@ -102,7 +116,7 @@ ok('profile: password change ok', (await call('PUT', '/api/profile/password', { 
 ok('profile: old password no longer works', (await call('POST', '/api/auth/login', { email: 'n.' + email, password: 'password123' })).status === 401)
 ok('profile: new password works', (await call('POST', '/api/auth/login', { email: 'n.' + email, password: 'newpass456' })).status === 200)
 const ex = await call('GET', '/api/profile/export', undefined, token)
-ok('profile: export includes attempts+missed+stats', ex.json.attempts.length === 1 && ex.json.missedQuestions.length >= 1 && ex.json.taskStats.length >= 2)
+ok('profile: export includes attempts+missed+stats', ex.json.attempts.length === 1 && ex.json.missedQuestions.length >= 1 && ex.json.taskStats.length >= 2 && ex.json.agileThemeStats.length >= 1)
 ok('profile: reset progress wrong pwd 403', (await call('DELETE', '/api/profile/progress', { password: 'x' }, token)).status === 403)
 ok('profile: reset progress ok', (await call('DELETE', '/api/profile/progress', { password: 'newpass456' }, token)).status === 200)
 ok('profile: progress is empty after reset', (await call('GET', '/api/attempts', undefined, token)).json.length === 0 && (await call('GET', '/api/task-stats', undefined, token)).json.length === 0)

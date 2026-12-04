@@ -54,6 +54,10 @@ final class Questions
             if (!empty($r['eco_task_id'])) {
                 $item['ecoTask'] = $r['eco_task_id'];
             }
+            $item['approach'] = $r['approach'] ?? 'general';
+            if (!empty($r['agile_theme'])) {
+                $item['agileTheme'] = $r['agile_theme'];
+            }
             if (!empty($r['case_id'])) {
                 $item['case'] = [
                     'id' => $r['case_id'],

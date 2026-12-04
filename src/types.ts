@@ -9,6 +9,12 @@ export type Domain = 'people' | 'process' | 'business'
 
 export type Difficulty = 'easy' | 'medium' | 'hard'
 
+/** Development approach a question is about ('general' = applies whatever the approach). */
+export type Approach = 'agile' | 'hybrid' | 'predictive' | 'general'
+
+/** Study theme of an agile or hybrid question, used by the Agile menu. */
+export type AgileTheme = 'roles' | 'events' | 'backlog' | 'metrics' | 'team' | 'delivery' | 'value' | 'hybrid'
+
 /** Question as authored in the legacy base bank (difficulty assigned in the index) */
 export interface BaseQuestion {
   id: string
@@ -74,6 +80,9 @@ export interface Question extends BaseQuestion {
    * `correctMultiple[i]` is the option matching `matching.prompts[i]`.
    */
   matching?: { prompts: Localized[] }
+  approach?: Approach
+  /** set for agile and hybrid questions only */
+  agileTheme?: AgileTheme
   /** graphic / table the question refers to */
   exhibit?: Exhibit
   difficulty: Difficulty
@@ -128,6 +137,14 @@ export interface MissedEntry {
   easeFactor: number
   /** timestamp: this entry is due for review once now >= dueDate */
   dueDate: number
+}
+
+/** Agile menu diagnostic: bank size and the user's running accuracy for one theme. */
+export interface AgileThemeStat {
+  theme: AgileTheme
+  questions: number
+  correct: number
+  total: number
 }
 
 /** Running accuracy for one ECO task, incremented as questions are answered. */

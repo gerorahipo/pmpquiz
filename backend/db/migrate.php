@@ -29,6 +29,8 @@ ensureColumn($pdo, 'questions', 'case_index', 'TINYINT UNSIGNED NULL');
 ensureColumn($pdo, 'questions', 'case_total', 'TINYINT UNSIGNED NULL');
 ensureColumn($pdo, 'questions', 'exhibit_json', 'MEDIUMTEXT NULL');
 ensureColumn($pdo, 'questions', 'matching_json', 'MEDIUMTEXT NULL');
+ensureColumn($pdo, 'questions', 'approach', "VARCHAR(12) NOT NULL DEFAULT 'general'");
+ensureColumn($pdo, 'questions', 'agile_theme', 'VARCHAR(16) NULL');
 ensureColumn($pdo, 'questions', 'case_scenario_fr', 'TEXT NULL');
 ensureColumn($pdo, 'questions', 'case_scenario_en', 'TEXT NULL');
 ensureColumn($pdo, 'question_options', 'note_fr', 'TEXT NULL');
@@ -104,8 +106,8 @@ function seedContent(PDO $pdo, string $seedDir): void
     $qStmt = $pdo->prepare(
         'INSERT INTO questions
            (id, domain, difficulty, eco_task_id, correct, correct_multiple, question_fr, question_en, explanation_fr, explanation_en,
-            case_id, case_index, case_total, case_scenario_fr, case_scenario_en, exhibit_json, matching_json)
-         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)'
+            case_id, case_index, case_total, case_scenario_fr, case_scenario_en, exhibit_json, matching_json, approach, agile_theme)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)'
     );
     $oStmt = $pdo->prepare(
         'INSERT INTO question_options (question_id, position, text_fr, text_en, note_fr, note_en) VALUES (?, ?, ?, ?, ?, ?)'
@@ -130,6 +132,8 @@ function seedContent(PDO $pdo, string $seedDir): void
             $q['case']['scenario']['en'] ?? null,
             isset($q['exhibit']) ? json_encode($q['exhibit'], JSON_UNESCAPED_UNICODE) : null,
             isset($q['matching']) ? json_encode($q['matching'], JSON_UNESCAPED_UNICODE) : null,
+            $q['approach'] ?? 'general',
+            $q['agileTheme'] ?? null,
         ]);
         foreach ($q['options'] as $i => $opt) {
             $oStmt->execute([$q['id'], $i, $opt['fr'], $opt['en'], $opt['note']['fr'] ?? null, $opt['note']['en'] ?? null]);

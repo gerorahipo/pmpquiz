@@ -2420,3 +2420,67 @@ select:focus-visible {
 .plan-day { font-weight: 700; min-width: 2.4rem; }
 .plan-title { flex: 1; min-width: 12rem; }
 .plan-min { color: var(--text-muted); font-size: 0.85rem; }
+
+/* ───────── agile menu ───────── */
+.agile-themes {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.agile-theme {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  border-left: 4px solid var(--border);
+}
+
+.agile-theme.weak {
+  border-left-color: var(--danger);
+}
+
+.agile-theme.ok {
+  border-left-color: #16a34a;
+}
+
+.agile-theme-text {
+  flex: 1;
+  min-width: 14rem;
+}
+
+.agile-theme h3,
+.agile-theme p {
+  margin: 0 0 0.35rem;
+}
+
+.agile-actions .btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.agile-actions {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 560px) {
+  .agile-actions {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* five nav entries must fit a phone screen */
+@media (max-width: 640px) {
+  .nav {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 0.1rem;
+    min-width: 0;
+  }
+
+  .nav a {
+    padding: 0.4rem 0.45rem;
+    font-size: 0.85rem;
+  }
+}

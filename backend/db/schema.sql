@@ -40,6 +40,8 @@ CREATE TABLE IF NOT EXISTS questions (
   case_id        VARCHAR(32) NULL,           -- multi-question case study: shared id, scenario repeated on each row
   case_index     TINYINT UNSIGNED NULL,      -- 1-based position inside the case
   case_total     TINYINT UNSIGNED NULL,
+  approach       VARCHAR(12) NOT NULL DEFAULT 'general',  -- agile | hybrid | predictive | general
+  agile_theme    VARCHAR(16) NULL,           -- set for agile and hybrid questions only
   matching_json  MEDIUMTEXT NULL,           -- matching items: {"prompts":[...]}; correct_multiple[i] answers prompt i
   exhibit_json   MEDIUMTEXT NULL,            -- optional graphic/table (JSON) shown with the question
   case_scenario_fr TEXT NULL,
@@ -143,6 +145,17 @@ CREATE TABLE IF NOT EXISTS task_stats (
     REFERENCES users (id) ON DELETE CASCADE ON UPDATE CASCADE,
   CONSTRAINT fk_taskstats_task FOREIGN KEY (task_id)
     REFERENCES eco_tasks (id) ON DELETE CASCADE ON UPDATE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- ─────────────────────── user data: per-agile-theme accuracy ───────────────────────
+CREATE TABLE IF NOT EXISTS theme_stats (
+  user_id BIGINT UNSIGNED NOT NULL,
+  theme   VARCHAR(16) NOT NULL,
+  correct INT NOT NULL DEFAULT 0,
+  total   INT NOT NULL DEFAULT 0,
+  PRIMARY KEY (user_id, theme),
+  CONSTRAINT fk_themestats_user FOREIGN KEY (user_id)
+    REFERENCES users (id) ON DELETE CASCADE ON UPDATE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- ─────────────────────── AI usage (per-user daily cap) ───────────────────────

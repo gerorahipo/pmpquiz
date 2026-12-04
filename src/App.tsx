@@ -19,6 +19,7 @@ import Auth from './pages/Auth'
 import Profile from './pages/Profile'
 import Confusions from './pages/Confusions'
 import StudyPlan from './pages/StudyPlan'
+import Agile from './pages/Agile'
 import Avatar from './components/Avatar'
 
 function Logo() {
@@ -75,6 +76,7 @@ export default function App() {
           <NavLink to="/" end>
             {t('navHome')}
           </NavLink>
+          <NavLink to="/agile">{t('navAgile')}</NavLink>
           <NavLink to="/concepts">{t('navReview')}</NavLink>
           <NavLink to="/glossary">{t('navGlossary')}</NavLink>
           <NavLink to="/stats">{t('navStats')}</NavLink>
@@ -117,6 +119,7 @@ export default function App() {
           <Route path="/profile" element={<Profile />} />
           <Route path="/confusions" element={<Confusions />} />
           <Route path="/plan" element={<StudyPlan />} />
+          <Route path="/agile" element={<Agile />} />
         </Routes>
       </main>
 

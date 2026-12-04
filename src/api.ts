@@ -1,4 +1,4 @@
-import type { Attempt, Concept, MissedEntry, Question, QuizMode, TaskStat } from './types'
+import type { AgileThemeStat, Attempt, Concept, MissedEntry, Question, QuizMode, TaskStat } from './types'
 import type { GlossaryEntry } from './data/glossary'
 import type { EcoTask } from './data/ecoTasks'
 
@@ -172,6 +172,7 @@ export const api = {
   dueReview: () => request<ReviewItem[]>('/api/review/due'),
   allReview: () => request<ReviewItem[]>('/api/review/all'),
   taskStats: () => request<TaskStat[]>('/api/task-stats'),
+  agileStats: () => request<AgileThemeStat[]>('/api/agile-stats'),
   getStudyPlan: () => request<StudyPlanResponse>('/api/study-plan'),
   createStudyPlan: (body: { lang: string; examDate: string; hoursPerWeek: number }) =>
     request<StudyPlanResponse>('/api/ai/study-plan', { method: 'POST', body }),
@@ -183,14 +184,16 @@ export const api = {
   /**
    * Draw the question set for a quiz mode (missed mode pulls the SR due
    * queue). `taskId` targets one ECO task (weak-area practice); `taskIds`
-   * targets several at once (concept-sheet drill).
+   * targets several at once (concept-sheet drill); `agile` draws from the
+   * Agile menu ('all', 'diagnostic' or a comma-separated list of themes).
    */
-  async questionsForMode(mode: QuizMode, taskId?: string, taskIds?: string[], questionIds?: string[]): Promise<Question[]> {
+  async questionsForMode(mode: QuizMode, taskId?: string, taskIds?: string[], questionIds?: string[], agile?: string): Promise<Question[]> {
     if (mode === 'missed') {
       const due = await api.dueReview()
       return due.map((d) => d.question)
     }
     if (questionIds && questionIds.length > 0) return api.getQuestions({ ids: questionIds.join(',') })
+    if (agile) return api.getQuestions({ agile, limit: '15' })
     if (taskIds && taskIds.length > 0) return api.getQuestions({ tasks: taskIds.join(','), limit: '15' })
     if (taskId) return api.getQuestions({ task: taskId, limit: '15' })
     return api.getQuestions({ mode })

@@ -99,7 +99,7 @@ final class QuizController
         }
 
         $pdo = Database::pdo();
-        $q = $pdo->prepare('SELECT eco_task_id FROM questions WHERE id = ?');
+        $q = $pdo->prepare('SELECT eco_task_id, agile_theme FROM questions WHERE id = ?');
         $q->execute([$questionId]);
         $row = $q->fetch(PDO::FETCH_ASSOC);
         if (!$row) {
@@ -154,7 +154,35 @@ final class QuizController
             $stat->execute([$userId, $ecoTaskId, $correct ? 1 : 0]);
         }
 
+        if ($row['agile_theme'] !== null) {
+            $stat = $pdo->prepare(
+                'INSERT INTO theme_stats (user_id, theme, correct, total)
+                 VALUES (?, ?, ?, 1)
+                 ON DUPLICATE KEY UPDATE correct = correct + VALUES(correct), total = total + 1'
+            );
+            $stat->execute([$userId, $row['agile_theme'], $correct ? 1 : 0]);
+        }
+
         Response::json(['ok' => true]);
+    }
+
+    /** Agile menu diagnostic: every theme with its bank size and the user's accuracy. */
+    public function agileStats(Request $req): void
+    {
+        $userId = Auth::requireUserId($req);
+        $stmt = Database::pdo()->prepare(
+            'SELECT q.theme, q.questions, COALESCE(s.correct, 0) AS correct, COALESCE(s.total, 0) AS total
+               FROM (SELECT agile_theme AS theme, COUNT(*) AS questions
+                       FROM questions WHERE agile_theme IS NOT NULL GROUP BY agile_theme) q
+               LEFT JOIN theme_stats s ON s.theme = q.theme AND s.user_id = ?'
+        );
+        $stmt->execute([$userId]);
+        Response::json(array_map(static fn (array $r): array => [
+            'theme' => $r['theme'],
+            'questions' => (int) $r['questions'],
+            'correct' => (int) $r['correct'],
+            'total' => (int) $r['total'],
+        ], $stmt->fetchAll(PDO::FETCH_ASSOC)));
     }
 
     // ─────────────────────────── review (SR queues) ───────────────────────────
