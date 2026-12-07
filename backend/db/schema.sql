@@ -158,6 +158,18 @@ CREATE TABLE IF NOT EXISTS theme_stats (
     REFERENCES users (id) ON DELETE CASCADE ON UPDATE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- ─────────────────── user data: questions already answered ───────────────────
+-- No FK to questions: content is re-seeded on every migration.
+CREATE TABLE IF NOT EXISTS question_seen (
+  user_id     BIGINT UNSIGNED NOT NULL,
+  question_id VARCHAR(32) NOT NULL,
+  times       INT NOT NULL DEFAULT 1,
+  last_seen   BIGINT NOT NULL,               -- epoch ms
+  PRIMARY KEY (user_id, question_id),
+  CONSTRAINT fk_seen_user FOREIGN KEY (user_id)
+    REFERENCES users (id) ON DELETE CASCADE ON UPDATE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- ─────────────────────── AI usage (per-user daily cap) ───────────────────────
 CREATE TABLE IF NOT EXISTS ai_usage (
   id         BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,

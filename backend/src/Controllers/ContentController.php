@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Controllers;
 
+use App\Auth;
 use App\Database;
 use App\Questions;
 use App\Request;
@@ -27,8 +28,12 @@ final class ContentController
     /** Number of multi-question case studies drawn per domain in a mock exam. */
     private const EXAM_CASES = ['people' => 2, 'process' => 3, 'business' => 2];
 
+    /** Signed-in learner, when there is one: random draws then serve unseen questions first. */
+    private ?int $userId = null;
+
     public function questions(Request $req): void
     {
+        $this->userId = Auth::optionalUserId($req);
         $pdo = Database::pdo();
         $mode = $req->query('mode');
         $task = $req->query('task');
@@ -38,6 +43,7 @@ final class ContentController
 
         $ids = $req->query('ids');
         $agile = $req->query('agile');
+        $isDraw = true;
 
         if ($ids !== null && $ids !== '') {
             $rows = $this->drawByIds($pdo, array_values(array_filter(array_map('trim', explode(',', $ids)))));
@@ -59,7 +65,13 @@ final class ContentController
         } elseif ($difficulty !== null && in_array($difficulty, ['easy', 'medium', 'hard'], true)) {
             $rows = $this->drawByDifficulty($pdo, $difficulty, $limit > 0 ? $limit : 50);
         } else {
+            $isDraw = false; // the whole bank, in its stored order
             $rows = $pdo->query('SELECT * FROM questions')->fetchAll(PDO::FETCH_ASSOC);
+        }
+
+        // Draws come back sorted unseen-first; mix them again (the exam already shuffles its blocks).
+        if ($isDraw && $mode !== 'exam') {
+            shuffle($rows);
         }
 
         // Explicit id lists (drills) keep every requested question; random draws keep their size.
@@ -115,6 +127,22 @@ final class ContentController
         Response::json($out);
     }
 
+    /** FROM clause of a draw: the questions, joined to what the learner has already answered. */
+    private function from(): string
+    {
+        return $this->userId === null
+            ? 'questions'
+            : 'questions LEFT JOIN question_seen s ON s.question_id = questions.id AND s.user_id = ' . $this->userId;
+    }
+
+    /** ORDER BY of a draw: never answered first, then the longest ago (by day), random within each. */
+    private function order(): string
+    {
+        return $this->userId === null
+            ? 'RAND()'
+            : 's.last_seen IS NOT NULL, FLOOR(s.last_seen / 86400000), RAND()';
+    }
+
     /**
      * Explicit question ids (e.g. the "frequent confusions" drills).
      * @param string[] $ids
@@ -135,7 +163,7 @@ final class ContentController
     /** @return array<int,array<string,mixed>> */
     private function drawByDifficulty(PDO $pdo, string $difficulty, int $count): array
     {
-        $stmt = $pdo->prepare('SELECT * FROM questions WHERE difficulty = ? ORDER BY RAND() LIMIT ?');
+        $stmt = $pdo->prepare("SELECT questions.* FROM {$this->from()} WHERE difficulty = ? ORDER BY {$this->order()} LIMIT ?");
         $stmt->bindValue(1, $difficulty);
         $stmt->bindValue(2, $count, PDO::PARAM_INT);
         $stmt->execute();
@@ -145,7 +173,7 @@ final class ContentController
     /** @return array<int,array<string,mixed>> */
     private function drawByTask(PDO $pdo, string $taskId, int $count): array
     {
-        $stmt = $pdo->prepare('SELECT * FROM questions WHERE eco_task_id = ? ORDER BY RAND() LIMIT ?');
+        $stmt = $pdo->prepare("SELECT questions.* FROM {$this->from()} WHERE eco_task_id = ? ORDER BY {$this->order()} LIMIT ?");
         $stmt->bindValue(1, $taskId);
         $stmt->bindValue(2, $count, PDO::PARAM_INT);
         $stmt->execute();
@@ -164,7 +192,7 @@ final class ContentController
             return [];
         }
         $placeholders = implode(',', array_fill(0, count($taskIds), '?'));
-        $stmt = $pdo->prepare("SELECT * FROM questions WHERE eco_task_id IN ($placeholders) ORDER BY RAND() LIMIT ?");
+        $stmt = $pdo->prepare("SELECT questions.* FROM {$this->from()} WHERE eco_task_id IN ($placeholders) ORDER BY {$this->order()} LIMIT ?");
         $i = 1;
         foreach ($taskIds as $id) {
             $stmt->bindValue($i++, $id);
@@ -185,7 +213,8 @@ final class ContentController
             $themes = $pdo->query('SELECT DISTINCT agile_theme FROM questions WHERE agile_theme IS NOT NULL')
                 ->fetchAll(PDO::FETCH_COLUMN);
             $stmt = $pdo->prepare(
-                'SELECT * FROM questions WHERE agile_theme = ? AND case_id IS NULL ORDER BY RAND() LIMIT ' . self::DIAGNOSTIC_PER_THEME
+                "SELECT questions.* FROM {$this->from()} WHERE agile_theme = ? AND case_id IS NULL ORDER BY {$this->order()} LIMIT "
+                . self::DIAGNOSTIC_PER_THEME
             );
             foreach ($themes as $theme) {
                 $stmt->execute([$theme]);
@@ -204,7 +233,7 @@ final class ContentController
             }
             $where = 'agile_theme IN (' . implode(',', array_fill(0, count($themes), '?')) . ')';
         }
-        $stmt = $pdo->prepare("SELECT * FROM questions WHERE $where ORDER BY RAND() LIMIT ?");
+        $stmt = $pdo->prepare("SELECT questions.* FROM {$this->from()} WHERE $where ORDER BY {$this->order()} LIMIT ?");
         $i = 1;
         foreach ($themes as $theme) {
             $stmt->bindValue($i++, $theme);
@@ -227,8 +256,12 @@ final class ContentController
         foreach (self::EXAM_DISTRIBUTION as $domain => $n) {
             $used = 0;
             $usedAgile = 0;
+            $caseOrder = $this->userId === null
+                ? 'RAND()'
+                : 'MAX(s.last_seen) IS NOT NULL, FLOOR(MAX(s.last_seen) / 86400000), RAND()';
             $caseIds = $pdo->prepare(
-                'SELECT DISTINCT case_id FROM questions WHERE domain = ? AND case_id IS NOT NULL ORDER BY RAND() LIMIT ?'
+                "SELECT case_id FROM {$this->from()} WHERE domain = ? AND case_id IS NOT NULL
+                  GROUP BY case_id ORDER BY $caseOrder LIMIT ?"
             );
             $caseIds->bindValue(1, $domain);
             $caseIds->bindValue(2, self::EXAM_CASES[$domain] ?? 0, PDO::PARAM_INT);
@@ -247,7 +280,7 @@ final class ContentController
             }
             $agile = max(0, min($n - $used, (self::EXAM_AGILE[$domain] ?? 0) - $usedAgile));
             foreach ([self::IS_AGILE => $agile, 'NOT ' . self::IS_AGILE => $n - $used - $agile] as $filter => $wanted) {
-                $stmt = $pdo->prepare("SELECT * FROM questions WHERE domain = ? AND case_id IS NULL AND $filter ORDER BY RAND() LIMIT ?");
+                $stmt = $pdo->prepare("SELECT questions.* FROM {$this->from()} WHERE domain = ? AND case_id IS NULL AND $filter ORDER BY {$this->order()} LIMIT ?");
                 $stmt->bindValue(1, $domain);
                 $stmt->bindValue(2, $wanted, PDO::PARAM_INT);
                 $stmt->execute();
@@ -261,7 +294,7 @@ final class ContentController
         $count = array_sum(array_map('count', $blocks));
         if ($count < self::EXAM_TOTAL) {
             $placeholders = $have ? implode(',', array_fill(0, count($have), '?')) : "''";
-            $stmt = $pdo->prepare("SELECT * FROM questions WHERE case_id IS NULL AND id NOT IN ($placeholders) ORDER BY RAND() LIMIT ?");
+            $stmt = $pdo->prepare("SELECT questions.* FROM {$this->from()} WHERE case_id IS NULL AND id NOT IN ($placeholders) ORDER BY {$this->order()} LIMIT ?");
             $i = 1;
             foreach ($have as $id) {
                 $stmt->bindValue($i++, $id);

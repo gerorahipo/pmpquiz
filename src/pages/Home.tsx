@@ -2,6 +2,8 @@ import { useEffect, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useI18n } from '../i18n'
 import { api } from '../api'
+import { useAuth } from '../auth'
+import { pendingExams } from '../lib/examSession'
 import ReadinessCard from '../components/ReadinessCard'
 import type { QuizMode } from '../types'
 import type { UIKey } from '../i18n/translations'
@@ -25,6 +27,8 @@ export default function Home() {
   const { t } = useI18n()
   const navigate = useNavigate()
   const [missedCount, setMissedCount] = useState(0)
+  const userId = useAuth().user?.id ?? 0
+  const [pending] = useState(() => pendingExams(userId))
 
   useEffect(() => {
     api
@@ -39,6 +43,16 @@ export default function Home() {
         <h1>{t('homeTitle')}</h1>
         <p className="subtitle">{t('homeSubtitle')}</p>
       </section>
+
+      {pending.map((mode) => (
+        <section key={mode} className="card">
+          <h2>{t('examInProgressTitle')}</h2>
+          <p>{t(MODE_CARDS.find((c) => c.mode === mode)!.labelKey)}</p>
+          <Link className="btn btn-cta" to={`/quiz?mode=${mode}`}>
+            {t('resumeExam')}
+          </Link>
+        </section>
+      ))}
 
       <ReadinessCard />
 

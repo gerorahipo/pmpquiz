@@ -39,6 +39,10 @@ ensureColumn($pdo, 'question_options', 'note_en', 'TEXT NULL');
 echo "→ Migrating legacy per-task stats (ECO 2021 → ECO 2026)…\n";
 remapLegacyTaskStats($pdo);
 
+// Questions already in the review queue were necessarily seen before question_seen existed.
+$pdo->exec('INSERT IGNORE INTO question_seen (user_id, question_id, times, last_seen)
+            SELECT user_id, question_id, count, last_missed FROM missed');
+
 echo "→ Seeding content…\n";
 seedContent($pdo, __DIR__ . '/seed');
 

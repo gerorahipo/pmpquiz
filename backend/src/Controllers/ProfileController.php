@@ -98,6 +98,9 @@ final class ProfileController
         $themes = $pdo->prepare('SELECT theme, correct, total FROM theme_stats WHERE user_id = ?');
         $themes->execute([$userId]);
 
+        $seen = $pdo->prepare('SELECT question_id, times, last_seen FROM question_seen WHERE user_id = ?');
+        $seen->execute([$userId]);
+
         Response::json([
             'exportedAt' => gmdate('c'),
             'user' => $this->loadUser($userId),
@@ -112,6 +115,7 @@ final class ProfileController
             'missedQuestions' => $missed->fetchAll(PDO::FETCH_ASSOC),
             'taskStats' => $stats->fetchAll(PDO::FETCH_ASSOC),
             'agileThemeStats' => $themes->fetchAll(PDO::FETCH_ASSOC),
+            'seenQuestions' => $seen->fetchAll(PDO::FETCH_ASSOC),
         ]);
     }
 
@@ -123,7 +127,7 @@ final class ProfileController
 
         $pdo = Database::pdo();
         $pdo->beginTransaction();
-        foreach (['attempts', 'missed', 'task_stats', 'theme_stats', 'study_plans'] as $table) {
+        foreach (['attempts', 'missed', 'task_stats', 'theme_stats', 'question_seen', 'study_plans'] as $table) {
             $pdo->prepare("DELETE FROM $table WHERE user_id = ?")->execute([$userId]);
         }
         $pdo->commit();

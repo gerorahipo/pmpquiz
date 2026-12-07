@@ -2,6 +2,7 @@ import { useState } from 'react'
 import type { FormEvent } from 'react'
 import { useI18n } from '../i18n'
 import { useAuth } from '../auth'
+import { clearAllExamSessions } from '../lib/examSession'
 import { LANGS, type UIKey } from '../i18n/translations'
 import { ApiError, api } from '../api'
 import type { Lang } from '../types'
@@ -149,9 +150,11 @@ export default function Profile() {
       async () => {
         if (kind === 'delete') {
           await api.deleteAccount(confirmPwdValue)
+          if (user) clearAllExamSessions(user.id)
           logout()
         } else {
           await api.resetProgress(confirmPwdValue)
+          if (user) clearAllExamSessions(user.id)
           setConfirming(null)
           setConfirmPwdValue('')
           setDataFb({ kind: 'ok', key: 'progressResetOk' })

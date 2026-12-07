@@ -2,12 +2,14 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import { useI18n } from '../i18n'
 import { api } from '../api'
+import { useAuth } from '../auth'
 import AiDebrief from '../components/AiDebrief'
 import AiTutor from '../components/AiTutor'
 import CaseBox from '../components/CaseBox'
 import MatchingInput from '../components/MatchingInput'
 import { loadEcoTasks, loadConcepts } from '../content'
 import { agileBadge } from '../lib/agile'
+import { clearExamSession, loadExamSession, saveExamProgress, saveExamQuestions, type ExamSession } from '../lib/examSession'
 import { MODE_LABEL_KEYS, parseMode, formatDuration, MODE_TIME_LIMIT, isExamMode } from '../modeMeta'
 import { isMultiSelect, selectCount, isAnswerCorrect, isComplete, answerTexts, shuffleOptions } from '../quizLogic'
 import type { Attempt, Domain, DomainScore, Localized, Question } from '../types'
@@ -71,6 +73,7 @@ export default function Quiz() {
   const agile = searchParams.get('agile') || undefined
   const examSim = isExamMode(mode)
   const timeLimitSec = MODE_TIME_LIMIT[mode]
+  const userId = useAuth().user?.id ?? 0
 
   const [questions, setQuestions] = useState<Question[]>([])
   const [loading, setLoading] = useState(true)
@@ -94,8 +97,12 @@ export default function Quiz() {
   const [elapsedSec, setElapsedSec] = useState(0)
   const [timedOut, setTimedOut] = useState(false)
   const startRef = useRef<number>(0)
+  // exam mode: questions actually displayed, and a session saved on this device
+  const [visited, setVisited] = useState<boolean[]>([])
+  const [saved, setSaved] = useState<ExamSession | null>(() => (examSim ? loadExamSession(userId, mode) : null))
 
   useEffect(() => {
+    if (saved) return // wait for "resume or start over"
     let cancelled = false
     setLoading(true)
     setError(false)
@@ -108,6 +115,9 @@ export default function Quiz() {
         setSelections(prepared.map(() => []))
         setRevealed(new Array(prepared.length).fill(false))
         setFlags(new Array(prepared.length).fill(false))
+        setVisited(new Array(prepared.length).fill(false))
+        setIndex(0)
+        if (examSim && prepared.length > 0) saveExamQuestions(userId, mode, prepared)
         startRef.current = Date.now()
         if (timeLimitSec) setRemainingSec(timeLimitSec)
         setLoading(false)
@@ -122,7 +132,40 @@ export default function Quiz() {
       cancelled = true
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [mode, taskId, taskIdsParam, idsParam, agile, timeLimitSec])
+  }, [mode, taskId, taskIdsParam, idsParam, agile, timeLimitSec, saved])
+
+  const resumeExam = () => {
+    if (!saved) return
+    const { questions: qs, progress } = saved
+    setQuestions(qs)
+    setSelections(progress.selections)
+    setFlags(progress.flags)
+    setVisited(progress.visited)
+    setRevealed(new Array(qs.length).fill(false))
+    setIndex(progress.index)
+    setElapsedSec(progress.elapsedSec)
+    // the clock was stopped while the exam was closed
+    startRef.current = Date.now() - progress.elapsedSec * 1000
+    if (timeLimitSec) setRemainingSec(Math.max(0, timeLimitSec - progress.elapsedSec))
+    setLoading(false)
+  }
+
+  const restartExam = () => {
+    if (!window.confirm(t('confirmDiscardExam'))) return
+    clearExamSession(userId, mode)
+    setSaved(null)
+  }
+
+  useEffect(() => {
+    if (!examSim || loading || done) return
+    setVisited((prev) => (prev[index] ? prev : prev.map((v, i) => v || i === index)))
+  }, [examSim, loading, done, index])
+
+  // keep the exam in progress on this device (every answer and every clock tick)
+  useEffect(() => {
+    if (!examSim || loading || done || questions.length === 0) return
+    saveExamProgress(userId, mode, { selections, flags, visited, index, elapsedSec })
+  }, [examSim, loading, done, questions.length, userId, mode, selections, flags, visited, index, elapsedSec])
 
   // resolve the ECO task label for the focused-practice badge
   useEffect(() => {
@@ -167,10 +210,7 @@ export default function Quiz() {
       if (timeLimitSec) {
         const left = timeLimitSec - elapsed
         setRemainingSec(left > 0 ? left : 0)
-        if (left <= 0) {
-          setTimedOut(true)
-          setDone(true)
-        }
+        if (left <= 0) setTimedOut(true)
       }
     }, 1000)
     return () => clearInterval(interval)
@@ -181,12 +221,22 @@ export default function Quiz() {
   const answeredCount = questions.reduce((n, _q, i) => n + (isAnswered(i) ? 1 : 0), 0)
 
   const finalize = () => {
-    // record each answered question for spaced repetition + task stats
-    questions.forEach((q, i) => {
-      void api.recordAnswer(q.id, isAnswerCorrect(q, selections[i] ?? []))
-    })
+    // Exam answers can change until submission, so they are recorded here (practice records each
+    // one on validation). Questions never displayed are left out: they stay "unseen".
+    if (examSim) {
+      questions.forEach((q, i) => {
+        const sel = selections[i] ?? []
+        if (visited[i] || sel.some((oi) => oi >= 0)) void api.recordAnswer(q.id, isAnswerCorrect(q, sel))
+      })
+      clearExamSession(userId, mode)
+    }
     setDone(true)
   }
+
+  useEffect(() => {
+    if (timedOut && !done) finalize()
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [timedOut])
 
   // ── practice mode actions ──
   const selectOption = (i: number) => {
@@ -199,7 +249,8 @@ export default function Quiz() {
   }
 
   const validate = () => {
-    if (!isAnswered(index)) return
+    if (!isAnswered(index) || revealed[index]) return
+    void api.recordAnswer(current.id, isAnswerCorrect(current, selections[index] ?? []))
     setRevealed((prev) => {
       const next = [...prev]
       next[index] = true
@@ -278,6 +329,30 @@ export default function Quiz() {
     void api.createAttempt(attempt)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [done])
+
+  if (saved && loading) {
+    const { questions: qs, progress } = saved
+    const answered = qs.filter((q, i) => isComplete(q, progress.selections[i] ?? [])).length
+    return (
+      <div className="page">
+        <div className="card">
+          <h1>{t('examInProgressTitle')}</h1>
+          <p>
+            {t(MODE_LABEL_KEYS[mode])} — {t('examInProgressText', { x: answered, y: qs.length })}
+            {timeLimitSec ? ` ${t('timeLeft')} : ${formatDuration(Math.max(0, timeLimitSec - progress.elapsedSec))}.` : ''}
+          </p>
+          <div className="btn-row">
+            <button className="btn btn-cta" onClick={resumeExam}>
+              {t('resumeExam')}
+            </button>
+            <button className="btn btn-secondary" onClick={restartExam}>
+              {t('startNewExam')}
+            </button>
+          </div>
+        </div>
+      </div>
+    )
+  }
 
   if (loading) {
     return (

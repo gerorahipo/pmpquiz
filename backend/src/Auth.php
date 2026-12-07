@@ -21,6 +21,21 @@ final class Auth
         );
     }
 
+    /** The user id when a valid token is sent, null otherwise (for public routes). */
+    public static function optionalUserId(Request $req): ?int
+    {
+        $token = $req->bearerToken();
+        if ($token === null) {
+            return null;
+        }
+        try {
+            $sub = Jwt::decode($token, Config::jwtSecret())['sub'] ?? null;
+        } catch (InvalidArgumentException $e) {
+            return null;
+        }
+        return is_int($sub) || ctype_digit((string) $sub) ? (int) $sub : null;
+    }
+
     /** Return the authenticated user id, or emit a 401 and stop. */
     public static function requireUserId(Request $req): int
     {

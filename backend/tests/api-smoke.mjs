@@ -102,6 +102,16 @@ const ag = (await call('GET', '/api/agile-stats', undefined, token)).json
 const ev = ag.find((x) => x.theme === 'events')
 ok('agile stats: 8 themes, answer counted', ag.length === 8 && ev.total === 1 && ev.correct === 1, JSON.stringify(ev))
 
+// unseen questions come first for a signed-in learner
+const inTask = all.filter((q) => q.agileTheme === 'roles' && !q.case && ![all[3].id, qid, themedId].includes(q.id))
+const keep = inTask.slice(0, 5).map((q) => q.id)
+for (const q of all.filter((x) => x.agileTheme === 'roles' && !keep.includes(x.id))) await call('POST', '/api/answers', { questionId: q.id, correct: true }, token)
+const fresh = (await call('GET', '/api/questions?agile=roles&limit=5', undefined, token)).json
+ok('draw serves unseen questions first', fresh.length === 5 && fresh.every((q) => keep.includes(q.id)), fresh.map((q) => q.id).join(','))
+const seenExam = (await call('GET', '/api/questions?mode=exam', undefined, token)).json
+ok('signed-in exam keeps 180 questions and 108 agile', seenExam.length === 180 && seenExam.filter((q) => q.agileTheme).length === 108)
+ok('export lists seen questions', (await call('GET', '/api/profile/export', undefined, token)).json.seenQuestions.length >= 25)
+
 // profile
 const nm = await call('PUT', '/api/profile', { displayName: 'Test User' }, token)
 ok('profile: update name', nm.json?.user?.displayName === 'Test User')

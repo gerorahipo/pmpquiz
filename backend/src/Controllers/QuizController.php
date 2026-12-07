@@ -108,6 +108,10 @@ final class QuizController
         $ecoTaskId = $row['eco_task_id'] ?? null;
 
         $now = self::nowMs();
+        $pdo->prepare(
+            'INSERT INTO question_seen (user_id, question_id, times, last_seen) VALUES (?, ?, 1, ?)
+             ON DUPLICATE KEY UPDATE times = times + 1, last_seen = VALUES(last_seen)'
+        )->execute([$userId, $questionId, $now]);
         $existing = $this->missedRow($pdo, $userId, $questionId);
 
         if ($correct) {
